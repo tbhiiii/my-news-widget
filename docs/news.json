@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 23:31",
-  "updated_time": "23:31",
+  "updated_at": "2026-12-26 04:59",
+  "updated_time": "04:59",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.7,
       "change_display": "+0.70%",
       "change_sign": "up",
-      "as_of": "2026-12-25 23:31",
+      "as_of": "2026-12-26 05:00",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.41,
       "change_display": "+1.41%",
       "change_sign": "up",
-      "as_of": "2026-12-25 23:31",
+      "as_of": "2026-12-26 05:00",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.57,
       "change_display": "+1.57%",
       "change_sign": "up",
-      "as_of": "2026-12-25 23:31",
+      "as_of": "2026-12-26 05:00",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2026-12-25 23:31",
+      "as_of": "2026-12-26 05:00",
       "stale": false
     },
     {
@@ -70,7 +70,7 @@
       "change_pct": 0.55,
       "change_display": "+0.55%",
       "change_sign": "up",
-      "as_of": "2026-12-25 23:31",
+      "as_of": "2026-12-26 05:00",
       "stale": false
     }
   ],
@@ -82,7 +82,7 @@
       "url": "https://www.bernama.com/en/news.php?id=2651965",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-25 23:31",
+      "published_at": "2026-12-26 05:00",
       "cluster_count": 1
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://www.bernama.com/en/news.php?id=2651958",
       "source": "马新社",
       "category": "财经",
-      "published_at": "2026-12-25 23:31",
+      "published_at": "2026-12-26 05:00",
       "cluster_count": 1
     },
     {
@@ -102,7 +102,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2651897",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-25 23:31",
+      "published_at": "2026-12-26 04:59",
       "cluster_count": 1
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2651923",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-25 23:31",
+      "published_at": "2026-12-26 04:59",
       "cluster_count": 1
     },
     {
@@ -122,7 +122,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2651880",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-25 23:31",
+      "published_at": "2026-12-26 04:59",
       "cluster_count": 1
     }
   ],
@@ -135,7 +135,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651965",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 05:00",
         "cluster_count": 1
       },
       {
@@ -145,7 +145,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2651923",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 04:59",
         "cluster_count": 1
       },
       {
@@ -155,7 +155,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2651880",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 04:59",
         "cluster_count": 1
       },
       {
@@ -165,7 +165,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2651854",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 04:59",
         "cluster_count": 1
       },
       {
@@ -175,7 +175,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2651851",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 04:59",
         "cluster_count": 1
       }
     ],
@@ -187,7 +187,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651958",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 05:00",
         "cluster_count": 1
       }
     ],
@@ -200,7 +200,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651963",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 05:00",
         "cluster_count": 1
       },
       {
@@ -210,7 +210,17 @@
         "url": "https://www.bernama.com/man/news.php?id=2651897",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 04:59",
+        "cluster_count": 1
+      },
+      {
+        "id": "16327b3c1ec4",
+        "title": "Kayu Madang垃圾填埋场火灾：运营进入第10天，2.1英亩仍在燃烧",
+        "summary": "点击下方「查看原文」阅读完整报道。",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ25XN0tGYVl6ZDdxRGs5bExYQm05SXo4dk5hRm1KY3pXY09uTFNZcVdKMU1YSjJUZ05SS0pUaW11WWNzQVpTM2JfcXdmT3o3Q3dhX1BSUklnSFh4LWY3eDE1MTlIYmR4STVCa3laUWR1QjVENU5vejlMa0dFSVF6WllkTGtOOVA3d2pQNlBoZnhsV29JcVpsOEFTbi1tTHliZTVfaTFSZHUwZ1drYVo0OTN4VWlJM2ZOQ1N0TFU1WlI0QQ?oc=5",
+        "source": "The Star",
+        "category": "社会",
+        "published_at": "2026-12-25 21:47",
         "cluster_count": 1
       },
       {
@@ -232,27 +242,17 @@
         "category": "社会",
         "published_at": "2026-12-25 18:59",
         "cluster_count": 1
-      },
-      {
-        "id": "7283c82a51ec",
-        "title": "圣诞节车流量增加 国内多条大道现拥堵",
-        "summary": "（吉隆坡25日讯）适逢圣诞节，国内多条主要大道车流量增加，截至今午3时56分，部分路段已出现交通拥堵的情况。马来西亚大道局今日在面子书发文指出，根据该局危机管控指挥中心的最新交通报告，尽管各条大道沿途天气状况良好，惟多个主要路段已出现车流缓慢的情况。其中，南北大道北段往北方向，交通缓慢的路段包括仕林河至美罗、打巴至务…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/25/872896",
-        "source": "东方日报",
-        "category": "社会",
-        "published_at": "2026-12-25 18:21",
-        "cluster_count": 1
       }
     ],
     "综合": [
       {
         "id": "0bfe37b00844",
-        "title": "世界：泰国佛教界将圣诞节视为主要节日吸引力",
+        "title": "世界：泰国佛教界将圣诞节视为主要节日景点",
         "summary": "沙功那空府（泰国），12 月 25 日（马新社）——尽管泰国主要是佛教国家，但圣诞节已成为一个主要的节日景点，吸引了成千上万的本地和国际游客参加庆祝活动，展示了泰国的传统文化。",
         "url": "https://www.bernama.com/en/news.php?id=2651962",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 05:00",
         "cluster_count": 1
       },
       {
@@ -262,7 +262,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651957",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 05:00",
         "cluster_count": 1
       },
       {
@@ -272,7 +272,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651950",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 05:00",
         "cluster_count": 1
       },
       {
@@ -282,7 +282,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651944",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 05:00",
         "cluster_count": 1
       },
       {
@@ -292,7 +292,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651943",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 23:31",
+        "published_at": "2026-12-26 05:00",
         "cluster_count": 1
       }
     ]
