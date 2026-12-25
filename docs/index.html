@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>大马热闻与马股行情预览</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --muted: #555555;
+      --border: #e5e7eb;
+      --up: #007a33;
+      --down: #c62828;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 16px 40px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.5;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 2px solid var(--text);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+    h1 { margin: 0; font-size: 26px; }
+    .updated { font-size: 16px; color: var(--muted); }
+    .stocks {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .stock-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      background: #f9fafb;
+    }
+    .stock-name { font-size: 15px; font-weight: 700; }
+    .stock-price { font-size: 20px; font-weight: 800; margin: 2px 0; }
+    .stock-change { font-size: 15px; font-weight: 700; }
+    .up { color: var(--up); }
+    .down { color: var(--down); }
+    .flat { color: var(--muted); }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .tab {
+      border: 1px solid var(--text);
+      background: #ffffff;
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 17px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--text);
+      color: #ffffff;
+    }
+    .news-item {
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    .news-meta {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .news-title {
+      font-size: 21px;
+      font-weight: 700;
+      margin: 0 0 6px;
+    }
+    .news-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .news-title a:hover { text-decoration: underline; }
+    .news-summary {
+      font-size: 17px;
+      color: #333333;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>大马热闻</h1>
+      <div class="updated" id="updated">加载中...</div>
+    </header>
+    <div class="stocks" id="stocks"></div>
+    <div class="tabs" id="tabs"></div>
+    <div id="news-list"></div>
+  </div>
+  <script>
+    let payload = null;
+    let currentTab = "热门";
+
+    function escapeHtml(str) {
+      return String(str || "").replace(/[&<>"']/g, s => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[s]));
+    }
+
+    function renderStocks(stocks) {
+      const el = document.getElementById("stocks");
+      el.innerHTML = (stocks || []).map(s => {
+        const cls = s.change_sign === "up" ? "up" : (s.change_sign === "down" ? "down" : "flat");
+        const arrow = s.change_sign === "up" ? "▲" : (s.change_sign === "down" ? "▼" : "•");
+        return `<div class="stock-card">
+          <div class="stock-name">${escapeHtml(s.short_name || s.name)}</div>
+          <div class="stock-price">${escapeHtml(s.price_display)}</div>
+          <div class="stock-change ${cls}">${arrow} ${escapeHtml(s.change_display)}</div>
+        </div>`;
+      }).join("");
+    }
+
+    function renderTabs() {
+      const tabs = ["热门", "政治", "财经", "股票", "社会"];
+      const el = document.getElementById("tabs");
+      el.innerHTML = tabs.map(t =>
+        `<button class="tab ${t === currentTab ? "active" : ""}" onclick="selectTab('${t}')">${t}</button>`
+      ).join("");
+    }
+
+    function selectTab(tab) {
+      currentTab = tab;
+      renderTabs();
+      renderNews();
+    }
+
+    function renderNews() {
+      if (!payload) return;
+      const list = currentTab === "热门"
+        ? (payload.top_headlines || [])
+        : ((payload.categories && payload.categories[currentTab]) || []);
+      const el = document.getElementById("news-list");
+      if (!list.length) {
+        el.innerHTML = `<p style="font-size:18px;color:#555;">暂无该分类新闻。</p>`;
+        return;
+      }
+      el.innerHTML = list.map(n => `
+        <article class="news-item">
+          <div class="news-meta">[${escapeHtml(n.category)}] ${escapeHtml(n.source)} · ${escapeHtml(n.published_at || "")}</div>
+          <h2 class="news-title"><a href="${escapeHtml(n.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(n.title)}</a></h2>
+          <p class="news-summary">${escapeHtml(n.summary)}</p>
+        </article>
+      `).join("");
+    }
+
+    fetch("./news.json?t=" + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        payload = data;
+        document.getElementById("updated").textContent = "更新: " + (data.updated_at || "");
+        renderStocks(data.stocks);
+        renderTabs();
+        renderNews();
+      })
+      .catch(err => {
+        document.getElementById("updated").textContent = "读取 news.json 失败";
+        console.error(err);
+      });
+  </script>
+</body>
+</html>

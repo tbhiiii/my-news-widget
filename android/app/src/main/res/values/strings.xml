@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">大马热闻</string>
+    <string name="widget_description">马来西亚中文热门新闻与马股即时行情（白底大字护眼版）</string>
+    <string name="tab_all">全部</string>
+    <string name="tab_politics">政治</string>
+    <string name="tab_finance">财经</string>
+    <string name="tab_stocks">股票</string>
+    <string name="tab_society">社会</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_settings">设置</string>
+    <string name="action_open_source">查看原文</string>
+    <string name="label_updating">更新中...</string>
+    <string name="label_updated_prefix">更新：</string>
+    <string name="label_loading">正在读取最新新闻...</string>
+    <string name="label_empty_news">暂无该分类新闻，请下拉刷新。</string>
+    <string name="label_setup_hint">请点击右上角「设置」填写您的 GitHub Pages news.json 网址</string>
+    <string name="widget_default_stock_1">隆综指 --</string>
+    <string name="widget_default_stock_2">Maybank --</string>
+    <string name="widget_default_stock_3">大众银行 --</string>
+    <string name="widget_default_news_1">[热闻] 点击右上角刷新获取最新马来西亚中文新闻</string>
+    <string name="widget_default_news_2">[财经] 支援星洲、东方、中国报、南洋、The Star、马新社</string>
+    <string name="widget_default_news_3">[股票] 马来西亚风格行情：绿色代表上涨，红色代表下跌</string>
+</resources>

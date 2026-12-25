@@ -1,0 +1,400 @@
+{
+  "updated_at": "2026-12-18 13:14",
+  "updated_time": "13:14",
+  "timezone": "Asia/Kuala_Lumpur (UTC+8)",
+  "stocks": [
+    {
+      "symbol": "^KLSE",
+      "name": "富时隆综指",
+      "short_name": "隆综指",
+      "unit": "PTS",
+      "price": 1511.67,
+      "price_display": "1,511.67",
+      "change": 0.03,
+      "change_pct": 0.0,
+      "change_display": "0.00%",
+      "change_sign": "flat",
+      "as_of": "2026-12-18 13:14",
+      "stale": false
+    },
+    {
+      "symbol": "1155.KL",
+      "name": "马银行 Maybank",
+      "short_name": "Maybank",
+      "unit": "RM",
+      "price": 9.88,
+      "price_display": "9.88",
+      "change": -0.05,
+      "change_pct": -0.5,
+      "change_display": "-0.50%",
+      "change_sign": "down",
+      "as_of": "2026-12-18 13:14",
+      "stale": false
+    },
+    {
+      "symbol": "1295.KL",
+      "name": "大众银行 Public Bank",
+      "short_name": "大众银行",
+      "unit": "RM",
+      "price": 4.37,
+      "price_display": "4.37",
+      "change": -0.01,
+      "change_pct": -0.23,
+      "change_display": "-0.23%",
+      "change_sign": "down",
+      "as_of": "2026-12-18 13:14",
+      "stale": false
+    },
+    {
+      "symbol": "5347.KL",
+      "name": "国家能源 Tenaga",
+      "short_name": "国能",
+      "unit": "RM",
+      "price": 12.1,
+      "price_display": "12.10",
+      "change": -0.06,
+      "change_pct": -0.49,
+      "change_display": "-0.49%",
+      "change_sign": "down",
+      "as_of": "2026-12-18 13:14",
+      "stale": false
+    },
+    {
+      "symbol": "1023.KL",
+      "name": "联昌集团 CIMB",
+      "short_name": "CIMB",
+      "unit": "RM",
+      "price": 7.06,
+      "price_display": "7.06",
+      "change": -0.02,
+      "change_pct": -0.28,
+      "change_display": "-0.28%",
+      "change_sign": "down",
+      "as_of": "2026-12-18 13:14",
+      "stale": false
+    }
+  ],
+  "top_headlines": [
+    {
+      "id": "708194629750",
+      "title": "卢特尼克国会作证抛震撼弹 黄乐恐很快被起诉",
+      "summary": "美国商务部长卢特尼克说，涉嫌向中国走私人工智能（AI）芯片的新加坡云端服务商超速国际（Megaspeed）前高管黄乐，预计很快就会被起诉。",
+      "url": "https://www.enanyang.my/news/20261217/Finance/1489628",
+      "source": "南洋商报",
+      "category": "政治",
+      "published_at": "2026-12-18 13:14",
+      "cluster_count": 1
+    },
+    {
+      "id": "0f691c5fd17e",
+      "title": "过去3年补贴近2亿！TNG收0.5%手续费 为达收支平衡",
+      "summary": "（吉隆坡18日讯）TNG数码私人有限公司（TNG Digital）总执行长倪翔指出，该公司过去3年为二维码支付业务补贴近2亿令吉，而征收0.5%商家交易（MDR）手续费，是为了让业务达到收支平衡。相关新闻：0.5%手续费不U转！TNG：不影响逾60%商家“0.5%费率和4000令吉门槛，是TNG数码为实现收支平衡提出…",
+      "url": "https://www.chinapress.com.my/20261218/%e8%bf%87%e5%8e%bb3%e5%b9%b4%e8%a1%a5%e8%b4%b4%e8%bf%912%e4%ba%bf%ef%bc%81tng%e6%94%b60-5%e6%89%8b%e7%bb%ad%e8%b4%b9-%e4%b8%ba%e8%be%be%e6%94%b6%e6%94%af%e5%b9%b3%e8%a1%a1/",
+      "source": "中国报",
+      "category": "财经",
+      "published_at": "2026-12-18 13:14",
+      "cluster_count": 2
+    },
+    {
+      "id": "90d069bcc8a4",
+      "title": "美股掀反弹浪潮 马股独陷跌势",
+      "summary": "尽管隔夜美股在人工智能（AI）科技股强劲反弹带动下大幅走高，亚洲主要股市也纷纷跟涨，惟马股仍未摆脱连日跌势。",
+      "url": "https://www.enanyang.my/news/20261218/Finance/1489808",
+      "source": "南洋商报",
+      "category": "股票",
+      "published_at": "2026-12-18 13:14",
+      "cluster_count": 1
+    },
+    {
+      "id": "025b0a3290e3",
+      "title": "连锁金店投资骗案｜ 再起获16.5万黄金 警料传召“拿督”助查！",
+      "summary": "（吉隆坡18日讯）“连锁金店涉黄金投资骗案”有新进展，警方再起获价值16万5427令吉的黄金，接下来料将传召数名具影响力的人士助查，包括自称拥有“拿督”勋衔的人士！武吉阿曼反洗黑钱及反恐融资组（AMLA）主任拿督法兹礼山今早召开记者会时指出，警方截至昨日共接获135宗投报，并于前日下午2时30分到隆市某场所展开行动…",
+      "url": "https://www.chinapress.com.my/20261218/%e8%bf%9e%e9%94%81%e9%87%91%e5%ba%97%e6%8a%95%e8%b5%84%e9%aa%97%e6%a1%88%ef%bd%9c-%e5%86%8d%e8%b5%b7%e8%8e%b716-5%e4%b8%87%e9%bb%84%e9%87%91-%e8%ad%a6%e6%96%99%e4%bc%a0%e5%8f%ac%e6%8b%bf/",
+      "source": "中国报",
+      "category": "社会",
+      "published_at": "2026-12-18 13:14",
+      "cluster_count": 1
+    },
+    {
+      "id": "b7e3cdf8ba3d",
+      "title": "700年上议院走入历史？英相抛民选取代 白金汉宫发声",
+      "summary": "（伦敦18日综合电）英国首相伯纳姆周四（17日）宣布计划，拟以民选参议院取代拥有700年历史的英国国会上议院，宣称要“扭转英国”，让英国王室罕见发声介入。综合外媒报导，伯纳姆在国会圣诞休会前夕公布长达200页的10年施政计划《Hope for Britain》，包括改革上议院，希望在本届国会推动立法，让新机构透过名单…",
+      "url": "https://www.chinapress.com.my/20261218/700%e5%b9%b4%e4%b8%8a%e8%ae%ae%e9%99%a2%e8%b5%b0%e5%85%a5%e5%8e%86%e5%8f%b2%ef%bc%9f%e8%8b%b1%e7%9b%b8%e6%8a%9b%e6%b0%91%e9%80%89%e5%8f%96%e4%bb%a3-%e7%99%bd%e9%87%91%e6%b1%89%e5%ae%ab%e5%8f%91/",
+      "source": "中国报",
+      "category": "综合",
+      "published_at": "2026-12-18 13:14",
+      "cluster_count": 2
+    }
+  ],
+  "categories": {
+    "政治": [
+      {
+        "id": "dbefd1124cf4",
+        "title": "世界：法国将于 12 月 19 日在抗议中部署 7 万名执法人员 - 部长",
+        "summary": "莫斯科12月18日电（俄罗斯卫星通讯社/俄新社）——俄罗斯卫星通讯社/俄新社援引法国内政部长拉的消息报道称，在抗议威胁下，法国当局将部署7万名警察和宪兵以确保周六的安全。",
+        "url": "https://www.bernama.com/en/news.php?id=2649539",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "54c688899552",
+        "title": "世界：阿拉格奇：美国寻求通过多种渠道与伊朗联系，但没有进行认真的谈判",
+        "summary": "伊斯坦布尔，12月18日（伯纳马-阿纳多卢通讯社）——伊朗外交部长阿巴斯·阿拉格奇周四表示，华盛顿正在寻求通过多种渠道与德黑兰建立联系，尽管目前尚未进行认真的谈判。",
+        "url": "https://www.bernama.com/en/news.php?id=2649538",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "708194629750",
+        "title": "卢特尼克国会作证抛震撼弹 黄乐恐很快被起诉",
+        "summary": "美国商务部长卢特尼克说，涉嫌向中国走私人工智能（AI）芯片的新加坡云端服务商超速国际（Megaspeed）前高管黄乐，预计很快就会被起诉。",
+        "url": "https://www.enanyang.my/news/20261217/Finance/1489628",
+        "source": "南洋商报",
+        "category": "政治",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "b26946d9d4cb",
+        "title": "强制呈报职缺规定松绑 政府宣布5大类别获豁免",
+        "summary": "政府放宽明年1月2日起生效的强制呈报职位空缺规定。...",
+        "url": "https://www.enanyang.my/news/20261218/Finance/1489792",
+        "source": "南洋商报",
+        "category": "政治",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "fdafec672a8b",
+        "title": "土团党面对纪律程序 顿费沙：国盟报复行动",
+        "summary": "（吉隆坡18日讯）土著团结党宣传主任拿督顿费沙指国盟对土著团结党的纪律程序，是一项意图报复，同时旨在转移人们对伊斯兰党违反国盟章程的视线。▶相关新闻：对土团纪律行动 国盟州选后决定他说，将该党逐出国盟的行动，其实早在去年6月伊党与土团党断交时，就已经开始策划。他说，由于社团注册局已撤销国民联盟的注册，并冻结该联盟活动…",
+        "url": "https://www.chinapress.com.my/20261218/%e5%9c%9f%e5%9b%a2%e5%85%9a%e9%9d%a2%e5%af%b9%e7%ba%aa%e5%be%8b%e7%a8%8b%e5%ba%8f-%e9%a1%bf%e8%b4%b9%e6%b2%99%ef%bc%9a%e5%9b%bd%e7%9b%9f%e6%8a%a5%e5%a4%8d%e8%a1%8c%e5%8a%a8/",
+        "source": "中国报",
+        "category": "政治",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      }
+    ],
+    "财经": [
+      {
+        "id": "0f691c5fd17e",
+        "title": "过去3年补贴近2亿！TNG收0.5%手续费 为达收支平衡",
+        "summary": "（吉隆坡18日讯）TNG数码私人有限公司（TNG Digital）总执行长倪翔指出，该公司过去3年为二维码支付业务补贴近2亿令吉，而征收0.5%商家交易（MDR）手续费，是为了让业务达到收支平衡。相关新闻：0.5%手续费不U转！TNG：不影响逾60%商家“0.5%费率和4000令吉门槛，是TNG数码为实现收支平衡提出…",
+        "url": "https://www.chinapress.com.my/20261218/%e8%bf%87%e5%8e%bb3%e5%b9%b4%e8%a1%a5%e8%b4%b4%e8%bf%912%e4%ba%bf%ef%bc%81tng%e6%94%b60-5%e6%89%8b%e7%bb%ad%e8%b4%b9-%e4%b8%ba%e8%be%be%e6%94%b6%e6%94%af%e5%b9%b3%e8%a1%a1/",
+        "source": "中国报",
+        "category": "财经",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 2
+      },
+      {
+        "id": "26fbd9038fbb",
+        "title": "业务：TNG Digital 自 2027 年 1 月 1 日起维持 0.5% 的商户折扣率",
+        "summary": "吉隆坡，12 月 18 日（马新社）——TNG Digital Sdn Bhd 将维持其决定，从 2027 年 1 月 1 日起对 Touch 'n Go (TNG) 电子钱包付款实行 0.5% 的商户折扣率 (MDR)。",
+        "url": "https://www.bernama.com/en/news.php?id=2649529",
+        "source": "马新社",
+        "category": "财经",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "6a50d257c93d",
+        "title": "商业：《拳打猕猴》和《SARA》的影响告诉我们日常经济学的力量是什么？",
+        "summary": "作者：M.Saraswathi 吉隆坡，12 月 18 日（马新社）——在经济学中，影响通常以数百万和数十亿来衡量，无论是投资、贸易、基础设施支出还是政府拨款。",
+        "url": "https://www.bernama.com/en/news.php?id=2649516",
+        "source": "马新社",
+        "category": "财经",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "9f38a7d63619",
+        "title": "AI应用尚处起步阶段 英资管巨头增持Anthropic 仍看好英伟达",
+        "summary": "据彭博社报道，管理资产规模达1900亿英镑（约1.02兆令吉）的柏基投，其合伙人兼机构销售主管斯图尔特邓巴指出，企业应用AI仍处于起步阶段，未来有望衍生更多商业用途，带动算力基础设施投资持续增长。",
+        "url": "https://www.enanyang.my/news/20261218/Finance/1489821",
+        "source": "南洋商报",
+        "category": "财经",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "69ce21ccbe96",
+        "title": "11月出口暴增75.4%创纪录 AI热潮撑起大马半壁出口",
+        "summary": "进口增长51.3%至1949亿2000万令吉，贸易顺差扩大578.1%至419亿7000万令吉，自2020年5月以来连续79个月取得贸易顺差。",
+        "url": "https://www.enanyang.my/news/20261218/Finance/1489798",
+        "source": "南洋商报",
+        "category": "财经",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      }
+    ],
+    "股票": [
+      {
+        "id": "90d069bcc8a4",
+        "title": "美股掀反弹浪潮 马股独陷跌势",
+        "summary": "尽管隔夜美股在人工智能（AI）科技股强劲反弹带动下大幅走高，亚洲主要股市也纷纷跟涨，惟马股仍未摆脱连日跌势。",
+        "url": "https://www.enanyang.my/news/20261218/Finance/1489808",
+        "source": "南洋商报",
+        "category": "股票",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "bd8c2b2bd77b",
+        "title": "马交所追讨拖欠股息 Zetrix诉讼案提前至21日聆审",
+        "summary": "大马交易所因拖欠股息而起诉Zetrix一案，原定于本月22日进行聆审，如今提前一天至21日。",
+        "url": "https://www.enanyang.my/news/20261218/Finance/1489740",
+        "source": "南洋商报",
+        "category": "股票",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "adecf4cc571f",
+        "title": "郭令灿医疗巨舰上市在即 百亿IPO开放21亿股供土著认购",
+        "summary": "丹斯里郭令灿联手美国私募股权巨头TPG打造的医疗巨舰亚洲一医疗（Asia OneHealthcare，A1Health）的上市计划，正式开放逾21亿股供土著投资者申请认购，为潜在规模高达100亿令吉的首次公开募股（IPO）揭开序幕。",
+        "url": "https://www.enanyang.my/news/20261218/Finance/1489728",
+        "source": "南洋商报",
+        "category": "股票",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "c99fa7bd01dd",
+        "title": "华尔街股市强势反弹 道指劲扬1057点",
+        "summary": "道琼斯工业指数劲扬1057.37点或2.21%，收报48973.79点。",
+        "url": "https://www.enanyang.my/news/20261218/Finance/1489662",
+        "source": "南洋商报",
+        "category": "股票",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "51766c4884f8",
+        "title": "欧洲最“意”气风发股市 4年大涨逾一倍",
+        "summary": "（罗马18日讯）曾经被称为欧猪五国（PIIGS）之一的意大利，其股市在过去4年间累积涨幅超过一倍，将欧洲多数市场甩在身后。据外媒报导，数据显示，自2023年初以来，意大利富时MIB指数累积上涨近108%，同期欧洲斯托克600指数的涨幅约为50%。估值居欧洲最低之列报导指出，尽管经历了4年的上涨，意大利股市的估值依然相…",
+        "url": "https://www.orientaldaily.com.my/news/business/2026/12/18/871299",
+        "source": "东方日报",
+        "category": "股票",
+        "published_at": "2026-12-18 12:35",
+        "cluster_count": 1
+      }
+    ],
+    "社会": [
+      {
+        "id": "025b0a3290e3",
+        "title": "连锁金店投资骗案｜ 再起获16.5万黄金 警料传召“拿督”助查！",
+        "summary": "（吉隆坡18日讯）“连锁金店涉黄金投资骗案”有新进展，警方再起获价值16万5427令吉的黄金，接下来料将传召数名具影响力的人士助查，包括自称拥有“拿督”勋衔的人士！武吉阿曼反洗黑钱及反恐融资组（AMLA）主任拿督法兹礼山今早召开记者会时指出，警方截至昨日共接获135宗投报，并于前日下午2时30分到隆市某场所展开行动…",
+        "url": "https://www.chinapress.com.my/20261218/%e8%bf%9e%e9%94%81%e9%87%91%e5%ba%97%e6%8a%95%e8%b5%84%e9%aa%97%e6%a1%88%ef%bd%9c-%e5%86%8d%e8%b5%b7%e8%8e%b716-5%e4%b8%87%e9%bb%84%e9%87%91-%e8%ad%a6%e6%96%99%e4%bc%a0%e5%8f%ac%e6%8b%bf/",
+        "source": "中国报",
+        "category": "社会",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "3c11b1120405",
+        "title": "Perfect Skin爽肤水验出含氢醌 卫生部促民众立即停用",
+        "summary": "（布城18日讯）一款爽肤水被验出含有受管制毒药氢醌（Hydroquinone），使用不当恐增加患皮肤癌的风险，卫生部促请民众勿购买及立即停用！卫生部今日发文告说，该部属下的国家药剂监管局（NPRA）发现，含有氢醌的化妆品为“Perfect Skin特强焕肤爽肤水”（Perfect Skin Extra Strengt…",
+        "url": "https://www.sinchew.com.my/news/20261218/nation/8206590",
+        "source": "星洲网",
+        "category": "社会",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "3a7f85039347",
+        "title": "斯里斯曼丹金店投资诈骗案| 反洗黑钱组查非法资金流向 再起获16万金饰",
+        "summary": "（吉隆坡18日讯）警方针对斯里斯曼丹金店涉嫌高回酬投资骗局诈骗案展开新一轮行动，突击一间住所缉获总价值达逾16万令吉的金饰及黄金，及寻获数份有利于案件的文件。全国总警长秘书处反洗钱及反恐融资罪案调查组主任拿督法兹里山今早召开新闻发布会指出，警方是在周三（16日）下午2时30分，根据情报到隆市一间住所展开突击行动，缉获…",
+        "url": "https://www.sinchew.com.my/news/20261218/nation/8206400",
+        "source": "星洲网",
+        "category": "社会",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "1095ca8bd710",
+        "title": "视察柔柔新捷运体验通关 大臣：须防塞车保交通顺畅",
+        "summary": "（新山15日讯）柔佛州务大臣拿督翁哈菲兹说，柔新捷运系统（RTS）的开通，可为柔佛子民，特别是小商、本地企业家、旅游业者带来许多商机，但是访客人次的增加须获妥善管理，以免影响交通顺畅和民众的日常生活。",
+        "url": "https://johor.sinchew.com.my/news/20261215/johor/8194996",
+        "source": "星洲网",
+        "category": "社会",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "c662bdf00ea5",
+        "title": "及时救援少女交还家人 怡中央医院表扬4保安",
+        "summary": "（怡保18日讯）怡保苏丹后端姑拜润医院（中央医院）管理层感谢包括保安主任4人在内的保安团队，表扬他们昨天在妇儿科及心脏专科中心大楼中，协助保护了一名少女。院方在社交媒体以“行动迅速，敏锐守护”发帖，赞扬连同保安主任莫哈末哈希夫，以及3名女性成员，即助理保安主任希维亚和西蒂诺拉，以及保安员纳迪拉沙希拉的保安团队，展现了…",
+        "url": "https://perak.sinchew.com.my/news/20261218/perak/8206501",
+        "source": "星洲网",
+        "category": "社会",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      }
+    ],
+    "综合": [
+      {
+        "id": "b7e3cdf8ba3d",
+        "title": "700年上议院走入历史？英相抛民选取代 白金汉宫发声",
+        "summary": "（伦敦18日综合电）英国首相伯纳姆周四（17日）宣布计划，拟以民选参议院取代拥有700年历史的英国国会上议院，宣称要“扭转英国”，让英国王室罕见发声介入。综合外媒报导，伯纳姆在国会圣诞休会前夕公布长达200页的10年施政计划《Hope for Britain》，包括改革上议院，希望在本届国会推动立法，让新机构透过名单…",
+        "url": "https://www.chinapress.com.my/20261218/700%e5%b9%b4%e4%b8%8a%e8%ae%ae%e9%99%a2%e8%b5%b0%e5%85%a5%e5%8e%86%e5%8f%b2%ef%bc%9f%e8%8b%b1%e7%9b%b8%e6%8a%9b%e6%b0%91%e9%80%89%e5%8f%96%e4%bb%a3-%e7%99%bd%e9%87%91%e6%b1%89%e5%ae%ab%e5%8f%91/",
+        "source": "中国报",
+        "category": "综合",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 2
+      },
+      {
+        "id": "40d594b4c7ee",
+        "title": "世界：日本央行今年第三次加息，将关键利率提高至 1.5%，这是 37 年来的第一次",
+        "summary": "东京12月18日电日本央行周五将基准利率从1.25%上调至1.5%，这是今年第三次加息，也是37年来首次在一个周期内加息三次。",
+        "url": "https://www.bernama.com/en/news.php?id=2649541",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "d29824047ef4",
+        "title": "一般：毕业生劳动力市场在 2025 年录得正增长 - DOSM",
+        "summary": "布特拉贾亚，12月18日（马新社）——马来西亚的毕业生劳动力市场在2025年继续呈现积极发展，就业毕业生人数增长4.9%，超过毕业生人数整体增幅4.5%",
+        "url": "https://www.bernama.com/en/news.php?id=2649528",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "76ea6d4427d3",
+        "title": "概要：玲珑谷遗产宝藏在 WHV 2026 上成为焦点",
+        "summary": "怡保，12 月 18 日（马新社）—— 玲珑谷的非凡考古和地质宝藏可追溯到数百万年前，成为联合国教科文组织世界遗产志愿者 (WHV) 2026 计划的中心舞台。",
+        "url": "https://www.bernama.com/en/news.php?id=2649514",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      },
+      {
+        "id": "2c98efb4308c",
+        "title": "世界：以色列袭击尼泊尔维和人员后，马来西亚声援叙利亚和尼泊尔",
+        "summary": "吉隆坡，12月18日（马新社）——在四名尼泊尔联合国脱离接触观察员部队被杀后，马来西亚常驻纽约联合国代表团表达了对尼泊尔和叙利亚的声援。",
+        "url": "https://www.bernama.com/en/news.php?id=2649513",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2026-12-18 13:14",
+        "cluster_count": 1
+      }
+    ]
+  },
+  "sources_status": {
+    "马新社中文": "ok (10)",
+    "东方日报": "ok (20)",
+    "星洲网": "ok (20)",
+    "中国报": "ok (15)",
+    "南洋商报": "ok, ok (20)",
+    "马新社英文": "ok (8)",
+    "The Star": "ok (8)"
+  }
+}
