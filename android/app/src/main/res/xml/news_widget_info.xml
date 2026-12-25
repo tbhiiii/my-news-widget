@@ -5,7 +5,7 @@
     android:minHeight="200dp"
     android:minResizeHeight="160dp"
     android:minResizeWidth="240dp"
-    android:minWidth="290dp"
+    android:minWidth="320dp"
     android:previewLayout="@layout/widget_news"
     android:resizeMode="horizontal|vertical"
     android:targetCellHeight="3"

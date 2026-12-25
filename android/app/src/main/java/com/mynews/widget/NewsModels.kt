@@ -25,7 +25,8 @@ data class NewsItem(
     val source: String,
     val category: String,
     val publishedAt: String,
-    val clusterCount: Int = 1
+    val clusterCount: Int = 1,
+    val imageUrl: String = ""
 )
 
 enum class DataFreshness {
@@ -197,7 +198,8 @@ object NewsParser {
                     source = obj.optString("source", ""),
                     category = obj.optString("category", "综合"),
                     publishedAt = obj.optString("published_at", ""),
-                    clusterCount = obj.optInt("cluster_count", 1).coerceAtLeast(1)
+                    clusterCount = obj.optInt("cluster_count", 1).coerceAtLeast(1),
+                    imageUrl = obj.optString("image_url", "").trim()
                 )
             )
         }

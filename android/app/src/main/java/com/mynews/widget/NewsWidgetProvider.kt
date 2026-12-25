@@ -18,11 +18,17 @@ import java.util.concurrent.Executors
 
 class NewsWidgetProvider : AppWidgetProvider() {
 
+    override fun onEnabled(context: Context) {
+        super.onEnabled(context)
+        NewsSyncJobService.schedulePeriodicSync(context)
+    }
+
     override fun onUpdate(
         context: Context,
         appWidgetManager: AppWidgetManager,
         appWidgetIds: IntArray
     ) {
+        NewsSyncJobService.schedulePeriodicSync(context)
         if (appWidgetIds.isEmpty()) return
 
         val cached = NewsRepository.loadCached(context)
@@ -109,7 +115,8 @@ class NewsWidgetProvider : AppWidgetProvider() {
                                     manager,
                                     ids,
                                     result.cached,
-                                    statusText = if (result.cached == null) result.message else null
+                                    statusText = if (result.cached == null) result.message else null,
+                                    timeOverride = if (result.cached != null) "刷新失败" else null
                                 )
                             }
                         }
@@ -133,8 +140,8 @@ class NewsWidgetProvider : AppWidgetProvider() {
         private val executor = Executors.newSingleThreadExecutor()
 
         private val stockSlotIds = arrayOf(
-            intArrayOf(R.id.widget_stock_0, R.id.widget_stock_name_0, R.id.widget_stock_price_0, R.id.widget_stock_chg_0),
-            intArrayOf(R.id.widget_stock_1, R.id.widget_stock_name_1, R.id.widget_stock_price_1, R.id.widget_stock_chg_1)
+            intArrayOf(R.id.widget_stock_0, R.id.widget_stock_name_0, R.id.widget_stock_chg_0),
+            intArrayOf(R.id.widget_stock_1, R.id.widget_stock_name_1, R.id.widget_stock_chg_1)
         )
 
         private val newsRowIds = arrayOf(
@@ -184,6 +191,15 @@ class NewsWidgetProvider : AppWidgetProvider() {
             return ssb
         }
 
+        private fun formatStockTitle(context: Context, shortName: String, priceDisplay: String): CharSequence {
+            val namePart = "$shortName "
+            val ssb = SpannableStringBuilder(namePart).append(priceDisplay)
+            val nameColor = ContextCompat.getColor(context, R.color.text_secondary)
+            ssb.setSpan(ForegroundColorSpan(nameColor), 0, namePart.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            ssb.setSpan(RelativeSizeSpan(0.88f), 0, namePart.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            return ssb
+        }
+
         private fun buildRemoteViews(
             context: Context,
             manager: AppWidgetManager,
@@ -225,6 +241,7 @@ class NewsWidgetProvider : AppWidgetProvider() {
 
             val displayTime = timeOverride ?: freshnessInfo?.widgetLabel ?: "--:--"
             val timeColorRes = when {
+                timeOverride == "刷新失败" -> R.color.stock_down
                 timeOverride != null -> R.color.text_secondary
                 freshnessInfo?.freshness == DataFreshness.STALE -> R.color.stock_down
                 freshnessInfo?.freshness == DataFreshness.DELAYED -> R.color.status_stale_warn
@@ -233,15 +250,14 @@ class NewsWidgetProvider : AppWidgetProvider() {
             views.setTextViewText(R.id.widget_updated_time, displayTime)
             views.setTextColor(R.id.widget_updated_time, ContextCompat.getColor(context, timeColorRes))
 
-            // Bind 2 core Malaysian stocks in 3 stacked lines (zero truncation)
+            // Bind 2 core Malaysian stocks in compact 2-line layout
             val stocks = payload?.stocks.orEmpty()
             for (i in stockSlotIds.indices) {
-                val (containerId, nameId, priceId, chgId) = stockSlotIds[i]
+                val (containerId, namePriceId, chgId) = stockSlotIds[i]
                 if (i < stocks.size) {
                     val s = stocks[i]
                     views.setViewVisibility(containerId, View.VISIBLE)
-                    views.setTextViewText(nameId, s.shortName)
-                    views.setTextViewText(priceId, s.priceDisplay)
+                    views.setTextViewText(namePriceId, formatStockTitle(context, s.shortName, s.priceDisplay))
                     val arrow = when (s.changeSign) {
                         "up" -> "▲"
                         "down" -> "▼"
@@ -261,7 +277,6 @@ class NewsWidgetProvider : AppWidgetProvider() {
                 }
             }
 
-            // Status / stale warning
             val headlines = payload?.topHeadlines.orEmpty()
             val effectiveHint = when {
                 headlines.isEmpty() -> statusText

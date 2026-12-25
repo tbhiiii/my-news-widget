@@ -68,7 +68,7 @@ object NewsRepository {
         var conn: HttpURLConnection? = null
         return try {
             val separator = if (urlString.contains("?")) "&" else "?"
-            val freshUrl = "$urlString${separator}t=${System.currentTimeMillis() / 60_000}"
+            val freshUrl = "$urlString${separator}t=${System.currentTimeMillis() / 10_000}"
             val url = URL(freshUrl)
             conn = (url.openConnection() as HttpURLConnection).apply {
                 requestMethod = "GET"

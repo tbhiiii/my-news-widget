@@ -101,6 +101,7 @@ class RawArticle:
     published_dt: datetime
     category_hint: str | None = None
     is_aggregator: bool = False
+    image_url: str = ""
     cluster_count: int = 1
     category: str = field(default="综合")
 
@@ -230,9 +231,26 @@ def translate_to_zh_cn(text: str) -> str:
     return ""
 
 
+def clean_image_url(raw_url: str | None, base_url: str = "") -> str:
+    """Normalize and filter valid HTTPS article image URLs."""
+    if not raw_url:
+        return ""
+    u = raw_url.strip()
+    if base_url and u.startswith("/"):
+        u = urljoin(base_url, u)
+    if u.startswith("http://"):
+        u = "https://" + u[len("http://"):]
+    if not u.startswith("https://"):
+        return ""
+    blocked = ("gstatic.com", "googleusercontent.com", "google.com/images", "data:", "1x1", "pixel")
+    if any(b in u.lower() for b in blocked):
+        return ""
+    return u
+
+
 def strip_source_suffix(title: str) -> str:
     """Remove trailing publisher suffix from Google News titles."""
-    return re.sub(r"\s+[-–—|]\s+(The Star|Bernama|BERNAMA|Sin Chew.*|东方.*|中国报.*|e南洋.*)$", "", title, flags=re.I).strip()
+    return re.sub(r"\s+[-–—|]\s+(The Star|The Edge.*|Bernama|BERNAMA|Sin Chew.*|东方.*|中国报.*|e南洋.*)$", "", title, flags=re.I).strip()
 
 
 def fetch_rss_source(
@@ -265,6 +283,30 @@ def fetch_rss_source(
             # Google News RSS puts repeated title + source in description HTML; discard if redundant
             if is_aggregator and (not summary or title[:18] in summary):
                 summary = ""
+
+            img_url = ""
+            for mc in entry.get("media_content") or []:
+                if isinstance(mc, dict) and mc.get("url"):
+                    img_url = clean_image_url(mc["url"])
+                    if img_url:
+                        break
+            if not img_url:
+                for mt in entry.get("media_thumbnail") or []:
+                    if isinstance(mt, dict) and mt.get("url"):
+                        img_url = clean_image_url(mt["url"])
+                        if img_url:
+                            break
+            if not img_url:
+                for enc in entry.get("enclosures") or []:
+                    if isinstance(enc, dict) and str(enc.get("type", "")).startswith("image/") and enc.get("href"):
+                        img_url = clean_image_url(enc["href"])
+                        if img_url:
+                            break
+            if not img_url and raw_summary and "<img" in raw_summary.lower():
+                img_tag = BeautifulSoup(raw_summary, "html.parser").find("img", src=True)
+                if img_tag:
+                    img_url = clean_image_url(img_tag["src"])
+
             dt = parse_datetime_my(
                 entry.get("published") or entry.get("updated"),
                 entry.get("published_parsed") or entry.get("updated_parsed"),
@@ -280,6 +322,7 @@ def fetch_rss_source(
                     published_dt=dt,
                     category_hint=category_hint,
                     is_aggregator=is_aggregator,
+                    image_url=img_url,
                 )
             )
             if len(articles) >= limit:
@@ -478,12 +521,14 @@ def fetch_enanyang(limit: int = 20) -> tuple[list[RawArticle], str]:
     return articles, f"{', '.join(statuses)} ({len(articles)})"
 
 
-def fetch_article_meta_summary(url: str) -> str:
-    """Lightweight meta-description lookup for Chinese articles missing a summary."""
+def fetch_article_meta(url: str) -> tuple[str, str]:
+    """Lightweight meta-description and og:image lookup for selected articles."""
+    summary_out = ""
+    image_out = ""
     try:
         resp = requests.get(url, headers=HEADERS, timeout=6)
         if resp.status_code != 200:
-            return ""
+            return "", ""
         soup = BeautifulSoup(resp.text, "html.parser")
         for selector in (
             ("meta", {"property": "og:description"}),
@@ -493,10 +538,21 @@ def fetch_article_meta_summary(url: str) -> str:
             if tag and tag.get("content"):
                 candidate = clean_text(tag["content"])
                 if is_chinese_text(candidate, min_cjk=8):
-                    return truncate_summary(candidate)
+                    summary_out = truncate_summary(candidate)
+                    break
+        for selector in (
+            ("meta", {"property": "og:image"}),
+            ("meta", {"name": "twitter:image"}),
+        ):
+            tag = soup.find(selector[0], attrs=selector[1])
+            if tag and tag.get("content"):
+                img = clean_image_url(tag["content"], url)
+                if img:
+                    image_out = img
+                    break
     except Exception:
         pass
-    return ""
+    return summary_out, image_out
 
 
 def normalize_and_translate(raw_articles: list[RawArticle]) -> list[RawArticle]:
@@ -625,6 +681,7 @@ def serialize_article(article: RawArticle) -> dict[str, Any]:
         "category": article.category,
         "published_at": article.published_dt.strftime("%Y-%m-%d %H:%M"),
         "cluster_count": article.cluster_count,
+        "image_url": article.image_url,
     }
 
 
@@ -664,18 +721,23 @@ def build_top_headlines(deduped: list[RawArticle], limit: int = 5) -> list[RawAr
     return selected[:limit]
 
 
-def enrich_missing_summaries(articles: list[RawArticle], max_lookups: int = 12) -> None:
-    """Populate Chinese meta descriptions for top selected items lacking summaries."""
+def enrich_missing_summaries(articles: list[RawArticle], max_lookups: int = 16) -> None:
+    """Populate Chinese meta descriptions and og:image for top selected items."""
     lookups = 0
     for item in articles:
-        if item.summary and item.summary != DEFAULT_SUMMARY_FALLBACK:
+        needs_summary = not item.summary or item.summary == DEFAULT_SUMMARY_FALLBACK
+        needs_image = not item.image_url
+        if not needs_summary and not needs_image:
             continue
         if item.is_aggregator or lookups >= max_lookups:
             if not item.summary:
                 item.summary = DEFAULT_SUMMARY_FALLBACK
             continue
-        meta_sum = fetch_article_meta_summary(item.url)
-        item.summary = meta_sum or DEFAULT_SUMMARY_FALLBACK
+        meta_sum, meta_img = fetch_article_meta(item.url)
+        if needs_summary:
+            item.summary = meta_sum or DEFAULT_SUMMARY_FALLBACK
+        if needs_image and meta_img:
+            item.image_url = meta_img
         lookups += 1
 
 
@@ -690,11 +752,30 @@ def fetch_malaysia_stocks(previous_stocks: list[dict[str, Any]] | None = None) -
         record: dict[str, Any] | None = None
         try:
             ticker = yf.Ticker(sym)
-            hist = ticker.history(period="5d", interval="1d")
-            closes = hist["Close"].dropna() if not hist.empty and "Close" in hist else None
-            if closes is not None and len(closes) >= 1:
-                latest = float(closes.iloc[-1])
-                prev = float(closes.iloc[-2]) if len(closes) >= 2 else latest
+            hist_1d = ticker.history(period="5d", interval="1d")
+            closes_1d = hist_1d["Close"].dropna() if not hist_1d.empty and "Close" in hist_1d else None
+            hist_5m = ticker.history(period="1d", interval="5m")
+            closes_5m = hist_5m["Close"].dropna() if not hist_5m.empty and "Close" in hist_5m else None
+
+            if closes_1d is not None and len(closes_1d) >= 1:
+                latest = float(closes_1d.iloc[-1])
+                prev = float(closes_1d.iloc[-2]) if len(closes_1d) >= 2 else latest
+                quote_as_of = now_str
+
+                if closes_5m is not None and len(closes_5m) >= 1:
+                    latest_5m = float(closes_5m.iloc[-1])
+                    if math.isfinite(latest_5m) and latest_5m > 0:
+                        latest = latest_5m
+                        ts_5m = closes_5m.index[-1]
+                        try:
+                            ts_my = ts_5m.tz_convert(MY_TZ) if ts_5m.tzinfo else ts_5m.replace(tzinfo=MY_TZ)
+                            quote_as_of = ts_my.strftime("%Y-%m-%d %H:%M")
+                            ts_1d = closes_1d.index[-1]
+                            ts_1d_my = ts_1d.tz_convert(MY_TZ) if ts_1d.tzinfo else ts_1d.replace(tzinfo=MY_TZ)
+                            if ts_my.date() > ts_1d_my.date():
+                                prev = float(closes_1d.iloc[-1])
+                        except Exception:
+                            pass
 
                 if math.isfinite(latest) and math.isfinite(prev) and prev > 0:
                     change = latest - prev
@@ -718,7 +799,7 @@ def fetch_malaysia_stocks(previous_stocks: list[dict[str, Any]] | None = None) -
                         "change_pct": change_pct,
                         "change_display": f"{prefix}{change_pct:.2f}%",
                         "change_sign": sign,
-                        "as_of": now_str,
+                        "as_of": quote_as_of,
                         "stale": False,
                     }
         except Exception:
@@ -754,18 +835,30 @@ def build_payload() -> dict[str, Any]:
 
     fetch_jobs = [
         ("马新社中文", lambda: fetch_rss_source("https://www.bernama.com/man/rssfeed.php", "马新社", "zh", limit=12)),
+        ("当今大马", lambda: fetch_rss_source("https://www.malaysiakini.com/zh/rss/news.rss", "当今大马", "zh", limit=12)),
         ("东方日报", lambda: fetch_oriental_daily(limit=20)),
         ("星洲网", lambda: fetch_sinchew(limit=20)),
         ("中国报", lambda: fetch_chinapress(limit=18)),
         ("南洋商报", lambda: fetch_enanyang(limit=20)),
-        ("马新社英文", lambda: fetch_rss_source("https://www.bernama.com/en/rssfeed.php", "马新社", "en", limit=8)),
+        ("马新社英文", lambda: fetch_rss_source("https://www.bernama.com/en/rssfeed.php", "马新社", "en", limit=6)),
         (
             "The Star",
             lambda: fetch_rss_source(
                 "https://news.google.com/rss/search?q=site:thestar.com.my+when:2d&hl=en-MY&gl=MY&ceid=MY:en",
                 "The Star",
                 "en",
-                limit=8,
+                limit=6,
+                is_aggregator=True,
+            ),
+        ),
+        (
+            "The Edge",
+            lambda: fetch_rss_source(
+                "https://news.google.com/rss/search?q=site:theedgemalaysia.com+when:2d&hl=en-MY&gl=MY&ceid=MY:en",
+                "The Edge",
+                "en",
+                limit=6,
+                category_hint="股票",
                 is_aggregator=True,
             ),
         ),
