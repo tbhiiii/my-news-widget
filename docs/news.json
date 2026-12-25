@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 16:05",
-  "updated_time": "16:05",
+  "updated_at": "2026-12-25 23:31",
+  "updated_time": "23:31",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.7,
       "change_display": "+0.70%",
       "change_sign": "up",
-      "as_of": "2026-12-25 16:05",
+      "as_of": "2026-12-25 23:31",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.41,
       "change_display": "+1.41%",
       "change_sign": "up",
-      "as_of": "2026-12-25 16:05",
+      "as_of": "2026-12-25 23:31",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.57,
       "change_display": "+1.57%",
       "change_sign": "up",
-      "as_of": "2026-12-25 16:05",
+      "as_of": "2026-12-25 23:31",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2026-12-25 16:05",
+      "as_of": "2026-12-25 23:31",
       "stale": false
     },
     {
@@ -70,64 +70,94 @@
       "change_pct": 0.55,
       "change_display": "+0.55%",
       "change_sign": "up",
-      "as_of": "2026-12-25 16:05",
+      "as_of": "2026-12-25 23:31",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "8c7e4b88b285",
-      "title": "内政部元旦推外籍人士数码身份·MyNIISe现有用户无需重新注册",
-      "summary": "内政部元旦推外籍人士数码身份·MyNIIS",
-      "url": "https://www.bernama.com/man/news.php?id=2651854",
+      "id": "3424aed870fc",
+      "title": "一般：沙巴的主权是马来西亚的一部分，不容谈判 - Mustapha",
+      "summary": "哥打京那巴鲁12月25日电（马新社）——首相署部长（Sab）表示，自1963年9月16日马来西亚联邦成立以来，沙巴作为马来西亚一部分的主权是最终的、不容谈判的。",
+      "url": "https://www.bernama.com/en/news.php?id=2651965",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-25 16:05",
-      "cluster_count": 2
+      "published_at": "2026-12-25 23:31",
+      "cluster_count": 1
     },
     {
-      "id": "dbd49ead8b75",
-      "title": "马银行加强网安预防措施·网页版暂停至周六早8时",
-      "summary": "马银行加强网安预防措施·网页版暂停",
-      "url": "https://www.bernama.com/man/news.php?id=2651647",
+      "id": "149f98cb0615",
+      "title": "世界：卡巴斯基为企业推出免费网络安全风险热图",
+      "summary": "伊斯坦布尔，12 月 25 日（伯纳马-阿纳多卢）—— 据 Anadolu Ajansi (AA) 报道，俄罗斯网络安全公司卡巴斯基推出了一款免费风险评估工具，帮助企业识别六个关键领域的潜在漏洞。",
+      "url": "https://www.bernama.com/en/news.php?id=2651958",
       "source": "马新社",
       "category": "财经",
-      "published_at": "2026-12-25 16:05",
+      "published_at": "2026-12-25 23:31",
       "cluster_count": 1
     },
     {
-      "id": "bb073a4bf564",
-      "title": "圣诞节假期车流量增加 多条主要大道现车龙",
-      "summary": "（吉隆坡25日讯）适逢圣诞节假期，随著民众出游及返乡的车流量增加，多条主要大道今早出现交通拥堵情况，其中南北大道、吉隆坡—加叻大道、白沙罗—蒲种大道及大使路—淡江大道的多个路段皆出现交通缓慢的情况。根据马来西亚大道局（LLM）今早10时39分在面子书发布的交通消息指出，南北大道（PLUS）南下及北上方向的多个路段皆出…",
-      "url": "https://www.orientaldaily.com.my/news/nation/2026/12/25/872856",
-      "source": "东方日报",
+      "id": "dec8a1698248",
+      "title": "安华提醒家长善用学校假期教育孩子",
+      "summary": "安华提醒家长善用学校假期教育孩子",
+      "url": "https://www.bernama.com/man/news.php?id=2651897",
+      "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-25 15:26",
+      "published_at": "2026-12-25 23:31",
       "cluster_count": 1
     },
     {
-      "id": "74aec4e5d26b",
-      "title": "巴基斯坦葬礼遇袭至少27死·安华敦促将涉案者绳之以法",
-      "summary": "巴基斯坦葬礼遇袭至少27死·安华敦促�",
-      "url": "https://www.bernama.com/man/news.php?id=2651834",
+      "id": "311cba40e4bc",
+      "title": "安华：严打舞弊与滥权·遏制公帑流失绝不妥协",
+      "summary": "安华：严打舞弊与滥权·遏制公帑流失",
+      "url": "https://www.bernama.com/man/news.php?id=2651923",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-25 16:05",
-      "cluster_count": 2
+      "published_at": "2026-12-25 23:31",
+      "cluster_count": 1
     },
     {
-      "id": "90c641cbebfa",
-      "title": "一般：安瓦尔重申马来西亚致力于支持缅甸和平进程",
-      "summary": "吉隆坡，12月25日（马新社）——总理拿督斯里安瓦尔易卜拉欣重申马来西亚继续致力于通过与该国领导人和所有利益攸关方对话来支持缅甸的和平进程。",
-      "url": "https://www.bernama.com/en/news.php?id=2651860",
+      "id": "f44d70373927",
+      "title": "仍获大部分议员支持·安华：没理由解散国会",
+      "summary": "仍获大部分议员支持·安华：没理由解",
+      "url": "https://www.bernama.com/man/news.php?id=2651880",
       "source": "马新社",
-      "category": "综合",
-      "published_at": "2026-12-25 16:05",
-      "cluster_count": 2
+      "category": "政治",
+      "published_at": "2026-12-25 23:31",
+      "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
+      {
+        "id": "3424aed870fc",
+        "title": "一般：沙巴的主权是马来西亚的一部分，不容谈判 - Mustapha",
+        "summary": "哥打京那巴鲁12月25日电（马新社）——首相署部长（Sab）表示，自1963年9月16日马来西亚联邦成立以来，沙巴作为马来西亚一部分的主权是最终的、不容谈判的。",
+        "url": "https://www.bernama.com/en/news.php?id=2651965",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-25 23:31",
+        "cluster_count": 1
+      },
+      {
+        "id": "311cba40e4bc",
+        "title": "安华：严打舞弊与滥权·遏制公帑流失绝不妥协",
+        "summary": "安华：严打舞弊与滥权·遏制公帑流失",
+        "url": "https://www.bernama.com/man/news.php?id=2651923",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-25 23:31",
+        "cluster_count": 1
+      },
+      {
+        "id": "f44d70373927",
+        "title": "仍获大部分议员支持·安华：没理由解散国会",
+        "summary": "仍获大部分议员支持·安华：没理由解",
+        "url": "https://www.bernama.com/man/news.php?id=2651880",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-25 23:31",
+        "cluster_count": 1
+      },
       {
         "id": "8c7e4b88b285",
         "title": "内政部元旦推外籍人士数码身份·MyNIISe现有用户无需重新注册",
@@ -135,174 +165,134 @@
         "url": "https://www.bernama.com/man/news.php?id=2651854",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-25 16:05",
-        "cluster_count": 2
-      },
-      {
-        "id": "74aec4e5d26b",
-        "title": "巴基斯坦葬礼遇袭至少27死·安华敦促将涉案者绳之以法",
-        "summary": "巴基斯坦葬礼遇袭至少27死·安华敦促�",
-        "url": "https://www.bernama.com/man/news.php?id=2651834",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-25 16:05",
-        "cluster_count": 2
-      },
-      {
-        "id": "61f00aec0141",
-        "title": "一般：没有理由解散议会，支持仍然强劲 - 安瓦尔",
-        "summary": "浮罗交怡，12月25日（马新社）——总理拿督斯里安瓦尔易卜拉欣表示，现阶段没有必要解散议会，因为马达尼政府继续得到大多数国会议员的大力支持。",
-        "url": "https://www.bernama.com/en/news.php?id=2651868",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-25 16:05",
+        "published_at": "2026-12-25 23:31",
         "cluster_count": 1
       },
       {
-        "id": "c87b8c58a4da",
-        "title": "元首伉俪献上圣诞祝福·祈愿佳节带来繁荣幸福",
-        "summary": "元首伉俪献上圣诞祝福·祈愿佳节带来",
-        "url": "https://www.bernama.com/man/news.php?id=2651780",
+        "id": "a7fa65dccde6",
+        "title": "安华：大马续支持缅和平进程",
+        "summary": "安华：大马续支持缅和平进程",
+        "url": "https://www.bernama.com/man/news.php?id=2651851",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-25 16:05",
-        "cluster_count": 1
-      },
-      {
-        "id": "8c15bc6de872",
-        "title": "安华吁国人互相尊重珍视多元",
-        "summary": "安华吁国人互相尊重珍视多元",
-        "url": "https://www.bernama.com/man/news.php?id=2651650",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-25 16:05",
+        "published_at": "2026-12-25 23:31",
         "cluster_count": 1
       }
     ],
     "财经": [
       {
-        "id": "dbd49ead8b75",
-        "title": "马银行加强网安预防措施·网页版暂停至周六早8时",
-        "summary": "马银行加强网安预防措施·网页版暂停",
-        "url": "https://www.bernama.com/man/news.php?id=2651647",
+        "id": "149f98cb0615",
+        "title": "世界：卡巴斯基为企业推出免费网络安全风险热图",
+        "summary": "伊斯坦布尔，12 月 25 日（伯纳马-阿纳多卢）—— 据 Anadolu Ajansi (AA) 报道，俄罗斯网络安全公司卡巴斯基推出了一款免费风险评估工具，帮助企业识别六个关键领域的潜在漏洞。",
+        "url": "https://www.bernama.com/en/news.php?id=2651958",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2026-12-25 16:05",
-        "cluster_count": 1
-      },
-      {
-        "id": "acdaa604f608",
-        "title": "谁将接任财政部秘书长？2副秘书长成接班热门人选",
-        "summary": "（布城25日讯）随著原任财政部秘书长丹斯里佐汉正式受委财政部长，谁将接任财政部秘书长职务已备受外界关注。其中，2名财政部副秘书长，即财政部副秘书长（投资）拿督莎拉扎和财政部副秘书长（政策）拿督占祖里，皆被视为是有望接任财政部秘书长的热门人选。不过，公共服务局至今仍未就有关人选作出正式宣布、颁布宪报或公开确认。莎拉扎持…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/25/872834",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2026-12-25 13:29",
+        "published_at": "2026-12-25 23:31",
         "cluster_count": 1
       }
     ],
     "股票": [],
     "社会": [
       {
-        "id": "bb073a4bf564",
-        "title": "圣诞节假期车流量增加 多条主要大道现车龙",
-        "summary": "（吉隆坡25日讯）适逢圣诞节假期，随著民众出游及返乡的车流量增加，多条主要大道今早出现交通拥堵情况，其中南北大道、吉隆坡—加叻大道、白沙罗—蒲种大道及大使路—淡江大道的多个路段皆出现交通缓慢的情况。根据马来西亚大道局（LLM）今早10时39分在面子书发布的交通消息指出，南北大道（PLUS）南下及北上方向的多个路段皆出…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/25/872856",
-        "source": "东方日报",
+        "id": "f868bed21629",
+        "title": "世界：希腊流感和 Covid-19 入院人数急剧上升",
+        "summary": "伊斯坦布尔，12 月 25 日（伯纳马-阿纳多卢通讯社）——Anadolu Ajansi (AA) 报告称，希腊与流感和 COVID-19 相关的入院人数急剧上升，在年底之际给该国的医疗保健系统带来了额外的压力。",
+        "url": "https://www.bernama.com/en/news.php?id=2651963",
+        "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-25 15:26",
+        "published_at": "2026-12-25 23:31",
         "cluster_count": 1
       },
       {
-        "id": "35dd73e27d36",
-        "title": "泰国校车起火致23人死亡案 5人被判入狱",
-        "summary": "（曼谷25日讯）泰国一起造成23人死亡的校车火灾事故相关案件近日宣判，5人因伪造车辆安全检验记录被判处监禁。这是这起泰国近年来最严重道路交通事故之一发生后，相关责任人首次被判处实刑。法新社报导，2024年，一辆校车在曼谷以北的一条高速公路上撞上护栏后起火，造成23人死亡，其中大多数是儿童。事故发生后，泰国车辆安全标准…",
-        "url": "https://www.orientaldaily.com.my/news/international/2026/12/25/872849",
-        "source": "东方日报",
+        "id": "dec8a1698248",
+        "title": "安华提醒家长善用学校假期教育孩子",
+        "summary": "安华提醒家长善用学校假期教育孩子",
+        "url": "https://www.bernama.com/man/news.php?id=2651897",
+        "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-25 15:06",
+        "published_at": "2026-12-25 23:31",
         "cluster_count": 1
       },
       {
-        "id": "a4baf1b867da",
-        "title": "为赚佣金误坠兼职诈骗圈套 家庭主妇痛失8.4万令吉",
-        "summary": "（瓜登25日讯）赚佣金不成反遭遇诈骗！一名家庭主妇为赚取佣金而误坠兼职诈骗圈套，先后10次转账给不法分子，不幸痛失8万4440令吉自己的积蓄和向亲友借贷的款项。瓜拉登嘉楼警区主任阿兹里莫哈末诺助理警总监表示， 这名40 多岁的家庭主妇是在12 月 22 日，接获一则由一名男子发送的 WhatsApp 讯息，对方声称来…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/25/872850",
+        "id": "3c20b52b3b66",
+        "title": "刚果（金）首都遭4天暴雨 115人命丧洪灾",
+        "summary": "（金沙萨25日讯）据官方消息，刚果民主共和国（简称刚果（金））首都金沙萨连降4天暴雨，导致贫困社区被淹，道路和房屋被冲毁，至少有115人丧生。法新社报导，这场暴雨从周一持续至周四，引发了山体滑坡，并因排水系统效能低下、河流堵塞以及基础设施落后，造成严重破坏。金沙萨是一座拥有约1700万人口的超大城市。该市经常遭受严重…",
+        "url": "https://www.orientaldaily.com.my/news/international/2026/12/25/872909",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-25 14:54",
+        "published_at": "2026-12-25 19:34",
         "cluster_count": 1
       },
       {
-        "id": "feadfab22bd9",
-        "title": "平安夜4男尿检呈阳性 瓜拉姆拉警方加强执法至跨年夜",
-        "summary": "（双溪大年25日讯）瓜拉姆拉警方于平安夜展开圣诞节取缔行动（Op Natal 2026），共检查逾500辆交通工具，开出约150张交通违规罚单及扣押21辆摩哆，另有4名男子因尿检对毒品呈阳性反应而被捕。瓜拉姆拉县警区主任汉严助理总监指出，此次行动中接受检查的人士，年龄介于15岁至30馀岁，其中4名年龄介于20馀岁的男…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/25/872846",
+        "id": "db063e759f30",
+        "title": "陆军人员丹绒素里里码头值勤坠河 警列失踪案展开水面搜救",
+        "summary": "（哥打丁宜25日讯）一名大马陆军人员在柔佛哥打丁宜丹绒素里里海事执法机构（APMM）码头执行哨站巡逻任务时，不慎坠入河中失踪，警方目前已将此案列为失踪人口（OH）处理，并联合多个救援单位展开搜救。哥打丁宜警区主任尤索夫今日发表文告指出，该警区控制中心是于今日凌晨约2时58分接获投报，指一名军人在上述地点值勤时坠河。他…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/25/872905",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-25 14:43",
+        "published_at": "2026-12-25 18:59",
         "cluster_count": 1
       },
       {
-        "id": "fdb8dfdae077",
-        "title": "怡保南北大道两拖格罗里相撞 美诺拉隧道南下车龙长20公里",
-        "summary": "（怡保25日讯）南北大道霹雳州怡保南下方向今早发生两辆拖格罗里相撞事故，导致第265.7公里、美诺拉隧道往怡保方向的南下车道全线封闭，交通一度严重阻塞，南下车龙长达20公里。根据南北大道公司在面子书及官方交通资讯平台X发布的消息，这起车祸于今早约6时50分发生在南北大道第265.7公里处，涉及两辆拖格罗里，初期事故阻…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/25/872837",
+        "id": "7283c82a51ec",
+        "title": "圣诞节车流量增加 国内多条大道现拥堵",
+        "summary": "（吉隆坡25日讯）适逢圣诞节，国内多条主要大道车流量增加，截至今午3时56分，部分路段已出现交通拥堵的情况。马来西亚大道局今日在面子书发文指出，根据该局危机管控指挥中心的最新交通报告，尽管各条大道沿途天气状况良好，惟多个主要路段已出现车流缓慢的情况。其中，南北大道北段往北方向，交通缓慢的路段包括仕林河至美罗、打巴至务…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/25/872896",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-25 13:49",
+        "published_at": "2026-12-25 18:21",
         "cluster_count": 1
       }
     ],
     "综合": [
       {
-        "id": "90c641cbebfa",
-        "title": "一般：安瓦尔重申马来西亚致力于支持缅甸和平进程",
-        "summary": "吉隆坡，12月25日（马新社）——总理拿督斯里安瓦尔易卜拉欣重申马来西亚继续致力于通过与该国领导人和所有利益攸关方对话来支持缅甸的和平进程。",
-        "url": "https://www.bernama.com/en/news.php?id=2651860",
+        "id": "0bfe37b00844",
+        "title": "世界：泰国佛教界将圣诞节视为主要节日吸引力",
+        "summary": "沙功那空府（泰国），12 月 25 日（马新社）——尽管泰国主要是佛教国家，但圣诞节已成为一个主要的节日景点，吸引了成千上万的本地和国际游客参加庆祝活动，展示了泰国的传统文化。",
+        "url": "https://www.bernama.com/en/news.php?id=2651962",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 16:05",
-        "cluster_count": 2
-      },
-      {
-        "id": "d2a776075400",
-        "title": "一般信息：KDN 将从 1 月 1 日起为 MyNIISe 用户引入外国数字身份识别",
-        "summary": "布特拉贾亚，12月25日（马新社） - 内政部（KDN）将推出外国数字身份识别（FDID），这是一种使用国家综合移民系统（MyNIISe）应用程序为非公民提供的数字身份验证机制",
-        "url": "https://www.bernama.com/en/news.php?id=2651853",
-        "source": "马新社",
-        "category": "综合",
-        "published_at": "2026-12-25 16:05",
+        "published_at": "2026-12-25 23:31",
         "cluster_count": 1
       },
       {
-        "id": "438923115648",
-        "title": "世界：法国对马克龙访问后双边关系的积极势头感到满意",
-        "summary": "吉隆坡12月25日电法国总统埃马纽埃尔·马克龙11月正式访问马来西亚后，法国对与马来西亚双边关系的积极势头感到非常满意，此次访问签署了26项协议。",
-        "url": "https://www.bernama.com/en/news.php?id=2651850",
+        "id": "97ed3eab69af",
+        "title": "世界：马尔代夫批准推进数字化转型、保护个人数据的法律",
+        "summary": "新华社马累（马尔代夫）12月25日电 马尔代夫批准了三项加速数字化转型的法律，引入国家数字身份系统并加强个人数据保护，其中包括首个Perso",
+        "url": "https://www.bernama.com/en/news.php?id=2651957",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 16:05",
+        "published_at": "2026-12-25 23:31",
         "cluster_count": 1
       },
       {
-        "id": "83e2e4e26f7b",
-        "title": "世界：法国承诺加速获得新的胰腺癌治疗",
-        "summary": "伊斯坦布尔，12 月 25 日（伯纳马-阿纳多卢）——法国总统伊曼纽尔 (Emmanuel) 已获得一家制药制造商的承诺，将加速获得一种新的胰腺癌治疗方法，这种治疗方法最早可能在一月份就可供患者使用",
-        "url": "https://www.bernama.com/en/news.php?id=2651849",
+        "id": "ed414fc4ef61",
+        "title": "世界：普京下令2027年征兵286,000名俄罗斯人",
+        "summary": "伊斯坦布尔，12月25日（伯纳马-阿纳多卢）——俄罗斯总统弗拉基米尔·普京周五签署了一项法令，命令在乌克兰战争继续之际，在2027年征召286,000名18至30岁的公民服义务兵役。",
+        "url": "https://www.bernama.com/en/news.php?id=2651950",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 16:05",
+        "published_at": "2026-12-25 23:31",
         "cluster_count": 1
       },
       {
-        "id": "49a2084ff86a",
-        "title": "一般：今年一月至十一月森美兰州记录了 1,117 起涉及儿童的案件",
-        "summary": "芙蓉，12月25日（马新社）——国家卫生、妇女、家庭和社区发展、遗产、艺术和文化法案称，去年1月至11月期间，森美兰州共记录了1,117起涉及儿童的病例。",
-        "url": "https://www.bernama.com/en/news.php?id=2651841",
+        "id": "6d15c2834201",
+        "title": "全球：瑞士铁路子公司数据泄露，影响 31,000 名客户",
+        "summary": "伊斯坦布尔，12 月 25 日（伯纳马-阿纳多卢）——据 Anadolu Ajansi 援引当地媒体报道，瑞士联邦铁路 (SBB) 子公司 RailAway 的数据泄露已影响约 31,000 名客户。",
+        "url": "https://www.bernama.com/en/news.php?id=2651944",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 16:05",
+        "published_at": "2026-12-25 23:31",
+        "cluster_count": 1
+      },
+      {
+        "id": "2ab360905f9d",
+        "title": "世界：随着人道主义危机加深，加沙流离失所的儿童面临致命的冬天",
+        "summary": "吉隆坡12月25日电（马新社）——一名巴勒斯坦记者称，大雨和洪水进一步恶化了近200万流离失所的巴勒斯坦人的生活条件，导致加沙的五名巴勒斯坦儿童冻死。",
+        "url": "https://www.bernama.com/en/news.php?id=2651943",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2026-12-25 23:31",
         "cluster_count": 1
       }
     ]
