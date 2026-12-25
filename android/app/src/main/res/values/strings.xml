@@ -8,6 +8,9 @@
     <string name="tab_stocks">股票</string>
     <string name="tab_society">社会</string>
     <string name="action_refresh">刷新</string>
+    <string name="action_share">分享</string>
+    <string name="action_font_large">大字</string>
+    <string name="action_font_std">标准</string>
     <string name="action_settings">设置</string>
     <string name="action_open_source">查看原文</string>
     <string name="label_updating">更新中...</string>
@@ -16,7 +19,7 @@
     <string name="label_loading">正在读取最新新闻...</string>
     <string name="label_empty_news">暂无该分类新闻，请点选其他分类。</string>
     <string name="label_empty_stocks_news">目前暂无个股快讯，请点选「财经」查看相关新闻。</string>
-    <string name="label_stock_disclaimer">免费行情约延迟15分钟 · 交易时段每15分钟更新</string>
+    <string name="label_stock_disclaimer">延迟约15分钟 · 交易时段每15分钟更新</string>
     <string name="label_setup_hint">请长按「大马热闻」标题填写 GitHub Pages news.json 网址</string>
     <string name="label_stale_over_day">注意：资料已超过 1 天未更新，请检查网络或通知家人查看排程</string>
     <string name="label_network_using_cache">网络连接失败，目前显示旧资料</string>

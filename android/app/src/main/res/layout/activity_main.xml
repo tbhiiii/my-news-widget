@@ -44,14 +44,29 @@
         </LinearLayout>
 
         <TextView
+            android:id="@+id/btn_font_size"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginRight="8dp"
+            android:background="@drawable/btn_outline_bg"
+            android:gravity="center"
+            android:minWidth="64dp"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/action_font_large"
+            android:textColor="@color/text_primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
             android:id="@+id/btn_refresh"
             android:layout_width="wrap_content"
             android:layout_height="48dp"
             android:background="@drawable/btn_outline_bg"
             android:gravity="center"
-            android:minWidth="76dp"
-            android:paddingLeft="16dp"
-            android:paddingRight="16dp"
+            android:minWidth="72dp"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
             android:text="@string/action_refresh"
             android:textColor="@color/text_primary"
             android:textSize="18sp"

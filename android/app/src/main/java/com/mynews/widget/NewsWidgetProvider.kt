@@ -81,13 +81,18 @@ class NewsWidgetProvider : AppWidgetProvider() {
                 val cached = NewsRepository.loadCached(context)
                 val cooldownSec = NewsRepository.getRemainingCooldownSeconds(context)
                 if (cooldownSec > 0) {
+                    val label = if (cached != null) {
+                        "${TimeHelper.evaluateFreshness(cached.updatedAt).widgetLabel} (已最新)"
+                    } else {
+                        context.getString(R.string.label_up_to_date)
+                    }
                     pushViews(
                         context,
                         manager,
                         ids,
                         cached,
                         statusText = null,
-                        timeOverride = context.getString(R.string.label_up_to_date)
+                        timeOverride = label
                     )
                     return
                 }
@@ -140,8 +145,8 @@ class NewsWidgetProvider : AppWidgetProvider() {
         private val executor = Executors.newSingleThreadExecutor()
 
         private val stockSlotIds = arrayOf(
-            intArrayOf(R.id.widget_stock_0, R.id.widget_stock_name_0, R.id.widget_stock_chg_0),
-            intArrayOf(R.id.widget_stock_1, R.id.widget_stock_name_1, R.id.widget_stock_chg_1)
+            intArrayOf(R.id.widget_stock_0, R.id.widget_stock_name_0, R.id.widget_stock_price_0, R.id.widget_stock_chg_0),
+            intArrayOf(R.id.widget_stock_1, R.id.widget_stock_name_1, R.id.widget_stock_price_1, R.id.widget_stock_chg_1)
         )
 
         private val newsRowIds = arrayOf(
@@ -252,14 +257,15 @@ class NewsWidgetProvider : AppWidgetProvider() {
             views.setTextViewText(R.id.widget_updated_time, displayTime)
             views.setTextColor(R.id.widget_updated_time, ContextCompat.getColor(context, timeColorRes))
 
-            // Bind 2 core Malaysian stocks in compact 2-line layout
+            // Bind 2 core Malaysian stocks in 2 full-width rows (100% zero truncation)
             val stocks = payload?.stocks.orEmpty()
             for (i in stockSlotIds.indices) {
-                val (containerId, namePriceId, chgId) = stockSlotIds[i]
+                val (containerId, nameId, priceId, chgId) = stockSlotIds[i]
                 if (i < stocks.size) {
                     val s = stocks[i]
                     views.setViewVisibility(containerId, View.VISIBLE)
-                    views.setTextViewText(namePriceId, formatStockTitle(context, s.shortName, s.priceDisplay))
+                    views.setTextViewText(nameId, s.shortName)
+                    views.setTextViewText(priceId, s.priceDisplay)
                     val arrow = when (s.changeSign) {
                         "up" -> "▲"
                         "down" -> "▼"

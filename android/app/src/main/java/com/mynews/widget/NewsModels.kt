@@ -12,10 +12,23 @@ data class StockItem(
     val shortName: String,
     val unit: String,
     val priceDisplay: String,
+    val change: Double,
     val changeDisplay: String,
     val changeSign: String,
+    val asOf: String,
     val stale: Boolean
-)
+) {
+    fun formatChangeWithDiff(): String {
+        val diffAbs = kotlin.math.abs(change)
+        val decimals = if (unit == "FX") 3 else 2
+        val diffText = when (changeSign) {
+            "up" -> "+${String.format(java.util.Locale.US, "%.${decimals}f", diffAbs)}"
+            "down" -> "-${String.format(java.util.Locale.US, "%.${decimals}f", diffAbs)}"
+            else -> String.format(java.util.Locale.US, "%.${decimals}f", 0.0)
+        }
+        return "$diffText ($changeDisplay)"
+    }
+}
 
 data class NewsItem(
     val id: String,
@@ -176,8 +189,10 @@ object NewsParser {
                     shortName = obj.optString("short_name", obj.optString("name", "")),
                     unit = obj.optString("unit", ""),
                     priceDisplay = obj.optString("price_display", "--"),
+                    change = obj.optDouble("change", 0.0),
                     changeDisplay = obj.optString("change_display", "0.00%"),
                     changeSign = obj.optString("change_sign", "flat"),
+                    asOf = obj.optString("as_of", ""),
                     stale = obj.optBoolean("stale", false)
                 )
             )

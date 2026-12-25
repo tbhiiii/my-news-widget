@@ -64,85 +64,107 @@
         </LinearLayout>
     </LinearLayout>
 
-    <!-- Stock Strip (2 Core Bursa Counters, compact 2-line layout so Row 1 never clips) -->
+    <!-- Stock Strip (2 full-width stacked rows: 100% zero truncation for name, price, and %) -->
     <LinearLayout
         android:id="@+id/widget_stock_bar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@drawable/stock_chip_bg"
-        android:orientation="horizontal"
-        android:paddingLeft="8dp"
+        android:orientation="vertical"
+        android:paddingLeft="10dp"
         android:paddingTop="4dp"
-        android:paddingRight="8dp"
+        android:paddingRight="10dp"
         android:paddingBottom="4dp">
 
         <LinearLayout
             android:id="@+id/widget_stock_0"
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:orientation="vertical"
-            android:paddingRight="6dp">
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingTop="1dp"
+            android:paddingBottom="2dp">
 
             <TextView
                 android:id="@+id/widget_stock_name_0"
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:ellipsize="end"
                 android:maxLines="1"
-                android:text="隆综指 --"
+                android:text="隆综指"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_stock_price_0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingRight="10dp"
+                android:maxLines="1"
+                android:text="--"
                 android:textColor="@color/text_primary"
                 android:textSize="14sp"
                 android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/widget_stock_chg_0"
-                android:layout_width="match_parent"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:ellipsize="end"
                 android:maxLines="1"
                 android:text="--"
                 android:textColor="@color/stock_flat"
-                android:textSize="13sp"
+                android:textSize="14sp"
                 android:textStyle="bold" />
         </LinearLayout>
 
         <ImageView
-            android:layout_width="1dp"
-            android:layout_height="match_parent"
-            android:layout_marginTop="2dp"
-            android:layout_marginBottom="2dp"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
             android:background="@color/divider_light"
             android:contentDescription="@null" />
 
         <LinearLayout
             android:id="@+id/widget_stock_1"
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:orientation="vertical"
-            android:paddingLeft="8dp">
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingTop="2dp"
+            android:paddingBottom="1dp">
 
             <TextView
                 android:id="@+id/widget_stock_name_1"
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:ellipsize="end"
                 android:maxLines="1"
-                android:text="Maybank --"
+                android:text="Maybank"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_stock_price_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingRight="10dp"
+                android:maxLines="1"
+                android:text="--"
                 android:textColor="@color/text_primary"
                 android:textSize="14sp"
                 android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/widget_stock_chg_1"
-                android:layout_width="match_parent"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:ellipsize="end"
                 android:maxLines="1"
                 android:text="--"
                 android:textColor="@color/stock_flat"
-                android:textSize="13sp"
+                android:textSize="14sp"
                 android:textStyle="bold" />
         </LinearLayout>
     </LinearLayout>

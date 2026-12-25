@@ -86,6 +86,8 @@ MALAYSIA_STOCKS = [
     {"symbol": "1295.KL", "name": "大众银行 Public Bank", "short_name": "大众银行", "unit": "RM"},
     {"symbol": "5347.KL", "name": "国家能源 Tenaga", "short_name": "国能", "unit": "RM"},
     {"symbol": "1023.KL", "name": "联昌集团 CIMB", "short_name": "CIMB", "unit": "RM"},
+    {"symbol": "MYR=X", "name": "美元兑令吉", "short_name": "USD/MYR", "unit": "FX"},
+    {"symbol": "SGDMYR=X", "name": "新元兑令吉", "short_name": "SGD/MYR", "unit": "FX"},
 ]
 
 
@@ -721,7 +723,7 @@ def build_top_headlines(deduped: list[RawArticle], limit: int = 5) -> list[RawAr
     return selected[:limit]
 
 
-def enrich_missing_summaries(articles: list[RawArticle], max_lookups: int = 16) -> None:
+def enrich_missing_summaries(articles: list[RawArticle], max_lookups: int = 28) -> None:
     """Populate Chinese meta descriptions and og:image for top selected items."""
     lookups = 0
     for item in articles:
@@ -810,13 +812,14 @@ def fetch_malaysia_stocks(previous_stocks: list[dict[str, Any]] | None = None) -
                         sign = "flat"
 
                     prefix = "+" if sign == "up" else ""
+                    decimals = 3 if meta["unit"] == "FX" else 2
                     record = {
                         "symbol": sym,
                         "name": meta["name"],
                         "short_name": meta["short_name"],
                         "unit": meta["unit"],
-                        "price": round(latest, 2),
-                        "price_display": f"{latest:,.2f}",
+                        "price": round(latest, decimals),
+                        "price_display": f"{latest:,.{decimals}f}",
                         "change": round(change, 3),
                         "change_pct": change_pct,
                         "change_display": f"{prefix}{change_pct:.2f}%",
