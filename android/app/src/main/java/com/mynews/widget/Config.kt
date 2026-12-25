@@ -7,7 +7,7 @@ object Config {
      * 部署到 GitHub Pages 后，只需将下方这一行改成你的仓库地址即可，例如：
      * "https://zhangsan.github.io/my-news-widget/news.json"
      */
-    const val DEFAULT_NEWS_JSON_URL = "https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/news.json"
+    const val DEFAULT_NEWS_JSON_URL = "https://tbhiiii.github.io/my-news-widget/news.json"
 
     private const val PREFS_NAME = "my_news_widget_prefs"
     private const val KEY_NEWS_URL = "news_json_url"
