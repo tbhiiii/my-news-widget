@@ -73,7 +73,10 @@ object ImageLoader {
                     setRequestProperty("Referer", referer)
                 }
             }
-            if (conn.responseCode != HttpURLConnection.HTTP_OK) return null
+            if (conn.responseCode != HttpURLConnection.HTTP_OK) {
+                android.util.Log.w("ImageLoader", "HTTP ${conn.responseCode} for $urlString")
+                return null
+            }
             val bytes = conn.inputStream.use { input ->
                 val buffer = ByteArrayOutputStream()
                 val chunk = ByteArray(8192)

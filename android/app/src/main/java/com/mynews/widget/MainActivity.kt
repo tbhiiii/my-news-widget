@@ -282,8 +282,10 @@ class MainActivity : AppCompatActivity() {
             ""
         }
 
+        val showStocks = selectedCategory == TAB_ALL || selectedCategory == "股票"
+
         // Only use overlay tvEmpty when there is no stocks header in RecyclerView
-        if (items.isEmpty() && payload.stocks.isEmpty()) {
+        if (items.isEmpty() && (!showStocks || payload.stocks.isEmpty())) {
             tvEmpty.text = emptyText
             tvEmpty.visibility = View.VISIBLE
         } else {
@@ -294,11 +296,18 @@ class MainActivity : AppCompatActivity() {
         if (!expandId.isNullOrEmpty()) {
             markAsRead(expandId)
         }
-        newsAdapter.submitData(payload.stocks, payload.marketStatus, payload.marketOpen, items, emptyText, expandId)
+        newsAdapter.submitData(
+            newStocks = if (showStocks) payload.stocks else emptyList(),
+            newMarketStatus = payload.marketStatus,
+            newMarketOpen = payload.marketOpen,
+            newItems = items,
+            newEmptyMessage = emptyText,
+            expandTargetId = expandId
+        )
         if (!expandId.isNullOrEmpty()) {
             val pos = items.indexOfFirst { it.id == expandId }
             if (pos >= 0) {
-                val adapterPos = if (payload.stocks.isNotEmpty()) pos + 1 else pos
+                val adapterPos = if (showStocks && payload.stocks.isNotEmpty()) pos + 1 else pos
                 recyclerNews.scrollToPosition(adapterPos)
                 pendingExpandNewsId = null
             }
