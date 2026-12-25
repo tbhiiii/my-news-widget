@@ -210,7 +210,7 @@ class MainActivity : AppCompatActivity() {
     private fun renderNewsList() {
         val payload = currentPayload
         if (payload == null) {
-            newsAdapter.submitData(emptyList(), emptyList(), null)
+            newsAdapter.submitData(emptyList(), "", false, emptyList(), null)
             tvEmpty.text = getString(R.string.label_empty_news)
             tvEmpty.visibility = View.VISIBLE
             return
@@ -234,7 +234,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         val expandId = pendingExpandNewsId
-        newsAdapter.submitData(payload.stocks, items, expandId)
+        newsAdapter.submitData(payload.stocks, payload.marketStatus, payload.marketOpen, items, expandId)
         if (!expandId.isNullOrEmpty()) {
             val pos = items.indexOfFirst { it.id == expandId }
             if (pos >= 0) {
@@ -307,11 +307,21 @@ class MainActivity : AppCompatActivity() {
     ) : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
 
         private var stocks: List<StockItem> = emptyList()
+        private var marketStatus: String = ""
+        private var marketOpen: Boolean = false
         private var items: List<NewsItem> = emptyList()
         private var expandedId: String? = null
 
-        fun submitData(newStocks: List<StockItem>, newItems: List<NewsItem>, expandTargetId: String?) {
+        fun submitData(
+            newStocks: List<StockItem>,
+            newMarketStatus: String,
+            newMarketOpen: Boolean,
+            newItems: List<NewsItem>,
+            expandTargetId: String?
+        ) {
             stocks = newStocks
+            marketStatus = newMarketStatus
+            marketOpen = newMarketOpen
             items = newItems
             if (!expandTargetId.isNullOrEmpty()) {
                 expandedId = expandTargetId
@@ -338,7 +348,7 @@ class MainActivity : AppCompatActivity() {
 
         override fun onBindViewHolder(holder: RecyclerView.ViewHolder, position: Int) {
             if (holder is StocksHeaderHolder) {
-                holder.bind(stocks)
+                holder.bind(stocks, marketStatus, marketOpen)
                 return
             }
 
@@ -369,9 +379,21 @@ class MainActivity : AppCompatActivity() {
         }
 
         class StocksHeaderHolder(view: View) : RecyclerView.ViewHolder(view) {
+            private val tvMarketStatus: TextView = view.findViewById(R.id.tv_market_status)
             private val container: LinearLayout = view.findViewById(R.id.stocks_rows_container)
 
-            fun bind(stocks: List<StockItem>) {
+            fun bind(stocks: List<StockItem>, marketStatus: String, marketOpen: Boolean) {
+                if (marketStatus == "休市中") {
+                    tvMarketStatus.text = "马股状态：休市中（休市期间不请求行情）"
+                    tvMarketStatus.setTextColor(ContextCompat.getColor(container.context, R.color.text_secondary))
+                } else if (marketOpen) {
+                    tvMarketStatus.text = "马股状态：交易中（每15分钟更新）"
+                    tvMarketStatus.setTextColor(ContextCompat.getColor(container.context, R.color.stock_up))
+                } else {
+                    tvMarketStatus.text = "马股状态：马股行情"
+                    tvMarketStatus.setTextColor(ContextCompat.getColor(container.context, R.color.text_secondary))
+                }
+
                 container.removeAllViews()
                 val ctx = container.context
                 val inflater = LayoutInflater.from(ctx)

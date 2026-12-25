@@ -239,7 +239,9 @@ class NewsWidgetProvider : AppWidgetProvider() {
                 null
             }
 
-            val displayTime = timeOverride ?: freshnessInfo?.widgetLabel ?: "--:--"
+            val baseTime = timeOverride ?: freshnessInfo?.widgetLabel ?: "--:--"
+            val closedTag = if (timeOverride == null && payload?.marketStatus == "休市中") " · 休市" else ""
+            val displayTime = "$baseTime$closedTag"
             val timeColorRes = when {
                 timeOverride == "刷新失败" -> R.color.stock_down
                 timeOverride != null -> R.color.text_secondary

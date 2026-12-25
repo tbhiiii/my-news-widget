@@ -45,6 +45,8 @@ data class FreshnessInfo(
 data class NewsPayload(
     val updatedAt: String,
     val updatedTimeShort: String,
+    val marketOpen: Boolean,
+    val marketStatus: String,
     val stocks: List<StockItem>,
     val topHeadlines: List<NewsItem>,
     val categories: Map<String, List<NewsItem>>
@@ -154,6 +156,8 @@ object NewsParser {
         return NewsPayload(
             updatedAt = updatedAt,
             updatedTimeShort = updatedTime,
+            marketOpen = root.optBoolean("market_open", false),
+            marketStatus = root.optString("market_status", ""),
             stocks = stocks,
             topHeadlines = topHeadlines,
             categories = categories

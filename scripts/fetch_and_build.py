@@ -741,11 +741,31 @@ def enrich_missing_summaries(articles: list[RawArticle], max_lookups: int = 16) 
         lookups += 1
 
 
-def fetch_malaysia_stocks(previous_stocks: list[dict[str, Any]] | None = None) -> list[dict[str, Any]]:
-    """Fetch Bursa Malaysia indices & blue-chip counters with Malaysian green-up/red-down signs."""
+def is_bursa_trading_window(now_my: datetime) -> bool:
+    """Return True if within Bursa Malaysia trading windows (Mon-Fri 08:55-12:35 or 14:25-17:10 UTC+8)."""
+    if now_my.weekday() >= 5:
+        return False
+    hhmm = now_my.hour * 100 + now_my.minute
+    return (855 <= hhmm <= 1235) or (1425 <= hhmm <= 1710)
+
+
+def fetch_malaysia_stocks(previous_stocks: list[dict[str, Any]] | None = None) -> tuple[list[dict[str, Any]], bool, str]:
+    """Fetch Bursa Malaysia indices & blue-chip counters; skip requests when market is closed."""
     prev_by_symbol = {s.get("symbol"): s for s in (previous_stocks or []) if isinstance(s, dict) and s.get("symbol")}
-    now_str = datetime.now(MY_TZ).strftime("%Y-%m-%d %H:%M")
+    now_my = datetime.now(MY_TZ)
+    now_str = now_my.strftime("%Y-%m-%d %H:%M")
+
+    # Skip yfinance requests during closed hours if we already have previous valid stock data
+    if not is_bursa_trading_window(now_my) and len(prev_by_symbol) == len(MALAYSIA_STOCKS):
+        preserved = []
+        for meta in MALAYSIA_STOCKS:
+            entry = dict(prev_by_symbol[meta["symbol"]])
+            entry["stale"] = False
+            preserved.append(entry)
+        return preserved, False, "休市中"
+
     results: list[dict[str, Any]] = []
+    latest_quote_date = None
 
     for meta in MALAYSIA_STOCKS:
         sym = meta["symbol"]
@@ -770,6 +790,8 @@ def fetch_malaysia_stocks(previous_stocks: list[dict[str, Any]] | None = None) -
                         try:
                             ts_my = ts_5m.tz_convert(MY_TZ) if ts_5m.tzinfo else ts_5m.replace(tzinfo=MY_TZ)
                             quote_as_of = ts_my.strftime("%Y-%m-%d %H:%M")
+                            if latest_quote_date is None or ts_my.date() > latest_quote_date:
+                                latest_quote_date = ts_my.date()
                             ts_1d = closes_1d.index[-1]
                             ts_1d_my = ts_1d.tz_convert(MY_TZ) if ts_1d.tzinfo else ts_1d.replace(tzinfo=MY_TZ)
                             if ts_my.date() > ts_1d_my.date():
@@ -813,7 +835,9 @@ def fetch_malaysia_stocks(previous_stocks: list[dict[str, Any]] | None = None) -
         if record is not None:
             results.append(record)
 
-    return results
+    market_open = is_bursa_trading_window(now_my) and (latest_quote_date == now_my.date())
+    market_status = "交易中" if market_open else "休市中"
+    return results, market_open, market_status
 
 
 def load_previous_payload(path: Path) -> dict[str, Any]:
@@ -908,12 +932,14 @@ def build_payload() -> dict[str, Any]:
         serialized_top = prev_payload["top_headlines"]
         serialized_categories = prev_payload.get("categories", serialized_categories)
 
-    stocks = fetch_malaysia_stocks(prev_payload.get("stocks"))
+    stocks, market_open, market_status = fetch_malaysia_stocks(prev_payload.get("stocks"))
 
     return {
         "updated_at": now_my.strftime("%Y-%m-%d %H:%M"),
         "updated_time": now_my.strftime("%H:%M"),
         "timezone": "Asia/Kuala_Lumpur (UTC+8)",
+        "market_open": market_open,
+        "market_status": market_status,
         "stocks": stocks,
         "top_headlines": serialized_top,
         "categories": serialized_categories,

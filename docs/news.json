@@ -1,7 +1,9 @@
 {
-  "updated_at": "2026-12-25 17:33",
-  "updated_time": "17:33",
+  "updated_at": "2026-12-25 17:40",
+  "updated_time": "17:40",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
+  "market_open": false,
+  "market_status": "休市中",
   "stocks": [
     {
       "symbol": "^KLSE",
@@ -82,20 +84,20 @@
       "url": "https://www.chinapress.com.my/20261225/%e5%ae%89%e5%8d%8e%ef%bc%9a%e5%a4%a7%e9%a9%ac%e7%bb%ad%e6%94%af%e6%8c%81%e7%bc%85%e5%92%8c%e5%b9%b3%e8%bf%9b%e7%a8%8b/",
       "source": "中国报",
       "category": "政治",
-      "published_at": "2026-12-25 17:33",
+      "published_at": "2026-12-25 17:40",
       "cluster_count": 3,
       "image_url": "https://www.chinapress.com.my/wp-content/uploads/2026/12/GN261225SYL01.jpg"
     },
     {
-      "id": "d1cc9775ba66",
-      "title": "【财经最热NOW】12月24日｜三高 抑郁症 在列 24类病症医药费享万元减免",
-      "summary": "糖尿病、高血压、高血脂、病态肥胖及重度抑郁症等，均列入内陆税收局最新公布的24类严重疾病及医疗情况名单，纳税人为本身、配偶或子女支付的合格医药费，可享有最高1万令吉的个人所得税减免。",
-      "url": "https://www.enanyang.my/news/20261224/Finance/1496679",
-      "source": "南洋商报",
+      "id": "952fd7d4da61",
+      "title": "CIMB调整每日线上转账限额 降至1000令吉",
+      "summary": "（吉隆坡25日讯）联昌银行宣布，从即日起调整3项交易的预设限额，涉及每日线上转账、国际汇款及自动提款机跨行转账，但这项调整仅限于过去从未更改原有预设交易限额的客户。该银行发布通告指出，手机应用程式CIMB OCTO和CIMB Clicks网页版的每日预设转账限额，包括二维码转账，但不包括个人名下不同户头之间的转账，将从原本的5000令吉下调至1000令吉。透过上述应用程式和网页进行的国际电汇和SpeedSend每日合并预设限额，也将从…",
+      "url": "https://www.chinapress.com.my/20261225/cimb%e8%b0%83%e6%95%b4%e6%af%8f%e6%97%a5%e7%ba%bf%e4%b8%8a%e8%bd%ac%e8%b4%a6%e9%99%90%e9%a2%9d-%e9%99%8d%e8%87%b31000%e4%bb%a4%e5%90%89/",
+      "source": "中国报",
       "category": "财经",
-      "published_at": "2026-12-25 17:33",
-      "cluster_count": 2,
-      "image_url": "https://vega.enanyang.my/wp-content/uploads/2026/12/NOW261225a5030.jpg"
+      "published_at": "2026-12-25 17:40",
+      "cluster_count": 3,
+      "image_url": "https://www.chinapress.com.my/wp-content/uploads/2026/12/261226CMKfb58a-CIMB.jpg"
     },
     {
       "id": "e4cda254b44f",
@@ -104,18 +106,18 @@
       "url": "https://perak.sinchew.com.my/news/20261225/perak/8232119",
       "source": "星洲网",
       "category": "股票",
-      "published_at": "2026-12-25 17:33",
+      "published_at": "2026-12-25 17:40",
       "cluster_count": 1,
       "image_url": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e680a1e6b19fe6b299e8b7afe5868de5baa6e997aae88080-ipohe6a087e5bf97e5b9b3e5ae89e5a49ce4baaee781af-2-aspect-ratio-1600-900.jpg"
     },
     {
       "id": "2e99a105d5af",
-      "title": "综述：士兵坠入士不拉士金河失踪，搜救工作正在进行中",
-      "summary": "吉隆坡，12月25日（马新社讯）——今日凌晨1点30分左右，一名马来西亚陆军（TDM）士兵在柔佛州丹绒士利（Tanjung Sedili）执行军事演习的站岗任务时，不慎坠入士利河（Sungai Sedili），目前下落不明。",
+      "title": "综述：士兵坠入柔佛州士不拉士金宜河失踪，搜救工作正在进行中",
+      "summary": "吉隆坡，12月25日（马新社讯）——今日凌晨1时30分左右，一名马来西亚陆军（TDM）官兵在柔佛州丹绒士利（Tanjung Sedili）执行军事演习的站岗任务时，不慎坠入士利河（Sungai Sedili），目前下落不明。",
       "url": "https://www.bernama.com/en/news.php?id=2651877",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-25 17:33",
+      "published_at": "2026-12-25 17:40",
       "cluster_count": 1,
       "image_url": "https://www.bernama.com/storage/photos/dee2f5595ef758b4a37e3e579ca08e036b2e26d8b93d6-medium"
     },
@@ -126,7 +128,7 @@
       "url": "https://www.sinchew.com.my/news/20261225/nation/8232511",
       "source": "星洲网",
       "category": "政治",
-      "published_at": "2026-12-25 17:33",
+      "published_at": "2026-12-25 17:40",
       "cluster_count": 3,
       "image_url": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/FB1225_support.jpg"
     }
@@ -140,7 +142,7 @@
         "url": "https://www.chinapress.com.my/20261225/%e5%ae%89%e5%8d%8e%ef%bc%9a%e5%a4%a7%e9%a9%ac%e7%bb%ad%e6%94%af%e6%8c%81%e7%bc%85%e5%92%8c%e5%b9%b3%e8%bf%9b%e7%a8%8b/",
         "source": "中国报",
         "category": "政治",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 3,
         "image_url": "https://www.chinapress.com.my/wp-content/uploads/2026/12/GN261225SYL01.jpg"
       },
@@ -151,7 +153,7 @@
         "url": "https://www.sinchew.com.my/news/20261225/nation/8232511",
         "source": "星洲网",
         "category": "政治",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 3,
         "image_url": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/FB1225_support.jpg"
       },
@@ -162,7 +164,7 @@
         "url": "https://www.malaysiakini.com/news/917180-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%86%8D%E5%A3%B0%E7%B4%A2%E6%B2%99%E5%B7%B4%E5%A4%A7%E9%A9%AC%E5%A4%96%E4%BA%A4%E9%83%A8%E6%96%A5%E6%AF%AB%E6%97%A0%E6%A0%B9%E6%8D%AE",
         "source": "当今大马",
         "category": "政治",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 2,
         "image_url": "https://s.malaysiakini.com/i/fWAKbgEDnTChxqlGm5zcLikE-Uk=/900x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/06/8bdc0d92e75a29764e28cbb2a10fdb8c.png"
       },
@@ -173,23 +175,34 @@
         "url": "https://www.bernama.com/man/news.php?id=2651834",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 2,
         "image_url": "https://www.bernama.com/storage/photos/fee5befa2d0fd802ee4e7ade76e723906acb0afb106b9-medium"
       },
       {
         "id": "dde8f60fe247",
         "title": "总检察长：没有解散议会的理由，应遵守五年支持协议——安瓦尔",
-        "summary": "兰卡威，12月25日（马新社讯）——马来西亚总理拿督斯里·安瓦尔·易卜拉欣表示，目前没有必要解散议会，因为MADANI政府继续得到大多数议员的鼎力支持。",
+        "summary": "兰卡威，12月25日（马新社讯）——马来西亚总理安瓦尔·易卜拉欣（Datuk Seri Anwar Ibrahim）表示，目前没有必要解散议会，因为MADANI政府继续得到大多数议员的鼎力支持。",
         "url": "https://www.bernama.com/en/news.php?id=2651894",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": "https://www.bernama.com/storage/photos/f9590015ea331e8655f600e4e52cdb2e6b2e267ca052d-medium"
       }
     ],
     "财经": [
+      {
+        "id": "952fd7d4da61",
+        "title": "CIMB调整每日线上转账限额 降至1000令吉",
+        "summary": "（吉隆坡25日讯）联昌银行宣布，从即日起调整3项交易的预设限额，涉及每日线上转账、国际汇款及自动提款机跨行转账，但这项调整仅限于过去从未更改原有预设交易限额的客户。该银行发布通告指出，手机应用程式CIMB OCTO和CIMB Clicks网页版的每日预设转账限额，包括二维码转账，但不包括个人名下不同户头之间的转账，将从原本的5000令吉下调至1000令吉。透过上述应用程式和网页进行的国际电汇和SpeedSend每日合并预设限额，也将从…",
+        "url": "https://www.chinapress.com.my/20261225/cimb%e8%b0%83%e6%95%b4%e6%af%8f%e6%97%a5%e7%ba%bf%e4%b8%8a%e8%bd%ac%e8%b4%a6%e9%99%90%e9%a2%9d-%e9%99%8d%e8%87%b31000%e4%bb%a4%e5%90%89/",
+        "source": "中国报",
+        "category": "财经",
+        "published_at": "2026-12-25 17:40",
+        "cluster_count": 3,
+        "image_url": "https://www.chinapress.com.my/wp-content/uploads/2026/12/261226CMKfb58a-CIMB.jpg"
+      },
       {
         "id": "d1cc9775ba66",
         "title": "【财经最热NOW】12月24日｜三高 抑郁症 在列 24类病症医药费享万元减免",
@@ -197,7 +210,7 @@
         "url": "https://www.enanyang.my/news/20261224/Finance/1496679",
         "source": "南洋商报",
         "category": "财经",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 2,
         "image_url": "https://vega.enanyang.my/wp-content/uploads/2026/12/NOW261225a5030.jpg"
       },
@@ -208,7 +221,7 @@
         "url": "https://www.enanyang.my/news/20261224/Finance/1496553",
         "source": "南洋商报",
         "category": "财经",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 2,
         "image_url": "https://vega.enanyang.my/wp-content/uploads/2026/12/hasil2312.jpg"
       },
@@ -219,7 +232,7 @@
         "url": "https://www.enanyang.my/news/20261224/Finance/1496853",
         "source": "南洋商报",
         "category": "财经",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": "https://vega.enanyang.my/wp-content/uploads/2026/12/NYSE5275.jpg"
       },
@@ -230,20 +243,9 @@
         "url": "https://www.enanyang.my/news/20261224/Finance/1496669",
         "source": "南洋商报",
         "category": "财经",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": "https://vega.enanyang.my/wp-content/uploads/2026/12/Screenshot-2026-12-24-2053153850.jpg"
-      },
-      {
-        "id": "a6a3dc11ad15",
-        "title": "2002万售Wacoal股权 华丽山陈唱料获利1000万",
-        "summary": "连续多年蒙亏的华丽山陈唱控股（WARISAN，5016，主板消费股）宣布，以2002万令吉现金脱售大马Wacoal 50%股权予日本Wacoal，退出双方在大马的女性内衣零售联营业务，预计从中取得1000万令吉脱售收益。",
-        "url": "https://www.enanyang.my/news/20261224/Finance/1496780",
-        "source": "南洋商报",
-        "category": "财经",
-        "published_at": "2026-12-25 17:33",
-        "cluster_count": 1,
-        "image_url": "https://vega.enanyang.my/wp-content/uploads/2026/12/WARISAN-TC2943-aspect-ratio-600-3153803.jpg"
       }
     ],
     "股票": [
@@ -254,7 +256,7 @@
         "url": "https://perak.sinchew.com.my/news/20261225/perak/8232119",
         "source": "星洲网",
         "category": "股票",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e680a1e6b19fe6b299e8b7afe5868de5baa6e997aae88080-ipohe6a087e5bf97e5b9b3e5ae89e5a49ce4baaee781af-2-aspect-ratio-1600-900.jpg"
       }
@@ -262,12 +264,12 @@
     "社会": [
       {
         "id": "2e99a105d5af",
-        "title": "综述：士兵坠入士不拉士金河失踪，搜救工作正在进行中",
-        "summary": "吉隆坡，12月25日（马新社讯）——今日凌晨1点30分左右，一名马来西亚陆军（TDM）士兵在柔佛州丹绒士利（Tanjung Sedili）执行军事演习的站岗任务时，不慎坠入士利河（Sungai Sedili），目前下落不明。",
+        "title": "综述：士兵坠入柔佛州士不拉士金宜河失踪，搜救工作正在进行中",
+        "summary": "吉隆坡，12月25日（马新社讯）——今日凌晨1时30分左右，一名马来西亚陆军（TDM）官兵在柔佛州丹绒士利（Tanjung Sedili）执行军事演习的站岗任务时，不慎坠入士利河（Sungai Sedili），目前下落不明。",
         "url": "https://www.bernama.com/en/news.php?id=2651877",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": "https://www.bernama.com/storage/photos/dee2f5595ef758b4a37e3e579ca08e036b2e26d8b93d6-medium"
       },
@@ -278,7 +280,7 @@
         "url": "https://www.enanyang.my/news/20261224/Finance/1496551",
         "source": "南洋商报",
         "category": "社会",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": "https://vega.enanyang.my/wp-content/uploads/2026/12/penang8535.jpg"
       },
@@ -289,7 +291,7 @@
         "url": "https://www.chinapress.com.my/20261225/%e6%ad%bb%e4%ba%a1%e4%ba%ba%e6%95%b0%e7%ba%a6%e5%87%ba%e7%94%9f%e7%9a%84%e4%b8%a4%e5%80%8d-%e9%a9%ac%e6%96%af%e5%85%8b%ef%bc%9a%e6%97%a5%e6%9c%ac%e6%ad%a3%e8%b5%b0%e5%90%91%e8%a1%b0%e4%ba%a1/",
         "source": "中国报",
         "category": "社会",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": ""
       },
@@ -300,7 +302,7 @@
         "url": "https://www.chinapress.com.my/20261225/%e5%87%8c%e6%99%a8%e5%86%9b%e8%ae%ad%e6%89%a7%e5%8b%a4%e4%b8%8d%e6%85%8e%e5%9d%a0%e6%b2%b3-%e9%99%86%e5%86%9b%e5%a4%b1%e8%b8%aa%e7%94%9f%e6%ad%bb%e6%9c%aa%e5%8d%9c/",
         "source": "中国报",
         "category": "社会",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": ""
       },
@@ -311,7 +313,7 @@
         "url": "https://www.sinchew.com.my/news/20261225/nation/8232473",
         "source": "星洲网",
         "category": "社会",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": ""
       }
@@ -324,29 +326,29 @@
         "url": "https://www.sinchew.com.my/news/20261225/international/8232557",
         "source": "星洲网",
         "category": "综合",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 2,
         "image_url": ""
       },
       {
         "id": "3ec3bd8cbae0",
-        "title": "一般消息：东海岸铁路线 (ECRL) 在文冬至马兰段发生电缆被盗事件后，服务已全面恢复",
-        "summary": "吉隆坡，12月25日（马新社讯）——东海岸铁路（ECRL）列车服务在今天发生沿文冬-马兰段电缆被剪断和盗窃的事件后曾一度中断，现已恢复正常运营。",
+        "title": "一般消息：东海岸铁路 (ECRL) 在文冬至马兰路段发生电缆被盗事件后，服务已全面恢复",
+        "summary": "吉隆坡12月25日讯（马新社）——东海岸铁路（ECRL）列车服务在今天发生沿文冬-马兰段电缆被剪断和盗窃的事件后曾一度中断，现已恢复正常运营。",
         "url": "https://www.bernama.com/en/news.php?id=2651887",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": ""
       },
       {
         "id": "4610e264bb60",
-        "title": "世界：日本数字厅称9000个国民身份证号码可能已泄露",
-        "summary": "东京，12月25日（马新社-共同社）——在未经授权访问日本政府端口后，约9000人的国民身份证号码（称为“我的号码”）以及约30万人的个人信息可能已被泄露。",
+        "title": "世界：日本数字厅称9000人的国民身份证号码可能已泄露",
+        "summary": "东京，12月25日（马新社-共同社）——在未经授权访问日本政府门户网站后，约9000人的国民身份证号码（称为“我的号码”）以及约30万人的个人信息可能已被泄露。",
         "url": "https://www.bernama.com/en/news.php?id=2651886",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": ""
       },
@@ -357,18 +359,18 @@
         "url": "https://www.bernama.com/en/news.php?id=2651885",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": ""
       },
       {
         "id": "50c6317b3529",
         "title": "世界：在韩国海关网站的AI辅助黑客攻击中，86万人的数据可能已被泄露",
-        "summary": "首尔，12月25日（马新社-韩联社）——据估计，在一次针对韩国旅客报关网站的涉及人工智能（AI）的网络攻击中，约有86万人的个人信息可能已被泄露。",
+        "summary": "首尔，12月25日（马新社-韩联社）——在一次针对韩国旅客报关网站的涉及人工智能（AI）的网络攻击中，估计有86万人的个人信息可能已被泄露。",
         "url": "https://www.bernama.com/en/news.php?id=2651884",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-25 17:33",
+        "published_at": "2026-12-25 17:40",
         "cluster_count": 1,
         "image_url": ""
       }
