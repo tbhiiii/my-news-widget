@@ -3,6 +3,7 @@ package com.mynews.widget
 import org.json.JSONArray
 import org.json.JSONObject
 import java.text.SimpleDateFormat
+import java.util.Calendar
 import java.util.Locale
 import java.util.TimeZone
 
@@ -16,15 +17,16 @@ data class StockItem(
     val changeDisplay: String,
     val changeSign: String,
     val asOf: String,
-    val stale: Boolean
+    val stale: Boolean,
+    val isCustom: Boolean = false
 ) {
     fun formatChangeWithDiff(): String {
         val diffAbs = kotlin.math.abs(change)
         val decimals = if (unit == "FX") 3 else 2
         val diffText = when (changeSign) {
-            "up" -> "+${String.format(java.util.Locale.US, "%.${decimals}f", diffAbs)}"
-            "down" -> "-${String.format(java.util.Locale.US, "%.${decimals}f", diffAbs)}"
-            else -> String.format(java.util.Locale.US, "%.${decimals}f", 0.0)
+            "up" -> "+${String.format(Locale.US, "%.${decimals}f", diffAbs)}"
+            "down" -> "-${String.format(Locale.US, "%.${decimals}f", diffAbs)}"
+            else -> String.format(Locale.US, "%.${decimals}f", 0.0)
         }
         return "$diffText ($changeDisplay)"
     }
@@ -40,6 +42,18 @@ data class NewsItem(
     val publishedAt: String,
     val clusterCount: Int = 1,
     val imageUrl: String = ""
+)
+
+data class TopicGroup(
+    val topicId: String,
+    val topicTitle: String,
+    val category: String,
+    val hotScore: Double,
+    val hotLevel: String,
+    val sourceCount: Int,
+    val articleCount: Int,
+    val latestAt: String,
+    val articles: List<NewsItem>
 )
 
 enum class DataFreshness {
@@ -62,7 +76,8 @@ data class NewsPayload(
     val marketStatus: String,
     val stocks: List<StockItem>,
     val topHeadlines: List<NewsItem>,
-    val categories: Map<String, List<NewsItem>>
+    val categories: Map<String, List<NewsItem>>,
+    val topics: List<TopicGroup> = emptyList()
 ) {
     fun allUniqueNews(): List<NewsItem> {
         val seenIds = LinkedHashSet<String>()
@@ -88,9 +103,16 @@ data class NewsPayload(
 object TimeHelper {
     private val myTz: TimeZone = TimeZone.getTimeZone("GMT+8")
 
+    fun isBursaTradingWindow(nowMs: Long = System.currentTimeMillis()): Boolean {
+        val cal = Calendar.getInstance(myTz).apply { timeInMillis = nowMs }
+        val dow = cal.get(Calendar.DAY_OF_WEEK)
+        if (dow == Calendar.SATURDAY || dow == Calendar.SUNDAY) return false
+        val hhmm = cal.get(Calendar.HOUR_OF_DAY) * 100 + cal.get(Calendar.MINUTE)
+        return (hhmm in 855..1235) || (hhmm in 1425..1710)
+    }
+
     fun compactDateTime(raw: String): String {
         val trimmed = raw.trim()
-        // Convert "2026-12-25 16:05" -> "12-25 16:05"
         return if (trimmed.length >= 16 && trimmed[4] == '-' && trimmed[7] == '-') {
             trimmed.substring(5, 16)
         } else {
@@ -166,6 +188,8 @@ object NewsParser {
             }
         }
 
+        val topics = parseTopics(root.optJSONArray("topics"))
+
         return NewsPayload(
             updatedAt = updatedAt,
             updatedTimeShort = updatedTime,
@@ -173,7 +197,8 @@ object NewsParser {
             marketStatus = root.optString("market_status", ""),
             stocks = stocks,
             topHeadlines = topHeadlines,
-            categories = categories
+            categories = categories,
+            topics = topics
         )
     }
 
@@ -219,6 +244,30 @@ object NewsParser {
                     publishedAt = obj.optString("published_at", ""),
                     clusterCount = obj.optInt("cluster_count", 1).coerceAtLeast(1),
                     imageUrl = obj.optString("image_url", "").trim()
+                )
+            )
+        }
+        return list
+    }
+
+    private fun parseTopics(arr: JSONArray?): List<TopicGroup> {
+        if (arr == null) return emptyList()
+        val list = ArrayList<TopicGroup>(arr.length())
+        for (i in 0 until arr.length()) {
+            val obj = arr.optJSONObject(i) ?: continue
+            val title = obj.optString("topic_title", "").trim()
+            if (title.isEmpty()) continue
+            list.add(
+                TopicGroup(
+                    topicId = obj.optString("topic_id", title.hashCode().toString()),
+                    topicTitle = title,
+                    category = obj.optString("category", "综合"),
+                    hotScore = obj.optDouble("hot_score", 0.0),
+                    hotLevel = obj.optString("hot_level", "持续关注"),
+                    sourceCount = obj.optInt("source_count", 1).coerceAtLeast(1),
+                    articleCount = obj.optInt("article_count", 1).coerceAtLeast(1),
+                    latestAt = obj.optString("latest_at", ""),
+                    articles = parseNewsArray(obj.optJSONArray("articles"))
                 )
             )
         }

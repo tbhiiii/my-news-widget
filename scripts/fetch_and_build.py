@@ -33,6 +33,7 @@ except Exception:
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 OUTPUT_PATH = ROOT_DIR / "docs" / "news.json"
+RECENT_POOL_PATH = ROOT_DIR / "docs" / "recent_pool.json"
 
 HEADERS = {
     "User-Agent": (
@@ -853,6 +854,191 @@ def load_previous_payload(path: Path) -> dict[str, Any]:
         return {}
 
 
+def fetch_google_trends_my() -> set[str]:
+    """Fetch free Malaysia trending keywords from Google Trends RSS (best effort)."""
+    url = "https://trends.google.com/trending/rss?geo=MY"
+    keywords: set[str] = set()
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=6)
+        if resp.status_code != 200:
+            return keywords
+        feed = feedparser.parse(resp.content)
+        for entry in feed.entries[:25]:
+            title = clean_text(entry.get("title", "")).lower()
+            if len(title) >= 2:
+                keywords.add(title)
+    except Exception:
+        pass
+    return keywords
+
+
+def load_recent_pool(now_my: datetime) -> list[dict[str, Any]]:
+    """Load rolling 72-hour article pool from docs/recent_pool.json."""
+    if not RECENT_POOL_PATH.exists():
+        return []
+    try:
+        raw = json.loads(RECENT_POOL_PATH.read_text(encoding="utf-8"))
+        if not isinstance(raw, list):
+            return []
+        cutoff = now_my - timedelta(hours=72)
+        kept: list[dict[str, Any]] = []
+        for item in raw:
+            if not isinstance(item, dict) or not item.get("url") or not item.get("title"):
+                continue
+            dt = parse_datetime_my(item.get("published_at"), fallback=now_my)
+            if dt >= cutoff:
+                kept.append(item)
+        return kept
+    except Exception:
+        return []
+
+
+def merge_into_pool(
+    existing_pool: list[dict[str, Any]],
+    fresh_articles: list[RawArticle],
+    now_my: datetime,
+    max_items: int = 160,
+) -> list[dict[str, Any]]:
+    """Merge newly fetched serialized articles into the 72h rolling pool."""
+    cutoff = now_my - timedelta(hours=72)
+    by_url: dict[str, dict[str, Any]] = {}
+
+    for item in existing_pool:
+        url = str(item.get("url", "")).strip()
+        if not url:
+            continue
+        dt = parse_datetime_my(item.get("published_at"), fallback=now_my)
+        if dt >= cutoff:
+            by_url[url] = dict(item)
+
+    for art in fresh_articles:
+        ser = serialize_article(art)
+        url = ser["url"]
+        prev = by_url.get(url)
+        if prev is not None:
+            if (not ser["summary"] or ser["summary"] == DEFAULT_SUMMARY_FALLBACK) and prev.get("summary"):
+                ser["summary"] = prev["summary"]
+            if not ser["image_url"] and prev.get("image_url"):
+                ser["image_url"] = prev["image_url"]
+        by_url[url] = ser
+
+    merged = list(by_url.values())
+    merged.sort(key=lambda x: str(x.get("published_at", "")), reverse=True)
+    return merged[:max_items]
+
+
+def _recency_decay(latest_dt: datetime, now_my: datetime) -> float:
+    age_hours = max(0.0, (now_my - latest_dt).total_seconds() / 3600.0)
+    if age_hours <= 12.0:
+        return 1.0
+    if age_hours <= 24.0:
+        return 0.85
+    if age_hours <= 48.0:
+        return 0.65
+    return 0.45
+
+
+def _pick_topic_title(items: list[dict[str, Any]]) -> str:
+    """Select the clearest representative Chinese title from a topic cluster."""
+    preferred_sources = {"星洲网", "南洋商报", "中国报", "东方日报", "当今大马", "马新社"}
+    ranked = sorted(
+        items,
+        key=lambda a: (
+            not str(a.get("title", "")).startswith("世界："),
+            a.get("source") in preferred_sources,
+            12 <= len(str(a.get("title", ""))) <= 34,
+            bool(a.get("image_url")),
+            str(a.get("published_at", "")),
+        ),
+        reverse=True,
+    )
+    return str(ranked[0].get("title", "")).strip()
+
+
+def build_topics(
+    pool_items: list[dict[str, Any]],
+    trend_keywords: set[str],
+    now_my: datetime,
+    limit: int = 10,
+) -> list[dict[str, Any]]:
+    """Cluster 72h pool articles into ranked hot topics with objective hot_score."""
+    clusters: list[list[dict[str, Any]]] = []
+    for item in pool_items:
+        title = str(item.get("title", "")).strip()
+        if not title or not is_chinese_text(title, min_cjk=4):
+            continue
+        matched_cluster = None
+        for cluster in clusters:
+            if any(are_titles_similar(title, str(member.get("title", ""))) for member in cluster):
+                matched_cluster = cluster
+                break
+        if matched_cluster is not None:
+            if all(m.get("url") != item.get("url") for m in matched_cluster):
+                matched_cluster.append(item)
+        else:
+            clusters.append([item])
+
+    raw_topics: list[dict[str, Any]] = []
+    multi_clusters = [c for c in clusters if len(c) >= 2]
+    chosen_clusters = list(multi_clusters)
+    if len(chosen_clusters) < 3:
+        singles = [
+            c for c in clusters
+            if len(c) == 1 and not str(c[0].get("title", "")).startswith("世界：")
+        ]
+        singles.sort(key=lambda c: str(c[0].get("published_at", "")), reverse=True)
+        for s in singles:
+            chosen_clusters.append(s)
+            if len(chosen_clusters) >= 5:
+                break
+
+    for cluster in chosen_clusters:
+        cluster.sort(key=lambda x: str(x.get("published_at", "")), reverse=True)
+        sources = {str(x.get("source", "")).strip() for x in cluster if x.get("source")}
+        source_count = len(sources)
+        article_count = len(cluster)
+        topic_title = _pick_topic_title(cluster)
+        latest_str = str(cluster[0].get("published_at", now_my.strftime("%Y-%m-%d %H:%M")))
+        latest_dt = parse_datetime_my(latest_str, fallback=now_my)
+
+        title_l = topic_title.lower()
+        trend_hit = any(kw in title_l for kw in trend_keywords if len(kw) >= 2)
+        base_score = source_count * 10.0 + article_count * 3.0 + (8.0 if trend_hit else 0.0)
+        hot_score = round(base_score * _recency_decay(latest_dt, now_my), 1)
+
+        cat_counts: dict[str, int] = {}
+        for x in cluster:
+            c = str(x.get("category", "综合"))
+            cat_counts[c] = cat_counts.get(c, 0) + 1
+        dominant_cat = max(cat_counts.items(), key=lambda kv: kv[1])[0]
+        topic_id = hashlib.sha1(topic_title.encode("utf-8")).hexdigest()[:12]
+
+        raw_topics.append(
+            {
+                "topic_id": topic_id,
+                "topic_title": topic_title,
+                "category": dominant_cat,
+                "hot_score": hot_score,
+                "hot_level": "持续关注",
+                "source_count": source_count,
+                "article_count": article_count,
+                "latest_at": latest_str,
+                "articles": cluster[:8],
+            }
+        )
+
+    raw_topics.sort(key=lambda t: (t["hot_score"], t["source_count"], t["latest_at"]), reverse=True)
+    top_topics = raw_topics[:limit]
+    for idx, t in enumerate(top_topics):
+        if t["source_count"] >= 3 or (idx < 3 and t["hot_score"] >= 25.0):
+            t["hot_level"] = "全马焦点"
+        elif t["source_count"] >= 2:
+            t["hot_level"] = "热门关注"
+        else:
+            t["hot_level"] = "持续关注"
+    return top_topics
+
+
 def build_payload() -> dict[str, Any]:
     """Run full data collection, translation, deduplication, and stock fetch pipeline."""
     prev_payload = load_previous_payload(OUTPUT_PATH)
@@ -921,9 +1107,9 @@ def build_payload() -> dict[str, Any]:
     top_objects = build_top_headlines(deduped, limit=5)
     selected_objects.extend(top_objects)
 
-    # Deduplicate object identities for summary enrichment
+    # Deduplicate object identities for summary and image enrichment
     unique_selected = list({id(obj): obj for obj in selected_objects}.values())
-    enrich_missing_summaries(unique_selected, max_lookups=12)
+    enrich_missing_summaries(unique_selected, max_lookups=28)
 
     serialized_categories = {
         cat: [serialize_article(a) for a in items] for cat, items in categories.items()
@@ -934,6 +1120,19 @@ def build_payload() -> dict[str, Any]:
     if not serialized_top and prev_payload.get("top_headlines"):
         serialized_top = prev_payload["top_headlines"]
         serialized_categories = prev_payload.get("categories", serialized_categories)
+
+    # Update 72h rolling pool and build ranked cross-outlet hot topics
+    existing_pool = load_recent_pool(now_my)
+    # Seed pool from enriched unique_selected + all zh_articles so multi-outlet clusters are retained
+    pool_source = list(zh_articles)
+    enriched_by_url = {a.url: a for a in unique_selected}
+    pool_source = [enriched_by_url.get(a.url, a) for a in pool_source]
+    merged_pool = merge_into_pool(existing_pool, pool_source, now_my, max_items=160)
+    RECENT_POOL_PATH.parent.mkdir(parents=True, exist_ok=True)
+    RECENT_POOL_PATH.write_text(json.dumps(merged_pool, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    trend_keywords = fetch_google_trends_my()
+    topics = build_topics(merged_pool, trend_keywords, now_my, limit=10)
 
     stocks, market_open, market_status = fetch_malaysia_stocks(prev_payload.get("stocks"))
 
@@ -946,6 +1145,7 @@ def build_payload() -> dict[str, Any]:
         "stocks": stocks,
         "top_headlines": serialized_top,
         "categories": serialized_categories,
+        "topics": topics,
         "sources_status": sources_status,
     }
 

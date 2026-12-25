@@ -10,9 +10,11 @@ import android.util.TypedValue
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.CheckBox
 import android.widget.EditText
 import android.widget.ImageView
 import android.widget.LinearLayout
+import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
@@ -42,6 +44,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var newsAdapter: NewsAdapter
 
     private var currentPayload: NewsPayload? = null
+    private var customStocks: List<StockItem> = emptyList()
     private var selectedCategory: String = TAB_ALL
     private var pendingExpandNewsId: String? = null
     private var lastFetchElapsedMs: Long = 0L
@@ -74,6 +77,7 @@ class MainActivity : AppCompatActivity() {
 
         tabViews = linkedMapOf(
             TAB_ALL to findViewById(R.id.tab_all),
+            TAB_HOT to findViewById(R.id.tab_hot),
             "政治" to findViewById(R.id.tab_politics),
             "财经" to findViewById(R.id.tab_finance),
             "股票" to findViewById(R.id.tab_stocks),
@@ -84,7 +88,9 @@ class MainActivity : AppCompatActivity() {
             scope = lifecycleScope,
             onOpenUrl = { url -> openExternalBrowser(url) },
             onShare = { item -> shareNewsItem(item) },
-            onMarkRead = { id -> markAsRead(id) }
+            onMarkRead = { id -> markAsRead(id) },
+            onStockClick = { stock -> showStockDetailDialog(stock) },
+            onManageStocks = { showManageWatchlistDialog() }
         )
         newsAdapter.setExtraLargeFont(isExtraLargeFont)
         newsAdapter.setReadIds(readIds)
@@ -106,6 +112,7 @@ class MainActivity : AppCompatActivity() {
         swipeRefresh.setOnRefreshListener { manualRefresh() }
 
         pendingExpandNewsId = intent?.getStringExtra(NewsWidgetProvider.EXTRA_NEWS_ID)
+        customStocks = StockWatchlist.loadCachedQuotes(this)
 
         NewsRepository.loadCached(this)?.let { cached ->
             currentPayload = cached
@@ -170,7 +177,7 @@ class MainActivity : AppCompatActivity() {
     private fun selectCategory(category: String) {
         selectedCategory = category
         updateTabStyles()
-        renderNewsList()
+        renderContent()
     }
 
     private fun updateTabStyles() {
@@ -198,9 +205,12 @@ class MainActivity : AppCompatActivity() {
         val previousUpdatedAt = currentPayload?.updatedAt
         swipeRefresh.isRefreshing = true
         lifecycleScope.launch {
-            val result = withContext(Dispatchers.IO) {
-                NewsRepository.fetchAndCache(applicationContext)
+            val (result, updatedCustom) = withContext(Dispatchers.IO) {
+                val r = NewsRepository.fetchAndCache(applicationContext)
+                val c = StockWatchlist.refreshCustomStocks(applicationContext, onlyMissing = false)
+                r to c
             }
+            customStocks = updatedCustom
             swipeRefresh.isRefreshing = false
             when (result) {
                 is NewsRepository.FetchResult.Success -> {
@@ -255,15 +265,44 @@ class MainActivity : AppCompatActivity() {
             tvStatusBanner.visibility = View.GONE
         }
 
-        renderNewsList()
+        renderContent()
     }
 
-    private fun renderNewsList() {
+    private fun combinedStocks(payload: NewsPayload): List<StockItem> {
+        val existingSymbols = payload.stocks.map { it.symbol }.toSet()
+        val extras = customStocks.filterNot { it.symbol in existingSymbols }
+        return payload.stocks + extras
+    }
+
+    private fun renderContent() {
         val payload = currentPayload
         if (payload == null) {
-            newsAdapter.submitData(emptyList(), "", false, emptyList(), "", null)
+            newsAdapter.submitData(emptyList(), "", false, emptyList(), emptyList(), "", null)
             tvEmpty.text = getString(R.string.label_empty_news)
             tvEmpty.visibility = View.VISIBLE
+            return
+        }
+
+        val showStocks = selectedCategory == TAB_ALL || selectedCategory == "股票"
+        val displayStocks = if (showStocks) combinedStocks(payload) else emptyList()
+
+        if (selectedCategory == TAB_HOT) {
+            val topics = payload.topics
+            if (topics.isEmpty()) {
+                tvEmpty.text = getString(R.string.label_empty_topics)
+                tvEmpty.visibility = View.VISIBLE
+            } else {
+                tvEmpty.visibility = View.GONE
+            }
+            newsAdapter.submitData(
+                newStocks = emptyList(),
+                newMarketStatus = payload.marketStatus,
+                newMarketOpen = payload.marketOpen,
+                newItems = emptyList(),
+                newTopics = topics,
+                newEmptyMessage = "",
+                expandTargetId = null
+            )
             return
         }
 
@@ -282,10 +321,7 @@ class MainActivity : AppCompatActivity() {
             ""
         }
 
-        val showStocks = selectedCategory == TAB_ALL || selectedCategory == "股票"
-
-        // Only use overlay tvEmpty when there is no stocks header in RecyclerView
-        if (items.isEmpty() && (!showStocks || payload.stocks.isEmpty())) {
+        if (items.isEmpty() && displayStocks.isEmpty()) {
             tvEmpty.text = emptyText
             tvEmpty.visibility = View.VISIBLE
         } else {
@@ -297,31 +333,150 @@ class MainActivity : AppCompatActivity() {
             markAsRead(expandId)
         }
         newsAdapter.submitData(
-            newStocks = if (showStocks) payload.stocks else emptyList(),
+            newStocks = displayStocks,
             newMarketStatus = payload.marketStatus,
             newMarketOpen = payload.marketOpen,
             newItems = items,
+            newTopics = emptyList(),
             newEmptyMessage = emptyText,
             expandTargetId = expandId
         )
         if (!expandId.isNullOrEmpty()) {
             val pos = items.indexOfFirst { it.id == expandId }
             if (pos >= 0) {
-                val adapterPos = if (showStocks && payload.stocks.isNotEmpty()) pos + 1 else pos
+                val adapterPos = if (displayStocks.isNotEmpty()) pos + 1 else pos
                 recyclerNews.scrollToPosition(adapterPos)
                 pendingExpandNewsId = null
             }
         }
     }
 
+    private fun showStockDetailDialog(stock: StockItem) {
+        val statusText = when {
+            stock.unit == "FX" -> "外汇参考价"
+            currentPayload?.marketStatus == "休市中" -> "马股休市中（最新收盘）"
+            currentPayload?.marketOpen == true -> "马股交易中"
+            else -> "参考行情"
+        }
+        val priceLine = if (stock.unit == "FX") "RM ${stock.priceDisplay}" else stock.priceDisplay
+        val msg = buildString {
+            append("名称：${stock.name} (${stock.symbol})\n")
+            append("最新：$priceLine\n")
+            append("涨跌：${stock.formatChangeWithDiff()}\n")
+            if (stock.asOf.isNotEmpty()) {
+                append("时间：${stock.asOf} (UTC+8)\n")
+            }
+            append("状态：$statusText")
+        }
+
+        val builder = AlertDialog.Builder(this)
+            .setTitle(stock.shortName)
+            .setMessage(msg)
+            .setPositiveButton("查看详细走势") { _, _ ->
+                val url = "https://finance.yahoo.com/quote/${Uri.encode(stock.symbol)}"
+                openExternalBrowser(url)
+            }
+            .setNegativeButton("关闭", null)
+
+        if (stock.isCustom) {
+            builder.setNeutralButton("移除自选") { _, _ ->
+                StockWatchlist.removeEntry(this, stock.symbol)
+                customStocks = StockWatchlist.loadCachedQuotes(this)
+                renderContent()
+                Toast.makeText(this, "已移除 ${stock.shortName}", Toast.LENGTH_SHORT).show()
+            }
+        }
+
+        val dialog = builder.show()
+        dialog.findViewById<TextView>(android.R.id.message)?.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18f)
+    }
+
+    private fun showManageWatchlistDialog() {
+        val currentEntries = StockWatchlist.loadEntries(this)
+        val currentSymbols = currentEntries.map { it.symbol }.toMutableSet()
+        val popularSymbols = StockWatchlist.POPULAR_BURSA_STOCKS.map { it.symbol }.toSet()
+        val customManualEntries = currentEntries.filterNot { it.symbol in popularSymbols }
+
+        val pad = (18 * resources.displayMetrics.density).toInt()
+        val container = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(pad, pad / 2, pad, pad / 2)
+        }
+
+        val hint = TextView(this).apply {
+            text = "勾选常用马股，或输入4位股票代号（如 5225）："
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setTextColor(ContextCompat.getColor(this@MainActivity, R.color.text_primary))
+        }
+        container.addView(hint)
+
+        val codeInput = EditText(this).apply {
+            this.hint = "输入代号，例如 5225"
+            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 17f)
+        }
+        container.addView(codeInput)
+
+        val checkBoxes = ArrayList<Pair<WatchlistEntry, CheckBox>>()
+        for (entry in StockWatchlist.POPULAR_BURSA_STOCKS) {
+            val cb = CheckBox(this).apply {
+                text = "${entry.shortName} (${entry.symbol.removeSuffix(".KL")})"
+                textSize = 17f
+                isChecked = entry.symbol in currentSymbols
+            }
+            checkBoxes.add(entry to cb)
+            container.addView(cb)
+        }
+
+        for (manual in customManualEntries) {
+            val cb = CheckBox(this).apply {
+                text = "${manual.shortName} (${manual.symbol.removeSuffix(".KL")})"
+                textSize = 17f
+                isChecked = true
+            }
+            checkBoxes.add(manual to cb)
+            container.addView(cb)
+        }
+
+        val scroll = ScrollView(this).apply { addView(container) }
+
+        AlertDialog.Builder(this)
+            .setTitle("管理自选股票")
+            .setView(scroll)
+            .setPositiveButton("保存并更新") { _, _ ->
+                val selected = checkBoxes.filter { it.second.isChecked }.map { it.first }.toMutableList()
+                val rawCode = codeInput.text.toString().trim()
+                if (rawCode.isNotEmpty()) {
+                    val norm = StockWatchlist.normalizeBursaSymbol(rawCode)
+                    if (norm.isNotEmpty()) {
+                        selected.add(WatchlistEntry(norm, norm.removeSuffix(".KL")))
+                    } else {
+                        Toast.makeText(this, "代号格式无效，请输入4位数字（如 5225）", Toast.LENGTH_LONG).show()
+                    }
+                }
+                StockWatchlist.saveEntries(this, selected)
+                customStocks = StockWatchlist.loadCachedQuotes(this)
+                renderContent()
+                lifecycleScope.launch {
+                    val refreshed = withContext(Dispatchers.IO) {
+                        StockWatchlist.refreshCustomStocks(applicationContext, onlyMissing = true)
+                    }
+                    customStocks = refreshed
+                    renderContent()
+                    Toast.makeText(this@MainActivity, "自选股已更新", Toast.LENGTH_SHORT).show()
+                }
+            }
+            .setNegativeButton("取消", null)
+            .show()
+    }
+
     private fun openExternalBrowser(url: String) {
         if (!url.startsWith("https://") && !url.startsWith("http://")) {
-            Toast.makeText(this, "无效的文章链接", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, "无效的链接", Toast.LENGTH_SHORT).show()
             return
         }
         try {
-            val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url))
-            startActivity(intent)
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
         } catch (_: Exception) {
             Toast.makeText(this, "未找到可用的浏览器", Toast.LENGTH_SHORT).show()
         }
@@ -387,15 +542,19 @@ class MainActivity : AppCompatActivity() {
         private val scope: CoroutineScope,
         private val onOpenUrl: (String) -> Unit,
         private val onShare: (NewsItem) -> Unit,
-        private val onMarkRead: (String) -> Unit
+        private val onMarkRead: (String) -> Unit,
+        private val onStockClick: (StockItem) -> Unit,
+        private val onManageStocks: () -> Unit
     ) : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
 
         private var stocks: List<StockItem> = emptyList()
         private var marketStatus: String = ""
         private var marketOpen: Boolean = false
         private var items: List<NewsItem> = emptyList()
+        private var topics: List<TopicGroup> = emptyList()
         private var emptyMessage: String = ""
         private var expandedId: String? = null
+        private var expandedTopicId: String? = null
         private var extraLargeFont: Boolean = false
         private var readIds: Set<String> = emptySet()
 
@@ -414,6 +573,7 @@ class MainActivity : AppCompatActivity() {
             newMarketStatus: String,
             newMarketOpen: Boolean,
             newItems: List<NewsItem>,
+            newTopics: List<TopicGroup>,
             newEmptyMessage: String,
             expandTargetId: String?
         ) {
@@ -421,6 +581,7 @@ class MainActivity : AppCompatActivity() {
             marketStatus = newMarketStatus
             marketOpen = newMarketOpen
             items = newItems
+            topics = newTopics
             emptyMessage = newEmptyMessage
             if (!expandTargetId.isNullOrEmpty()) {
                 expandedId = expandTargetId
@@ -429,15 +590,18 @@ class MainActivity : AppCompatActivity() {
         }
 
         private fun hasStocksHeader(): Boolean = stocks.isNotEmpty()
+        private fun isTopicMode(): Boolean = topics.isNotEmpty()
         private fun hasEmptyRow(): Boolean = hasStocksHeader() && items.isEmpty() && emptyMessage.isNotEmpty()
 
         override fun getItemViewType(position: Int): Int {
+            if (isTopicMode()) return VIEW_TYPE_TOPIC
             if (hasStocksHeader() && position == 0) return VIEW_TYPE_STOCKS_HEADER
             if (hasEmptyRow() && position == 1) return VIEW_TYPE_EMPTY
             return VIEW_TYPE_NEWS
         }
 
         override fun getItemCount(): Int {
+            if (isTopicMode()) return topics.size
             val headerCount = if (hasStocksHeader()) 1 else 0
             val bodyCount = if (items.isNotEmpty()) items.size else if (hasEmptyRow()) 1 else 0
             return headerCount + bodyCount
@@ -448,23 +612,95 @@ class MainActivity : AppCompatActivity() {
             return when (viewType) {
                 VIEW_TYPE_STOCKS_HEADER -> StocksHeaderHolder(inflater.inflate(R.layout.item_stocks_header, parent, false))
                 VIEW_TYPE_EMPTY -> EmptyHolder(inflater.inflate(R.layout.item_empty_state, parent, false))
+                VIEW_TYPE_TOPIC -> TopicViewHolder(inflater.inflate(R.layout.item_topic, parent, false))
                 else -> NewsViewHolder(inflater.inflate(R.layout.item_news, parent, false))
             }
         }
 
         override fun onBindViewHolder(holder: RecyclerView.ViewHolder, position: Int) {
-            if (holder is StocksHeaderHolder) {
-                holder.bind(stocks, marketStatus, marketOpen)
-                return
+            when (holder) {
+                is StocksHeaderHolder -> holder.bind(stocks, marketStatus, marketOpen, onStockClick, onManageStocks)
+                is EmptyHolder -> holder.bind(emptyMessage)
+                is TopicViewHolder -> bindTopic(holder, position)
+                is NewsViewHolder -> bindNews(holder, position)
             }
-            if (holder is EmptyHolder) {
-                holder.bind(emptyMessage)
-                return
+        }
+
+        private fun bindTopic(holder: TopicViewHolder, position: Int) {
+            val topic = topics[position]
+            val ctx = holder.itemView.context
+            val isExpanded = topic.topicId == expandedTopicId
+
+            val fire = if (topic.hotLevel == "全马焦点") "🔥🔥 " else if (topic.hotLevel == "热门关注") "🔥 " else "• "
+            holder.tvBadge.text = "NO.${position + 1} $fire${topic.hotLevel} · ${topic.sourceCount}家报社 · ${topic.articleCount}篇"
+            val badgeColor = when (topic.hotLevel) {
+                "全马焦点" -> R.color.stock_down
+                "热门关注" -> R.color.status_stale_warn
+                else -> R.color.text_secondary
+            }
+            holder.tvBadge.setTextColor(ContextCompat.getColor(ctx, badgeColor))
+
+            holder.tvTitle.text = topic.topicTitle
+            holder.tvTitle.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (extraLargeFont) 25f else 21f)
+            val compactTime = TimeHelper.compactDateTime(topic.latestAt)
+            val toggleHint = if (isExpanded) "点击收起报道" else "点击查看各报社报道 ›"
+            holder.tvMeta.text = "[${topic.category}] 最新 $compactTime · $toggleHint"
+
+            holder.layoutArticles.visibility = if (isExpanded) View.VISIBLE else View.GONE
+            holder.layoutArticles.removeAllViews()
+
+            if (isExpanded) {
+                val inflater = LayoutInflater.from(ctx)
+                val density = ctx.resources.displayMetrics.density
+                for (art in topic.articles) {
+                    val divider = View(ctx).apply {
+                        layoutParams = LinearLayout.LayoutParams(
+                            LinearLayout.LayoutParams.MATCH_PARENT,
+                            (1 * density).toInt().coerceAtLeast(1)
+                        ).apply {
+                            topMargin = (8 * density).toInt()
+                            bottomMargin = (8 * density).toInt()
+                        }
+                        setBackgroundColor(ContextCompat.getColor(ctx, R.color.divider_light))
+                    }
+                    holder.layoutArticles.addView(divider)
+
+                    val row = inflater.inflate(R.layout.item_news, holder.layoutArticles, false)
+                    val tvMeta = row.findViewById<TextView>(R.id.tv_news_meta)
+                    val tvTitle = row.findViewById<TextView>(R.id.tv_news_title)
+                    val ivThumb = row.findViewById<ImageView>(R.id.iv_news_thumb)
+                    val detail = row.findViewById<View>(R.id.layout_news_detail)
+                    val tvSummary = row.findViewById<TextView>(R.id.tv_news_summary)
+                    val btnOpen = row.findViewById<TextView>(R.id.btn_open_url)
+                    val btnShare = row.findViewById<TextView>(R.id.btn_share)
+
+                    tvMeta.text = "${art.source} · ${TimeHelper.compactDateTime(art.publishedAt)}"
+                    tvTitle.text = art.title
+                    tvTitle.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (extraLargeFont) 21f else 18f)
+                    tvSummary.text = art.summary
+                    tvSummary.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (extraLargeFont) 19f else 16f)
+                    detail.visibility = View.VISIBLE
+
+                    if (art.imageUrl.startsWith("https://")) {
+                        ImageLoader.load(scope, ivThumb, art.imageUrl, art.url)
+                    } else {
+                        ivThumb.visibility = View.GONE
+                    }
+                    btnOpen.setOnClickListener { onOpenUrl(art.url) }
+                    btnShare.setOnClickListener { onShare(art) }
+                    holder.layoutArticles.addView(row)
+                }
             }
 
+            holder.itemView.setOnClickListener {
+                expandedTopicId = if (isExpanded) null else topic.topicId
+                notifyDataSetChanged()
+            }
+        }
+
+        private fun bindNews(newsHolder: NewsViewHolder, position: Int) {
             val newsPos = if (hasStocksHeader()) position - 1 else position
             val item = items[newsPos]
-            val newsHolder = holder as NewsViewHolder
             val ctx = newsHolder.itemView.context
             val isExpanded = item.id == expandedId
             val isRead = readIds.contains(item.id)
@@ -518,11 +754,26 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
+        class TopicViewHolder(view: View) : RecyclerView.ViewHolder(view) {
+            val tvBadge: TextView = view.findViewById(R.id.tv_topic_badge)
+            val tvTitle: TextView = view.findViewById(R.id.tv_topic_title)
+            val tvMeta: TextView = view.findViewById(R.id.tv_topic_meta)
+            val layoutArticles: LinearLayout = view.findViewById(R.id.layout_topic_articles)
+        }
+
         class StocksHeaderHolder(view: View) : RecyclerView.ViewHolder(view) {
             private val tvMarketStatus: TextView = view.findViewById(R.id.tv_market_status)
+            private val btnManageStocks: TextView = view.findViewById(R.id.btn_manage_stocks)
+            private val fxContainer: LinearLayout = view.findViewById(R.id.fx_rows_container)
             private val container: LinearLayout = view.findViewById(R.id.stocks_rows_container)
 
-            fun bind(stocks: List<StockItem>, marketStatus: String, marketOpen: Boolean) {
+            fun bind(
+                allStocks: List<StockItem>,
+                marketStatus: String,
+                marketOpen: Boolean,
+                onStockClick: (StockItem) -> Unit,
+                onManageStocks: () -> Unit
+            ) {
                 val ctx = container.context
                 when {
                     marketStatus == "休市中" -> {
@@ -538,38 +789,85 @@ class MainActivity : AppCompatActivity() {
                         tvMarketStatus.setTextColor(ContextCompat.getColor(ctx, R.color.text_secondary))
                     }
                 }
+                btnManageStocks.setOnClickListener { onManageStocks() }
 
+                val fxItems = allStocks.filter { it.unit == "FX" }
+                val equityItems = allStocks.filterNot { it.unit == "FX" }
+
+                // Compact side-by-side FX rate bar at the top (USD/MYR & SGD/MYR)
+                fxContainer.removeAllViews()
+                if (fxItems.isNotEmpty()) {
+                    fxContainer.visibility = View.VISIBLE
+                    for ((i, fx) in fxItems.withIndex()) {
+                        val cell = LinearLayout(ctx).apply {
+                            orientation = LinearLayout.VERTICAL
+                            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+                            setOnClickListener { onStockClick(fx) }
+                        }
+                        val tvLabel = TextView(ctx).apply {
+                            text = fx.name
+                            setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
+                            setTextColor(ContextCompat.getColor(ctx, R.color.text_secondary))
+                            setTypeface(typeface, android.graphics.Typeface.BOLD)
+                        }
+                        val tvVal = TextView(ctx).apply {
+                            text = "RM ${fx.priceDisplay}"
+                            setTextSize(TypedValue.COMPLEX_UNIT_SP, 17f)
+                            setTextColor(ContextCompat.getColor(ctx, R.color.text_primary))
+                            setTypeface(typeface, android.graphics.Typeface.BOLD)
+                        }
+                        cell.addView(tvLabel)
+                        cell.addView(tvVal)
+                        fxContainer.addView(cell)
+
+                        if (i < fxItems.lastIndex) {
+                            val sep = View(ctx).apply {
+                                val density = ctx.resources.displayMetrics.density
+                                layoutParams = LinearLayout.LayoutParams(
+                                    (1 * density).toInt().coerceAtLeast(1),
+                                    LinearLayout.LayoutParams.MATCH_PARENT
+                                ).apply {
+                                    leftMargin = (8 * density).toInt()
+                                    rightMargin = (8 * density).toInt()
+                                }
+                                setBackgroundColor(ContextCompat.getColor(ctx, R.color.divider_light))
+                            }
+                            fxContainer.addView(sep)
+                        }
+                    }
+                } else {
+                    fxContainer.visibility = View.GONE
+                }
+
+                // Equity stock rows (default 5 + user custom watchlist), each clickable
                 container.removeAllViews()
                 val inflater = LayoutInflater.from(ctx)
-                for ((index, stock) in stocks.withIndex()) {
+                for ((index, stock) in equityItems.withIndex()) {
                     val row = inflater.inflate(R.layout.item_stock_chip, container, false)
                     val tvName = row.findViewById<TextView>(R.id.tv_stock_name)
                     val tvPrice = row.findViewById<TextView>(R.id.tv_stock_price)
                     val tvChange = row.findViewById<TextView>(R.id.tv_stock_change)
 
-                    tvName.text = stock.shortName
-                    tvPrice.text = if (stock.unit == "FX") "RM ${stock.priceDisplay}" else stock.priceDisplay
+                    val customMark = if (stock.isCustom) " ★" else ""
+                    tvName.text = "${stock.shortName}$customMark"
+                    tvPrice.text = stock.priceDisplay
 
-                    if (stock.unit == "FX") {
-                        tvChange.text = "1${stock.name.take(2)}兑令吉 (${stock.formatChangeWithDiff()})"
-                        tvChange.setTextColor(ContextCompat.getColor(ctx, R.color.text_secondary))
-                    } else {
-                        val arrow = when (stock.changeSign) {
-                            "up" -> "▲"
-                            "down" -> "▼"
-                            else -> "•"
-                        }
-                        val colorRes = when (stock.changeSign) {
-                            "up" -> R.color.stock_up
-                            "down" -> R.color.stock_down
-                            else -> R.color.stock_flat
-                        }
-                        tvChange.text = "$arrow ${stock.formatChangeWithDiff()}"
-                        tvChange.setTextColor(ContextCompat.getColor(ctx, colorRes))
+                    val arrow = when (stock.changeSign) {
+                        "up" -> "▲"
+                        "down" -> "▼"
+                        else -> "•"
                     }
+                    val colorRes = when (stock.changeSign) {
+                        "up" -> R.color.stock_up
+                        "down" -> R.color.stock_down
+                        else -> R.color.stock_flat
+                    }
+                    tvChange.text = "$arrow ${stock.formatChangeWithDiff()}"
+                    tvChange.setTextColor(ContextCompat.getColor(ctx, colorRes))
 
+                    row.setOnClickListener { onStockClick(stock) }
                     container.addView(row)
-                    if (index < stocks.lastIndex) {
+                    if (index < equityItems.lastIndex) {
                         val divider = View(ctx).apply {
                             layoutParams = LinearLayout.LayoutParams(
                                 LinearLayout.LayoutParams.MATCH_PARENT,
@@ -598,11 +896,13 @@ class MainActivity : AppCompatActivity() {
             private const val VIEW_TYPE_STOCKS_HEADER = 0
             private const val VIEW_TYPE_EMPTY = 1
             private const val VIEW_TYPE_NEWS = 2
+            private const val VIEW_TYPE_TOPIC = 3
         }
     }
 
     companion object {
         private const val TAB_ALL = "全部"
+        private const val TAB_HOT = "热点"
         private const val PREFS_UI = "my_news_ui_prefs"
         private const val KEY_EXTRA_LARGE_FONT = "extra_large_font"
         private const val KEY_READ_IDS = "read_news_ids"

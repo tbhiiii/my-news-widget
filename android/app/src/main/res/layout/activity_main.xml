@@ -73,70 +73,84 @@
             android:textStyle="bold" />
     </LinearLayout>
 
-    <!-- Category Tabs (Full-width equal tabs, zero horizontal clipping) -->
+    <!-- Category Tabs (6 equal tabs, zero horizontal clipping) -->
     <LinearLayout
         android:id="@+id/tabs_container"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:paddingLeft="14dp"
-        android:paddingRight="14dp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
         android:paddingBottom="10dp">
 
         <TextView
             android:id="@+id/tab_all"
             android:layout_width="0dp"
             android:layout_height="44dp"
-            android:layout_marginRight="6dp"
+            android:layout_marginRight="4dp"
             android:layout_weight="1"
             android:background="@drawable/tab_selected_bg"
             android:gravity="center"
             android:maxLines="1"
             android:text="@string/tab_all"
             android:textColor="@color/bg_white"
-            android:textSize="17sp"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tab_hot"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginRight="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/tab_unselected_bg"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/tab_hot"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
             android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tab_politics"
             android:layout_width="0dp"
             android:layout_height="44dp"
-            android:layout_marginRight="6dp"
+            android:layout_marginRight="4dp"
             android:layout_weight="1"
             android:background="@drawable/tab_unselected_bg"
             android:gravity="center"
             android:maxLines="1"
             android:text="@string/tab_politics"
             android:textColor="@color/text_primary"
-            android:textSize="17sp"
+            android:textSize="15sp"
             android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tab_finance"
             android:layout_width="0dp"
             android:layout_height="44dp"
-            android:layout_marginRight="6dp"
+            android:layout_marginRight="4dp"
             android:layout_weight="1"
             android:background="@drawable/tab_unselected_bg"
             android:gravity="center"
             android:maxLines="1"
             android:text="@string/tab_finance"
             android:textColor="@color/text_primary"
-            android:textSize="17sp"
+            android:textSize="15sp"
             android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tab_stocks"
             android:layout_width="0dp"
             android:layout_height="44dp"
-            android:layout_marginRight="6dp"
+            android:layout_marginRight="4dp"
             android:layout_weight="1"
             android:background="@drawable/tab_unselected_bg"
             android:gravity="center"
             android:maxLines="1"
             android:text="@string/tab_stocks"
             android:textColor="@color/text_primary"
-            android:textSize="17sp"
+            android:textSize="15sp"
             android:textStyle="bold" />
 
         <TextView
@@ -149,7 +163,7 @@
             android:maxLines="1"
             android:text="@string/tab_society"
             android:textColor="@color/text_primary"
-            android:textSize="17sp"
+            android:textSize="15sp"
             android:textStyle="bold" />
     </LinearLayout>
 

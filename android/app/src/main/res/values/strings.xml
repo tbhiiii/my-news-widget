@@ -3,10 +3,13 @@
     <string name="app_name">大马热闻</string>
     <string name="widget_description">马来西亚中文热门新闻与马股即时行情（白底大字护眼版）</string>
     <string name="tab_all">全部</string>
+    <string name="tab_hot">热点</string>
     <string name="tab_politics">政治</string>
     <string name="tab_finance">财经</string>
     <string name="tab_stocks">股票</string>
     <string name="tab_society">社会</string>
+    <string name="action_manage_stocks">+ 自选股</string>
+    <string name="label_empty_topics">暂无跨报社热点专题。</string>
     <string name="action_refresh">刷新</string>
     <string name="action_share">分享</string>
     <string name="action_font_large">大字</string>
