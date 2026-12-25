@@ -11,10 +11,13 @@
     <string name="action_settings">设置</string>
     <string name="action_open_source">查看原文</string>
     <string name="label_updating">更新中...</string>
+    <string name="label_up_to_date">已最新</string>
     <string name="label_updated_prefix">更新：</string>
     <string name="label_loading">正在读取最新新闻...</string>
     <string name="label_empty_news">暂无该分类新闻，请下拉刷新。</string>
-    <string name="label_setup_hint">请点击右上角「设置」填写您的 GitHub Pages news.json 网址</string>
+    <string name="label_setup_hint">请长按「大马热闻」标题填写 GitHub Pages news.json 网址</string>
+    <string name="label_stale_over_day">注意：资料已超过 1 天未更新，请检查网络或通知家人查看排程</string>
+    <string name="label_network_using_cache">网络连接失败，目前显示旧资料</string>
     <string name="widget_default_stock_1">隆综指 --</string>
     <string name="widget_default_stock_2">Maybank --</string>
     <string name="widget_default_stock_3">大众银行 --</string>

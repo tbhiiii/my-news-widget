@@ -9,4 +9,6 @@
     <color name="stock_down">#C62828</color>
     <color name="stock_flat">#555555</color>
     <color name="accent_dark">#111111</color>
+    <color name="status_stale_warn">#B45309</color>
+    <color name="chevron_muted">#888888</color>
 </resources>

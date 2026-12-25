@@ -6,6 +6,11 @@ import android.appwidget.AppWidgetProvider
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.os.Bundle
+import android.text.SpannableStringBuilder
+import android.text.Spanned
+import android.text.style.ForegroundColorSpan
+import android.text.style.RelativeSizeSpan
 import android.view.View
 import android.widget.RemoteViews
 import androidx.core.content.ContextCompat
@@ -20,7 +25,6 @@ class NewsWidgetProvider : AppWidgetProvider() {
     ) {
         if (appWidgetIds.isEmpty()) return
 
-        // Show cached content immediately while refreshing in background
         val cached = NewsRepository.loadCached(context)
         pushViews(context, appWidgetManager, appWidgetIds, cached, statusText = null)
 
@@ -47,6 +51,18 @@ class NewsWidgetProvider : AppWidgetProvider() {
         }
     }
 
+    override fun onAppWidgetOptionsChanged(
+        context: Context,
+        appWidgetManager: AppWidgetManager,
+        appWidgetId: Int,
+        newOptions: Bundle
+    ) {
+        super.onAppWidgetOptionsChanged(context, appWidgetManager, appWidgetId, newOptions)
+        val cached = NewsRepository.loadCached(context)
+        val views = buildRemoteViews(context, appWidgetManager, appWidgetId, cached, statusText = null, timeOverride = null)
+        appWidgetManager.updateAppWidget(appWidgetId, views)
+    }
+
     override fun onReceive(context: Context, intent: Intent) {
         super.onReceive(context, intent)
         val manager = AppWidgetManager.getInstance(context)
@@ -57,6 +73,20 @@ class NewsWidgetProvider : AppWidgetProvider() {
         when (intent.action) {
             ACTION_REFRESH -> {
                 val cached = NewsRepository.loadCached(context)
+                val cooldownSec = NewsRepository.getRemainingCooldownSeconds(context)
+                if (cooldownSec > 0) {
+                    pushViews(
+                        context,
+                        manager,
+                        ids,
+                        cached,
+                        statusText = null,
+                        timeOverride = context.getString(R.string.label_up_to_date)
+                    )
+                    return
+                }
+
+                NewsRepository.recordManualRefresh(context)
                 pushViews(
                     context,
                     manager,
@@ -103,17 +133,15 @@ class NewsWidgetProvider : AppWidgetProvider() {
         private val executor = Executors.newSingleThreadExecutor()
 
         private val stockSlotIds = arrayOf(
-            intArrayOf(R.id.widget_stock_0, R.id.widget_stock_name_0, R.id.widget_stock_chg_0),
-            intArrayOf(R.id.widget_stock_1, R.id.widget_stock_name_1, R.id.widget_stock_chg_1),
-            intArrayOf(R.id.widget_stock_2, R.id.widget_stock_name_2, R.id.widget_stock_chg_2)
+            intArrayOf(R.id.widget_stock_0, R.id.widget_stock_name_0, R.id.widget_stock_price_0, R.id.widget_stock_chg_0),
+            intArrayOf(R.id.widget_stock_1, R.id.widget_stock_name_1, R.id.widget_stock_price_1, R.id.widget_stock_chg_1)
         )
 
         private val newsRowIds = arrayOf(
             intArrayOf(R.id.widget_news_row_0, R.id.widget_news_text_0, 0),
             intArrayOf(R.id.widget_news_row_1, R.id.widget_news_text_1, R.id.widget_divider_1),
             intArrayOf(R.id.widget_news_row_2, R.id.widget_news_text_2, R.id.widget_divider_2),
-            intArrayOf(R.id.widget_news_row_3, R.id.widget_news_text_3, R.id.widget_divider_3),
-            intArrayOf(R.id.widget_news_row_4, R.id.widget_news_text_4, R.id.widget_divider_4)
+            intArrayOf(R.id.widget_news_row_3, R.id.widget_news_text_3, R.id.widget_divider_3)
         )
 
         fun triggerLocalRedraw(context: Context) {
@@ -121,6 +149,16 @@ class NewsWidgetProvider : AppWidgetProvider() {
                 action = ACTION_LOCAL_REDRAW
             }
             context.sendBroadcast(intent)
+        }
+
+        private fun maxHeadlinesForWidget(manager: AppWidgetManager, widgetId: Int): Int {
+            val options = manager.getAppWidgetOptions(widgetId)
+            val maxHeightDp = options.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 0)
+            return when {
+                maxHeightDp >= 350 -> 4
+                maxHeightDp >= 275 -> 3
+                else -> 2
+            }
         }
 
         private fun pushViews(
@@ -132,20 +170,30 @@ class NewsWidgetProvider : AppWidgetProvider() {
             timeOverride: String? = null
         ) {
             for (widgetId in appWidgetIds) {
-                val views = buildRemoteViews(context, payload, statusText, timeOverride)
+                val views = buildRemoteViews(context, manager, widgetId, payload, statusText, timeOverride)
                 manager.updateAppWidget(widgetId, views)
             }
         }
 
+        private fun formatHeadlineText(context: Context, category: String, title: String): CharSequence {
+            val tag = "[$category] "
+            val ssb = SpannableStringBuilder(tag).append(title)
+            val tagColor = ContextCompat.getColor(context, R.color.text_secondary)
+            ssb.setSpan(ForegroundColorSpan(tagColor), 0, tag.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            ssb.setSpan(RelativeSizeSpan(0.85f), 0, tag.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            return ssb
+        }
+
         private fun buildRemoteViews(
             context: Context,
+            manager: AppWidgetManager,
+            widgetId: Int,
             payload: NewsPayload?,
             statusText: String?,
             timeOverride: String?
         ): RemoteViews {
             val views = RemoteViews(context.packageName, R.layout.widget_news)
 
-            // Header title -> open MainActivity
             val openAppIntent = Intent(context, MainActivity::class.java).apply {
                 flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
             }
@@ -158,7 +206,6 @@ class NewsWidgetProvider : AppWidgetProvider() {
             views.setOnClickPendingIntent(R.id.widget_title, openAppPending)
             views.setOnClickPendingIntent(R.id.widget_stock_bar, openAppPending)
 
-            // Top-right time + refresh icon -> explicit broadcast to refresh
             val refreshIntent = Intent(context, NewsWidgetProvider::class.java).apply {
                 action = ACTION_REFRESH
             }
@@ -170,17 +217,31 @@ class NewsWidgetProvider : AppWidgetProvider() {
             )
             views.setOnClickPendingIntent(R.id.widget_refresh_area, refreshPending)
 
-            val displayTime = timeOverride ?: payload?.updatedTimeShort ?: "--:--"
-            views.setTextViewText(R.id.widget_updated_time, displayTime)
+            val freshnessInfo = if (payload != null) {
+                TimeHelper.evaluateFreshness(payload.updatedAt)
+            } else {
+                null
+            }
 
-            // Bind up to 3 core Malaysian stocks (Malaysian style: green up, red down)
+            val displayTime = timeOverride ?: freshnessInfo?.widgetLabel ?: "--:--"
+            val timeColorRes = when {
+                timeOverride != null -> R.color.text_secondary
+                freshnessInfo?.freshness == DataFreshness.STALE -> R.color.stock_down
+                freshnessInfo?.freshness == DataFreshness.DELAYED -> R.color.status_stale_warn
+                else -> R.color.text_secondary
+            }
+            views.setTextViewText(R.id.widget_updated_time, displayTime)
+            views.setTextColor(R.id.widget_updated_time, ContextCompat.getColor(context, timeColorRes))
+
+            // Bind 2 core Malaysian stocks in 3 stacked lines (zero truncation)
             val stocks = payload?.stocks.orEmpty()
             for (i in stockSlotIds.indices) {
-                val (containerId, nameId, chgId) = stockSlotIds[i]
+                val (containerId, nameId, priceId, chgId) = stockSlotIds[i]
                 if (i < stocks.size) {
                     val s = stocks[i]
                     views.setViewVisibility(containerId, View.VISIBLE)
-                    views.setTextViewText(nameId, "${s.shortName} ${s.priceDisplay}")
+                    views.setTextViewText(nameId, s.shortName)
+                    views.setTextViewText(priceId, s.priceDisplay)
                     val arrow = when (s.changeSign) {
                         "up" -> "▲"
                         "down" -> "▼"
@@ -200,29 +261,37 @@ class NewsWidgetProvider : AppWidgetProvider() {
                 }
             }
 
-            // Bind status hint or headlines
+            // Status / stale warning
             val headlines = payload?.topHeadlines.orEmpty()
-            if (headlines.isEmpty()) {
-                val hint = statusText
+            val effectiveHint = when {
+                headlines.isEmpty() -> statusText
                     ?: if (Config.isPlaceholderUrl(Config.getNewsUrl(context))) {
                         context.getString(R.string.label_setup_hint)
                     } else {
                         context.getString(R.string.widget_default_news_1)
                     }
+                freshnessInfo?.freshness == DataFreshness.STALE -> "注意：资料已超过 1 天未更新"
+                else -> null
+            }
+
+            if (effectiveHint != null) {
                 views.setViewVisibility(R.id.widget_status_hint, View.VISIBLE)
-                views.setTextViewText(R.id.widget_status_hint, hint)
+                views.setTextViewText(R.id.widget_status_hint, effectiveHint)
                 views.setOnClickPendingIntent(R.id.widget_status_hint, openAppPending)
             } else {
                 views.setViewVisibility(R.id.widget_status_hint, View.GONE)
             }
 
+            val maxRows = maxHeadlinesForWidget(manager, widgetId)
+            val visibleCount = minOf(headlines.size, maxRows, newsRowIds.size)
+
             for (i in newsRowIds.indices) {
                 val (rowId, textId, dividerId) = newsRowIds[i]
-                if (i < headlines.size) {
+                if (i < visibleCount) {
                     val item = headlines[i]
                     views.setViewVisibility(rowId, View.VISIBLE)
                     if (dividerId != 0) views.setViewVisibility(dividerId, View.VISIBLE)
-                    views.setTextViewText(textId, "[${item.category}] ${item.title}")
+                    views.setTextViewText(textId, formatHeadlineText(context, item.category, item.title))
 
                     val detailIntent = Intent(context, MainActivity::class.java).apply {
                         flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP

@@ -3,6 +3,7 @@ package com.mynews.widget
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.os.SystemClock
 import android.text.InputType
 import android.util.TypedValue
 import android.view.LayoutInflater
@@ -76,27 +77,30 @@ class MainActivity : AppCompatActivity() {
             view.setOnClickListener { selectCategory(category) }
         }
 
-        findViewById<TextView>(R.id.btn_refresh).setOnClickListener { refreshFromRemote() }
-        findViewById<TextView>(R.id.btn_settings).setOnClickListener { showUrlSettingsDialog() }
-        swipeRefresh.setOnRefreshListener { refreshFromRemote() }
+        findViewById<TextView>(R.id.btn_refresh).setOnClickListener { manualRefresh() }
+        // Long-press title to open URL settings (prevents accidental taps by elders)
+        findViewById<TextView>(R.id.tv_app_title).setOnLongClickListener {
+            showUrlSettingsDialog()
+            true
+        }
+        swipeRefresh.setOnRefreshListener { manualRefresh() }
 
         pendingExpandNewsId = intent?.getStringExtra(NewsWidgetProvider.EXTRA_NEWS_ID)
 
-        // Render cached data immediately for instant cold start
         NewsRepository.loadCached(this)?.let { cached ->
             currentPayload = cached
             renderPayload(cached)
         }
 
         updateTabStyles()
-        refreshFromRemote()
+        refreshFromRemote(isManual = false)
     }
 
     override fun onStart() {
         super.onStart()
-        val now = android.os.SystemClock.elapsedRealtime()
+        val now = SystemClock.elapsedRealtime()
         if (lastFetchElapsedMs > 0L && now - lastFetchElapsedMs > 60_000L) {
-            refreshFromRemote()
+            refreshFromRemote(isManual = false)
         }
     }
 
@@ -126,7 +130,18 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun refreshFromRemote() {
+    private fun manualRefresh() {
+        val remaining = NewsRepository.getRemainingCooldownSeconds(this)
+        if (remaining > 0) {
+            swipeRefresh.isRefreshing = false
+            Toast.makeText(this, "刚刚已更新，请等 ${remaining} 秒后再试", Toast.LENGTH_SHORT).show()
+            return
+        }
+        NewsRepository.recordManualRefresh(this)
+        refreshFromRemote(isManual = true)
+    }
+
+    private fun refreshFromRemote(isManual: Boolean) {
         swipeRefresh.isRefreshing = true
         lifecycleScope.launch {
             val result = withContext(Dispatchers.IO) {
@@ -135,18 +150,24 @@ class MainActivity : AppCompatActivity() {
             swipeRefresh.isRefreshing = false
             when (result) {
                 is NewsRepository.FetchResult.Success -> {
-                    lastFetchElapsedMs = android.os.SystemClock.elapsedRealtime()
+                    lastFetchElapsedMs = SystemClock.elapsedRealtime()
                     currentPayload = result.payload
-                    tvStatusBanner.visibility = View.GONE
                     renderPayload(result.payload)
                     NewsWidgetProvider.triggerLocalRedraw(applicationContext)
+                    if (isManual) {
+                        Toast.makeText(this@MainActivity, "已更新至最新内容", Toast.LENGTH_SHORT).show()
+                    }
                 }
                 is NewsRepository.FetchResult.Error -> {
-                    tvStatusBanner.visibility = View.VISIBLE
-                    tvStatusBanner.text = result.message
                     result.cached?.let {
                         currentPayload = it
                         renderPayload(it)
+                    }
+                    tvStatusBanner.visibility = View.VISIBLE
+                    tvStatusBanner.text = if (result.cached != null) {
+                        getString(R.string.label_network_using_cache)
+                    } else {
+                        result.message
                     }
                     if (currentPayload == null) {
                         tvUpdatedAt.text = "尚未连接数据源"
@@ -158,8 +179,22 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun renderPayload(payload: NewsPayload) {
-        val timeText = payload.updatedAt.ifEmpty { payload.updatedTimeShort }
-        tvUpdatedAt.text = getString(R.string.label_updated_prefix) + timeText
+        val info = TimeHelper.evaluateFreshness(payload.updatedAt)
+        tvUpdatedAt.text = getString(R.string.label_updated_prefix) + info.appLabel
+        val colorRes = when (info.freshness) {
+            DataFreshness.STALE -> R.color.stock_down
+            DataFreshness.DELAYED -> R.color.status_stale_warn
+            else -> R.color.text_secondary
+        }
+        tvUpdatedAt.setTextColor(ContextCompat.getColor(this, colorRes))
+
+        if (info.freshness == DataFreshness.STALE) {
+            tvStatusBanner.visibility = View.VISIBLE
+            tvStatusBanner.text = getString(R.string.label_stale_over_day)
+        } else {
+            tvStatusBanner.visibility = View.GONE
+        }
+
         renderStocks(payload.stocks)
         renderNewsList()
     }
@@ -167,30 +202,63 @@ class MainActivity : AppCompatActivity() {
     private fun renderStocks(stocks: List<StockItem>) {
         stocksContainer.removeAllViews()
         val inflater = LayoutInflater.from(this)
-        for (stock in stocks) {
-            val chip = inflater.inflate(R.layout.item_stock_chip, stocksContainer, false)
-            val tvName = chip.findViewById<TextView>(R.id.tv_stock_name)
-            val tvPrice = chip.findViewById<TextView>(R.id.tv_stock_price)
-            val tvChange = chip.findViewById<TextView>(R.id.tv_stock_change)
+        val density = resources.displayMetrics.density
+        val gapPx = (8 * density).toInt()
 
-            tvName.text = stock.shortName
-            tvPrice.text = stock.priceDisplay
-
-            val arrow = when (stock.changeSign) {
-                "up" -> "▲"
-                "down" -> "▼"
-                else -> "•"
+        var i = 0
+        while (i < stocks.size) {
+            val row = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply {
+                    bottomMargin = gapPx
+                }
             }
-            val colorRes = when (stock.changeSign) {
-                "up" -> R.color.stock_up
-                "down" -> R.color.stock_down
-                else -> R.color.stock_flat
-            }
-            val staleMark = if (stock.stale) " (休市)" else ""
-            tvChange.text = "$arrow ${stock.changeDisplay}$staleMark"
-            tvChange.setTextColor(ContextCompat.getColor(this, colorRes))
 
-            stocksContainer.addView(chip)
+            for (col in 0 until 2) {
+                val idx = i + col
+                if (idx < stocks.size) {
+                    val stock = stocks[idx]
+                    val chip = inflater.inflate(R.layout.item_stock_chip, row, false)
+                    val lp = chip.layoutParams as LinearLayout.LayoutParams
+                    if (col == 0) lp.rightMargin = gapPx / 2 else lp.leftMargin = gapPx / 2
+                    chip.layoutParams = lp
+
+                    val tvName = chip.findViewById<TextView>(R.id.tv_stock_name)
+                    val tvPrice = chip.findViewById<TextView>(R.id.tv_stock_price)
+                    val tvChange = chip.findViewById<TextView>(R.id.tv_stock_change)
+
+                    tvName.text = stock.shortName
+                    tvPrice.text = stock.priceDisplay
+
+                    val arrow = when (stock.changeSign) {
+                        "up" -> "▲"
+                        "down" -> "▼"
+                        else -> "•"
+                    }
+                    val colorRes = when (stock.changeSign) {
+                        "up" -> R.color.stock_up
+                        "down" -> R.color.stock_down
+                        else -> R.color.stock_flat
+                    }
+                    val staleMark = if (stock.stale) " (休市)" else ""
+                    tvChange.text = "$arrow ${stock.changeDisplay}$staleMark"
+                    tvChange.setTextColor(ContextCompat.getColor(this, colorRes))
+
+                    row.addView(chip)
+                } else {
+                    val spacer = View(this).apply {
+                        layoutParams = LinearLayout.LayoutParams(0, 1, 1f).apply {
+                            leftMargin = gapPx / 2
+                        }
+                    }
+                    row.addView(spacer)
+                }
+            }
+            stocksContainer.addView(row)
+            i += 2
         }
     }
 
@@ -264,14 +332,14 @@ class MainActivity : AppCompatActivity() {
             .setPositiveButton("保存并刷新") { _, _ ->
                 val entered = input.text.toString().trim()
                 if (Config.setNewsUrl(this, entered)) {
-                    refreshFromRemote()
+                    refreshFromRemote(isManual = true)
                 } else {
                     Toast.makeText(this, "请输入正确的 https:// 网址", Toast.LENGTH_LONG).show()
                 }
             }
             .setNeutralButton("恢复默认") { _, _ ->
                 Config.resetNewsUrl(this)
-                refreshFromRemote()
+                refreshFromRemote(isManual = true)
             }
             .setNegativeButton("取消", null)
             .show()
@@ -301,8 +369,10 @@ class MainActivity : AppCompatActivity() {
             val item = items[position]
             val isExpanded = item.id == expandedId
 
-            val timePart = if (item.publishedAt.isNotEmpty()) " · ${item.publishedAt}" else ""
-            holder.tvMeta.text = "[${item.category}] ${item.source}$timePart"
+            val compactTime = TimeHelper.compactDateTime(item.publishedAt)
+            val timePart = if (compactTime.isNotEmpty()) " · $compactTime" else ""
+            val hotPart = if (item.clusterCount >= 2) " · ${item.clusterCount}家报道" else ""
+            holder.tvMeta.text = "[${item.category}] ${item.source}$timePart$hotPart"
             holder.tvTitle.text = item.title
             holder.tvSummary.text = item.summary
             holder.layoutDetail.visibility = if (isExpanded) View.VISIBLE else View.GONE

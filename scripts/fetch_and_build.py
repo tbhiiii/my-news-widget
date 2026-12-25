@@ -122,7 +122,7 @@ def clean_text(text: str | None) -> str:
     return cleaned
 
 
-def truncate_summary(text: str, limit: int = 160) -> str:
+def truncate_summary(text: str, limit: int = 220) -> str:
     """Trim summary cleanly to a readable length."""
     text = clean_text(text)
     if len(text) <= limit:

@@ -16,7 +16,9 @@ android/.idea/
 *.keystore
 *.jks
 
-# OS / Editor
+# OS / Editor / Secrets
+.env
+.env.*
 .DS_Store
 Thumbs.db
 .vscode/

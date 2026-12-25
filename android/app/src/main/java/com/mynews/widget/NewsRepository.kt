@@ -10,12 +10,30 @@ import java.nio.charset.StandardCharsets
 object NewsRepository {
     private const val CACHE_PREFS = "my_news_cache"
     private const val KEY_LAST_JSON = "last_news_json"
+    private const val KEY_LAST_MANUAL_REFRESH_MS = "last_manual_refresh_ms"
     private const val CONNECT_TIMEOUT_MS = 10_000
     private const val READ_TIMEOUT_MS = 10_000
+    const val MANUAL_COOLDOWN_MS = 45_000L
 
     sealed class FetchResult {
         data class Success(val payload: NewsPayload) : FetchResult()
         data class Error(val message: String, val cached: NewsPayload?) : FetchResult()
+    }
+
+    fun getRemainingCooldownSeconds(context: Context): Int {
+        val lastMs = context.getSharedPreferences(CACHE_PREFS, Context.MODE_PRIVATE)
+            .getLong(KEY_LAST_MANUAL_REFRESH_MS, 0L)
+        if (lastMs <= 0L) return 0
+        val elapsed = System.currentTimeMillis() - lastMs
+        if (elapsed < 0L || elapsed >= MANUAL_COOLDOWN_MS) return 0
+        return ((MANUAL_COOLDOWN_MS - elapsed + 999L) / 1000L).toInt()
+    }
+
+    fun recordManualRefresh(context: Context) {
+        context.getSharedPreferences(CACHE_PREFS, Context.MODE_PRIVATE)
+            .edit()
+            .putLong(KEY_LAST_MANUAL_REFRESH_MS, System.currentTimeMillis())
+            .apply()
     }
 
     fun loadCached(context: Context): NewsPayload? {
@@ -36,7 +54,7 @@ object NewsRepository {
 
         if (Config.isPlaceholderUrl(urlString)) {
             return FetchResult.Error(
-                "尚未填写 GitHub Pages 网址，请点击右上角「设置」填入您的 news.json 链接。",
+                "尚未填写 GitHub Pages 网址，请长按「大马热闻」标题填入您的 news.json 链接。",
                 cached
             )
         }
@@ -79,7 +97,7 @@ object NewsRepository {
 
             FetchResult.Success(parsed)
         } catch (e: Exception) {
-            FetchResult.Error("网络连接超时或无法读取最新数据，已保留上次缓存内容。", cached)
+            FetchResult.Error("网络连接失败，目前显示旧资料。", cached)
         } finally {
             conn?.disconnect()
         }

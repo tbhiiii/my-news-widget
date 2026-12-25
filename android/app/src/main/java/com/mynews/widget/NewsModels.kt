@@ -2,6 +2,9 @@ package com.mynews.widget
 
 import org.json.JSONArray
 import org.json.JSONObject
+import java.text.SimpleDateFormat
+import java.util.Locale
+import java.util.TimeZone
 
 data class StockItem(
     val symbol: String,
@@ -21,7 +24,21 @@ data class NewsItem(
     val url: String,
     val source: String,
     val category: String,
-    val publishedAt: String
+    val publishedAt: String,
+    val clusterCount: Int = 1
+)
+
+enum class DataFreshness {
+    FRESH,
+    DELAYED,
+    STALE,
+    UNKNOWN
+}
+
+data class FreshnessInfo(
+    val freshness: DataFreshness,
+    val widgetLabel: String,
+    val appLabel: String
 )
 
 data class NewsPayload(
@@ -49,6 +66,66 @@ data class NewsPayload(
             }
         }
         return result
+    }
+}
+
+object TimeHelper {
+    private val myTz: TimeZone = TimeZone.getTimeZone("GMT+8")
+
+    fun compactDateTime(raw: String): String {
+        val trimmed = raw.trim()
+        // Convert "2026-12-25 16:05" -> "12-25 16:05"
+        return if (trimmed.length >= 16 && trimmed[4] == '-' && trimmed[7] == '-') {
+            trimmed.substring(5, 16)
+        } else {
+            trimmed
+        }
+    }
+
+    fun evaluateFreshness(updatedAt: String, nowMs: Long = System.currentTimeMillis()): FreshnessInfo {
+        val trimmed = updatedAt.trim()
+        if (trimmed.isEmpty()) {
+            return FreshnessInfo(DataFreshness.UNKNOWN, "--:--", "未知时间")
+        }
+        return try {
+            val parser = SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.US).apply {
+                timeZone = myTz
+                isLenient = false
+            }
+            val parsedDate = parser.parse(trimmed)
+                ?: return FreshnessInfo(DataFreshness.UNKNOWN, compactDateTime(trimmed), compactDateTime(trimmed))
+
+            val ageMs = nowMs - parsedDate.time
+            val ageMinutes = ageMs / 60_000L
+
+            val dayFmt = SimpleDateFormat("yyyy-MM-dd", Locale.US).apply { timeZone = myTz }
+            val hhmmFmt = SimpleDateFormat("HH:mm", Locale.US).apply { timeZone = myTz }
+            val mmddHhmmFmt = SimpleDateFormat("MM/dd HH:mm", Locale.US).apply { timeZone = myTz }
+
+            val isToday = dayFmt.format(parsedDate) == dayFmt.format(nowMs)
+            val hhmm = hhmmFmt.format(parsedDate)
+            val mmddHhmm = mmddHhmmFmt.format(parsedDate)
+
+            when {
+                ageMinutes > 24 * 60 -> FreshnessInfo(
+                    freshness = DataFreshness.STALE,
+                    widgetLabel = "已逾1天未更新",
+                    appLabel = "$mmddHhmm (已逾1天)"
+                )
+                ageMinutes >= 120 -> FreshnessInfo(
+                    freshness = DataFreshness.DELAYED,
+                    widgetLabel = if (isToday) "今日 $hhmm (较久)" else "$mmddHhmm (较久)",
+                    appLabel = if (isToday) "今日 $hhmm (较久)" else "$mmddHhmm (较久)"
+                )
+                else -> FreshnessInfo(
+                    freshness = DataFreshness.FRESH,
+                    widgetLabel = if (isToday) "今日 $hhmm" else mmddHhmm,
+                    appLabel = if (isToday) "今日 $hhmm" else mmddHhmm
+                )
+            }
+        } catch (_: Exception) {
+            FreshnessInfo(DataFreshness.UNKNOWN, compactDateTime(trimmed), compactDateTime(trimmed))
+        }
     }
 }
 
@@ -119,7 +196,8 @@ object NewsParser {
                     url = url,
                     source = obj.optString("source", ""),
                     category = obj.optString("category", "综合"),
-                    publishedAt = obj.optString("published_at", "")
+                    publishedAt = obj.optString("published_at", ""),
+                    clusterCount = obj.optInt("cluster_count", 1).coerceAtLeast(1)
                 )
             )
         }

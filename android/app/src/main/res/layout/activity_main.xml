@@ -6,7 +6,7 @@
     android:background="@color/bg_white"
     android:orientation="vertical">
 
-    <!-- Top App Header -->
+    <!-- Top App Header (Long-press title for URL settings to prevent elder mis-taps) -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -24,6 +24,7 @@
             android:orientation="vertical">
 
             <TextView
+                android:id="@+id/tv_app_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/app_name"
@@ -35,6 +36,8 @@
                 android:id="@+id/tv_updated_at"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:ellipsize="end"
                 android:text="@string/label_loading"
                 android:textColor="@color/text_secondary"
                 android:textSize="15sp" />
@@ -43,138 +46,109 @@
         <TextView
             android:id="@+id/btn_refresh"
             android:layout_width="wrap_content"
-            android:layout_height="44dp"
-            android:layout_marginRight="8dp"
+            android:layout_height="48dp"
             android:background="@drawable/btn_outline_bg"
             android:gravity="center"
-            android:minWidth="64dp"
-            android:paddingLeft="14dp"
-            android:paddingRight="14dp"
+            android:minWidth="76dp"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
             android:text="@string/action_refresh"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Category Tabs (Full-width equal tabs, zero horizontal clipping) -->
+    <LinearLayout
+        android:id="@+id/tabs_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingLeft="14dp"
+        android:paddingRight="14dp"
+        android:paddingBottom="10dp">
+
+        <TextView
+            android:id="@+id/tab_all"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginRight="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/tab_selected_bg"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/tab_all"
+            android:textColor="@color/bg_white"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tab_politics"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginRight="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/tab_unselected_bg"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/tab_politics"
             android:textColor="@color/text_primary"
             android:textSize="17sp"
             android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/btn_settings"
-            android:layout_width="wrap_content"
+            android:id="@+id/tab_finance"
+            android:layout_width="0dp"
             android:layout_height="44dp"
-            android:background="@drawable/btn_outline_bg"
+            android:layout_marginRight="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/tab_unselected_bg"
             android:gravity="center"
-            android:minWidth="64dp"
-            android:paddingLeft="14dp"
-            android:paddingRight="14dp"
-            android:text="@string/action_settings"
+            android:maxLines="1"
+            android:text="@string/tab_finance"
+            android:textColor="@color/text_primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tab_stocks"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginRight="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/tab_unselected_bg"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/tab_stocks"
+            android:textColor="@color/text_primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tab_society"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:background="@drawable/tab_unselected_bg"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="@string/tab_society"
             android:textColor="@color/text_primary"
             android:textSize="17sp"
             android:textStyle="bold" />
     </LinearLayout>
 
-    <!-- Category Tabs -->
-    <HorizontalScrollView
+    <!-- Bursa Stocks 2-Column Grid (Zero horizontal clipping) -->
+    <LinearLayout
+        android:id="@+id/stocks_container"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:clipToPadding="false"
+        android:orientation="vertical"
         android:paddingLeft="16dp"
         android:paddingRight="16dp"
-        android:paddingBottom="10dp"
-        android:scrollbars="none">
+        android:paddingBottom="6dp" />
 
-        <LinearLayout
-            android:id="@+id/tabs_container"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal">
-
-            <TextView
-                android:id="@+id/tab_all"
-                android:layout_width="wrap_content"
-                android:layout_height="42dp"
-                android:layout_marginRight="8dp"
-                android:background="@drawable/tab_selected_bg"
-                android:gravity="center"
-                android:paddingLeft="16dp"
-                android:paddingRight="16dp"
-                android:text="@string/tab_all"
-                android:textColor="@color/bg_white"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:id="@+id/tab_politics"
-                android:layout_width="wrap_content"
-                android:layout_height="42dp"
-                android:layout_marginRight="8dp"
-                android:background="@drawable/tab_unselected_bg"
-                android:gravity="center"
-                android:paddingLeft="16dp"
-                android:paddingRight="16dp"
-                android:text="@string/tab_politics"
-                android:textColor="@color/text_primary"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:id="@+id/tab_finance"
-                android:layout_width="wrap_content"
-                android:layout_height="42dp"
-                android:layout_marginRight="8dp"
-                android:background="@drawable/tab_unselected_bg"
-                android:gravity="center"
-                android:paddingLeft="16dp"
-                android:paddingRight="16dp"
-                android:text="@string/tab_finance"
-                android:textColor="@color/text_primary"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:id="@+id/tab_stocks"
-                android:layout_width="wrap_content"
-                android:layout_height="42dp"
-                android:layout_marginRight="8dp"
-                android:background="@drawable/tab_unselected_bg"
-                android:gravity="center"
-                android:paddingLeft="16dp"
-                android:paddingRight="16dp"
-                android:text="@string/tab_stocks"
-                android:textColor="@color/text_primary"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:id="@+id/tab_society"
-                android:layout_width="wrap_content"
-                android:layout_height="42dp"
-                android:background="@drawable/tab_unselected_bg"
-                android:gravity="center"
-                android:paddingLeft="16dp"
-                android:paddingRight="16dp"
-                android:text="@string/tab_society"
-                android:textColor="@color/text_primary"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-        </LinearLayout>
-    </HorizontalScrollView>
-
-    <!-- Bursa Stocks Strip -->
-    <HorizontalScrollView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:clipToPadding="false"
-        android:paddingLeft="16dp"
-        android:paddingRight="16dp"
-        android:paddingBottom="10dp"
-        android:scrollbars="none">
-
-        <LinearLayout
-            android:id="@+id/stocks_container"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal" />
-    </HorizontalScrollView>
-
-    <!-- Status / Error Banner -->
+    <!-- Status / Error / Stale Banner -->
     <TextView
         android:id="@+id/tv_status_banner"
         android:layout_width="match_parent"
@@ -184,8 +158,9 @@
         android:layout_marginBottom="8dp"
         android:background="@drawable/stock_chip_bg"
         android:padding="12dp"
-        android:textColor="@color/text_primary"
+        android:textColor="@color/stock_down"
         android:textSize="16sp"
+        android:textStyle="bold"
         android:visibility="gone" />
 
     <View
