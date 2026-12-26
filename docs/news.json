@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 21:57",
-  "updated_time": "21:57",
+  "updated_at": "2026-12-27 02:36",
+  "updated_time": "02:36",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.7,
       "change_display": "+0.70%",
       "change_sign": "up",
-      "as_of": "2026-12-26 21:57",
+      "as_of": "2026-12-27 02:36",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.41,
       "change_display": "+1.41%",
       "change_sign": "up",
-      "as_of": "2026-12-26 21:57",
+      "as_of": "2026-12-27 02:36",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.57,
       "change_display": "+1.57%",
       "change_sign": "up",
-      "as_of": "2026-12-26 21:57",
+      "as_of": "2026-12-27 02:36",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2026-12-26 21:57",
+      "as_of": "2026-12-27 02:36",
       "stale": false
     },
     {
@@ -70,19 +70,19 @@
       "change_pct": 0.55,
       "change_display": "+0.55%",
       "change_sign": "up",
-      "as_of": "2026-12-26 21:57",
+      "as_of": "2026-12-27 02:36",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "e6e4c53a7c76",
-      "title": "政治：亚瑟准备继续在联邦政府任职，维护国王的法令",
-      "summary": "吉隆坡，12月26日（马新社）——根据马来西亚国王苏丹易卜拉欣陛下的法令，拿督斯里亚瑟约瑟夫古鲁准备继续担任联邦政府行政成员。",
-      "url": "https://www.bernama.com/en/news.php?id=2652184",
+      "id": "6d5def0a8b62",
+      "title": "雪苏丹度完假后揭新大臣人选",
+      "summary": "雪苏丹度完假后揭新大臣人选",
+      "url": "https://www.bernama.com/man/news.php?id=2652152",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-26 21:57",
+      "published_at": "2026-12-27 02:36",
       "cluster_count": 1
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2652054",
       "source": "马新社",
       "category": "财经",
-      "published_at": "2026-12-26 21:57",
+      "published_at": "2026-12-27 02:36",
       "cluster_count": 1
     },
     {
@@ -102,17 +102,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2652065",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-26 21:57",
-      "cluster_count": 1
-    },
-    {
-      "id": "6d5def0a8b62",
-      "title": "雪苏丹度完假后揭新大臣人选",
-      "summary": "雪苏丹度完假后揭新大臣人选",
-      "url": "https://www.bernama.com/man/news.php?id=2652152",
-      "source": "马新社",
-      "category": "政治",
-      "published_at": "2026-12-26 21:57",
+      "published_at": "2026-12-27 02:36",
       "cluster_count": 1
     },
     {
@@ -122,22 +112,22 @@
       "url": "https://www.bernama.com/man/news.php?id=2652095",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-26 21:57",
+      "published_at": "2026-12-27 02:36",
+      "cluster_count": 1
+    },
+    {
+      "id": "7d94bbc64e2a",
+      "title": "Mycc与政府部门联手打击围标集团·阿米占：采购官员已成第一道防线",
+      "summary": "Mycc与政府部门联手打击围标集团·阿�",
+      "url": "https://www.bernama.com/man/news.php?id=2652053",
+      "source": "马新社",
+      "category": "政治",
+      "published_at": "2026-12-27 02:36",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
-      {
-        "id": "e6e4c53a7c76",
-        "title": "政治：亚瑟准备继续在联邦政府任职，维护国王的法令",
-        "summary": "吉隆坡，12月26日（马新社）——根据马来西亚国王苏丹易卜拉欣陛下的法令，拿督斯里亚瑟约瑟夫古鲁准备继续担任联邦政府行政成员。",
-        "url": "https://www.bernama.com/en/news.php?id=2652184",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-26 21:57",
-        "cluster_count": 1
-      },
       {
         "id": "6d5def0a8b62",
         "title": "雪苏丹度完假后揭新大臣人选",
@@ -145,7 +135,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652152",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
         "cluster_count": 1
       },
       {
@@ -155,7 +145,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652095",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
         "cluster_count": 1
       },
       {
@@ -165,7 +155,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652053",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
         "cluster_count": 1
       },
       {
@@ -175,21 +165,21 @@
         "url": "https://www.bernama.com/man/news.php?id=2652047",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
+        "cluster_count": 1
+      },
+      {
+        "id": "d8b7afeebd9d",
+        "title": "洛曼认为佐哈里会“U转” 最终选择离开团结政府",
+        "summary": "（吉隆坡26日讯）巫统最高理事拿督洛曼阿当认为，巫统副主席拿督斯里佐哈里阿都干尼的立场会出现变化，最终会选择退出内阁和离开团结政府。他质疑佐哈里是否要落实巫统最高理事会的辞官决议，或是继续坚持担任部长的立场。洛曼认为，这是佐哈里必须回应的核心问题，无需在每次受到质疑时，就以等待巫统主席拿督斯里阿末扎希发表声明为借口回…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/26/873089",
+        "source": "东方日报",
+        "category": "政治",
+        "published_at": "2026-12-26 22:14",
         "cluster_count": 1
       }
     ],
     "财经": [
-      {
-        "id": "14b7b8285a14",
-        "title": "世界：银行面临人工智能驱动的网络攻击激增：报告",
-        "summary": "哈密​​尔顿（加拿大）12 月 26 日电（伯纳马-阿纳多卢）——银行和其他金融机构正面临人工智能 (AI) 协助下不断升级的网络攻击浪潮，引发了人们对金融稳定潜在风险的担忧。",
-        "url": "https://www.bernama.com/en/news.php?id=2652187",
-        "source": "马新社",
-        "category": "财经",
-        "published_at": "2026-12-26 21:57",
-        "cluster_count": 1
-      },
       {
         "id": "7f2fafc20c48",
         "title": "国行：银行体系稳健存款安全·民众可通过多种渠道办理交易",
@@ -197,12 +187,22 @@
         "url": "https://www.bernama.com/man/news.php?id=2652054",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
         "cluster_count": 1
       }
     ],
     "股票": [],
     "社会": [
+      {
+        "id": "8569e455f1fc",
+        "title": "世界：尼日利亚东北部圣诞集会发生踩踏事件，至少20人死亡",
+        "summary": "尼日利亚拉各斯12月26日电 据《阿纳多卢阿扬西》报道，尼日利亚东北部包奇州政府大楼一年一度的圣诞聚会期间发生踩踏事件，造成至少20人死亡、多人受伤。",
+        "url": "https://www.bernama.com/en/news.php?id=2652214",
+        "source": "马新社",
+        "category": "社会",
+        "published_at": "2026-12-27 02:36",
+        "cluster_count": 1
+      },
       {
         "id": "796a3582fa1c",
         "title": "军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患",
@@ -210,7 +210,27 @@
         "url": "https://www.bernama.com/man/news.php?id=2652065",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
+        "cluster_count": 1
+      },
+      {
+        "id": "4b2183c06e18",
+        "title": "气象局预警 关丹出现“危险”级豪雨",
+        "summary": "（吉隆坡26日讯）大马气象局向彭亨州关丹发出“危险”级别的持续豪雨警报，预计持续至12月27日。气象局发文告表示，当局也向登嘉楼龙运及甘马挽，以及彭亨北根发出“严重”级持续豪雨警报，同样持续至明日。此外，登嘉楼（乌鲁登嘉楼、勿述、士兆、瓜拉尼鲁斯、瓜拉登嘉楼、马江及甘马挽）、彭亨（而连突、云冰及马兰）以及柔佛（丰盛港…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/26/873094",
+        "source": "东方日报",
+        "category": "社会",
+        "published_at": "2026-12-26 23:56",
+        "cluster_count": 1
+      },
+      {
+        "id": "db93884d0230",
+        "title": "克什米尔大雪阻交通 14大马人滞留求助",
+        "summary": "（吉隆坡26日讯）印度克什米尔斯利那加连日遭遇大雪，多趟航班因此被迫取消，约14名大马公民滞留当地，至今仍无法离开。Threads用户“@harnitah”透露，她们原定今日搭乘从新德里飞往新加坡的航班，但由于当地昨日取消离境航班，因此无法离开斯利那加。“我们曾试图乘坐两辆巴士前往德里。第一辆巴士因道路封闭甚至无法出…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/26/873092",
+        "source": "东方日报",
+        "category": "社会",
+        "published_at": "2026-12-26 23:25",
         "cluster_count": 1
       },
       {
@@ -222,87 +242,57 @@
         "category": "社会",
         "published_at": "2026-12-26 21:36",
         "cluster_count": 1
-      },
-      {
-        "id": "64d22f2218da",
-        "title": "修车厂火灾烧毁6车 员工从办公室逃出生天",
-        "summary": "（亚庇26日讯）一间汽车维修厂今日中午发生火灾，停放在内的6辆轿车遭大火吞噬，庆幸没有酿成伤亡报告。这场大火是于中午12时15分左右，在必打丹广场后方的甘榜乌鲁必打丹发生，当时有一名员工在办公室内，大火烧起时成功逃出火海，没有受伤。这名维修厂员工胡申（41岁）在场向记者披露，当时他在办公室，突然听见外面有人大声呼喊他…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/873079",
-        "source": "东方日报",
-        "category": "社会",
-        "published_at": "2026-12-26 20:23",
-        "cluster_count": 1
-      },
-      {
-        "id": "f2046b1ac9b0",
-        "title": "海滩戏水失足坠海失踪 吧巴15岁少年溺毙",
-        "summary": "（亚庇26日讯）一名15岁少年在吧巴班带马尼士海滩戏水时失踪，其遗体于今日凌晨被寻获，证实溺毙身亡。据悉，少年死者在上述海滩戏水时疑因失足滑倒，跌入水深约1.8公尺的海水中，之后便从海面失去踪影，在场者迅速向相关救援单位求助。当地消拯局于22日下午5时28分接获紧急投报后，立即派遣8人小组以及来自警方和民防局成员，共…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/873078",
-        "source": "东方日报",
-        "category": "社会",
-        "published_at": "2026-12-26 20:20",
-        "cluster_count": 1
-      },
-      {
-        "id": "e42b3c9dacc3",
-        "title": "疑从砂中央医院8楼坠下 女病患抢救不治",
-        "summary": "（古晋26日讯）砂中央医院发生坠楼事故，一名21岁女子疑从医院大楼8楼坠下，倒卧在大楼下方，过后被送往急诊部抢救，惟因伤势严重，最终宣告不治。诗华日报报道，这起事故于昨早8时许发生，死者为来自阿沙再也甘榜三文科利利的友族女子。据了解，死者当时因病入住砂中央医院8楼病房接受后续治疗，并与另外两名病人同住一间病房。事发时…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/873075",
-        "source": "东方日报",
-        "category": "社会",
-        "published_at": "2026-12-26 19:57",
-        "cluster_count": 1
       }
     ],
     "综合": [
       {
-        "id": "531c3a63660f",
-        "title": "一般：威省妆艺大游行庆祝槟城文化多样性",
-        "summary": "北海，12 月 26 日（马新社）——2026 年威省妆艺大游行 (Seberang Perai Chingay Parade 2026) 今晚以充满活力的文化表演、色彩缤纷的花车和传统艺术展示，让北海的街道充满生机，庆祝槟城丰富的多元文化。",
-        "url": "https://www.bernama.com/en/news.php?id=2652198",
+        "id": "13b63de5c21f",
+        "title": "体育 : Batrisyia、Jun Han 在 Sportexcel-Milo M’sian 青少年精英高尔夫巡回赛中取得胜利",
+        "summary": "吉隆坡，12 月 25 日（马新社）—Nur Batrisyia Balqis 和 Chan Jun Han 在 2026 年 Sportexcel-Milo-NSC 马来西亚青少年顶级精英高尔夫巡回赛上横扫同侪，夺得各自的冠军，让马来西亚国旗飘扬。",
+        "url": "https://www.bernama.com/en/news.php?id=2652217",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
         "cluster_count": 1
       },
       {
-        "id": "6de7a72ae1a1",
-        "title": "世界：日本新千岁机场暂时停止接收抵达航班",
-        "summary": "札幌（日本）12 月 26 日（马新社-共同社）—— 据共同社报道，日本最北端主岛北海道的新千岁机场在大雪期间表示，直到周六晚些时候才接受抵达的航班。",
-        "url": "https://www.bernama.com/en/news.php?id=2652195",
+        "id": "04d20d6eaf0f",
+        "title": "一般：彭亨州、登嘉楼州危险、严重持续降雨警告",
+        "summary": "吉隆坡12月26日电马来西亚气象局（MetMalaysia）向彭亨州关丹发出危险级连续大雨警告，直至明天（12月27日）。",
+        "url": "https://www.bernama.com/en/news.php?id=2652212",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
         "cluster_count": 1
       },
       {
-        "id": "d5123741a2fd",
-        "title": "一般：UTM 为巴勒斯坦儿童制作 3D 打印的假手原型",
-        "summary": "新山，12月26日（马新社）——马来西亚工艺大学（UTM）开发了一款3D打印的假手原型，通过启动创新项目来帮助受巴勒斯坦冲突影响的残疾儿童（PwD）",
-        "url": "https://www.bernama.com/en/news.php?id=2652189",
+        "id": "98a66852ee44",
+        "title": "世界：日本海沿岸遭遇大雪，预计降雪量更大",
+        "summary": "东京12月26日电（马新社）——周六，日本海沿岸地区降下大雪，为京都等主要城市带来了本季的第一场雪，数百个航班取消，打乱了许多人的旅行计划。",
+        "url": "https://www.bernama.com/en/news.php?id=2652207",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
         "cluster_count": 1
       },
       {
-        "id": "92cb94bfc265",
-        "title": "一般：从今天到 12 月 28 日北根和云冰的洪水预报",
-        "summary": "马新社关丹12月26日电 据国家洪水预报中心称，从今天到12月28日，除了关丹之外，北根和云冰地区也预计将遭遇洪水，尤其是低洼和洪水易发地区。",
-        "url": "https://www.bernama.com/en/news.php?id=2652180",
+        "id": "0697cab5653a",
+        "title": "全球：9名中国人因在唐吉诃德商店使用欺诈积分被捕",
+        "summary": "东京12月26日电 据共同社援引警方消息称，周六，九名中国公民因涉嫌使用欺诈获得的积分在唐吉诃德连锁折扣店购买昂贵的酒类和其他商品而被捕。",
+        "url": "https://www.bernama.com/en/news.php?id=2652205",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
         "cluster_count": 1
       },
       {
-        "id": "ff9ec6712b38",
-        "title": "一般：安瓦尔向东帝汶总统拉莫斯·奥尔塔致生日祝福",
-        "summary": "吉隆坡，12月26日（马新社）——总理拿督斯里安瓦尔易卜拉欣向东帝汶总统何塞拉莫斯-奥尔塔转达了他的77岁生日祝福。",
-        "url": "https://www.bernama.com/en/news.php?id=2652176",
+        "id": "066058bf224c",
+        "title": "一般：国王、王后向列兵穆阿迈尔·塔吉夫的家人表示哀悼",
+        "summary": "吉隆坡，12月26日（马新社）——马来西亚国王苏丹易卜拉欣陛下和马来西亚女王拉惹扎里索菲亚陛下向二等兵穆阿迈尔·塔奇夫·莫哈末扎瓦维的家人表示哀悼，他的尸体被发现",
+        "url": "https://www.bernama.com/en/news.php?id=2652204",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 21:57",
+        "published_at": "2026-12-27 02:36",
         "cluster_count": 1
       }
     ]
