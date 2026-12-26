@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 04:59",
-  "updated_time": "04:59",
+  "updated_at": "2026-12-26 08:58",
+  "updated_time": "08:58",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.7,
       "change_display": "+0.70%",
       "change_sign": "up",
-      "as_of": "2026-12-26 05:00",
+      "as_of": "2026-12-26 08:58",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.41,
       "change_display": "+1.41%",
       "change_sign": "up",
-      "as_of": "2026-12-26 05:00",
+      "as_of": "2026-12-26 08:58",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.57,
       "change_display": "+1.57%",
       "change_sign": "up",
-      "as_of": "2026-12-26 05:00",
+      "as_of": "2026-12-26 08:58",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2026-12-26 05:00",
+      "as_of": "2026-12-26 08:58",
       "stale": false
     },
     {
@@ -70,7 +70,7 @@
       "change_pct": 0.55,
       "change_display": "+0.55%",
       "change_sign": "up",
-      "as_of": "2026-12-26 05:00",
+      "as_of": "2026-12-26 08:58",
       "stale": false
     }
   ],
@@ -82,7 +82,7 @@
       "url": "https://www.bernama.com/en/news.php?id=2651965",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-26 05:00",
+      "published_at": "2026-12-26 08:58",
       "cluster_count": 1
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://www.bernama.com/en/news.php?id=2651958",
       "source": "马新社",
       "category": "财经",
-      "published_at": "2026-12-26 05:00",
+      "published_at": "2026-12-26 08:58",
       "cluster_count": 1
     },
     {
@@ -102,7 +102,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2651897",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-26 04:59",
+      "published_at": "2026-12-26 08:58",
       "cluster_count": 1
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2651923",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-26 04:59",
+      "published_at": "2026-12-26 08:58",
       "cluster_count": 1
     },
     {
@@ -122,12 +122,22 @@
       "url": "https://www.bernama.com/man/news.php?id=2651880",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-26 04:59",
+      "published_at": "2026-12-26 08:58",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
+      {
+        "id": "ff6ac18a133f",
+        "title": "世界：联合国安理会周一就苏丹与埃塞俄比亚紧张局势举行紧急会议",
+        "summary": "伊斯坦布尔12月26日电 据苏丹国家通讯社阿纳多卢通讯社报道，联合国安理会将于周一应苏丹要求召开紧急会议，讨论苏丹-埃塞俄比亚边境紧张局势升级问题。",
+        "url": "https://www.bernama.com/en/news.php?id=2651992",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-26 08:58",
+        "cluster_count": 1
+      },
       {
         "id": "3424aed870fc",
         "title": "一般：沙巴的主权是马来西亚的一部分，不容谈判 - Mustapha",
@@ -135,7 +145,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651965",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 05:00",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       },
       {
@@ -145,7 +155,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2651923",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 04:59",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       },
       {
@@ -155,7 +165,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2651880",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 04:59",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       },
       {
@@ -165,17 +175,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2651854",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 04:59",
-        "cluster_count": 1
-      },
-      {
-        "id": "a7fa65dccde6",
-        "title": "安华：大马续支持缅和平进程",
-        "summary": "安华：大马续支持缅和平进程",
-        "url": "https://www.bernama.com/man/news.php?id=2651851",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-26 04:59",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       }
     ],
@@ -187,7 +187,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651958",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2026-12-26 05:00",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       }
     ],
@@ -200,7 +200,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651963",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-26 05:00",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       },
       {
@@ -210,7 +210,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2651897",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-26 04:59",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       },
       {
@@ -246,13 +246,23 @@
     ],
     "综合": [
       {
+        "id": "7c91d85b4fc5",
+        "title": "一般：雷暴、大雨和强风将袭击四个州，直至上午 11 点",
+        "summary": "吉隆坡，12月26日（马新社）——预计雷暴、大雨和强风将袭击吉兰丹、彭亨、柔佛和砂拉越，直到今天上午11点。",
+        "url": "https://www.bernama.com/en/news.php?id=2651991",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2026-12-26 08:58",
+        "cluster_count": 1
+      },
+      {
         "id": "0bfe37b00844",
-        "title": "世界：泰国佛教界将圣诞节视为主要节日景点",
+        "title": "世界：泰国佛教界将圣诞节视为主要节日吸引力",
         "summary": "沙功那空府（泰国），12 月 25 日（马新社）——尽管泰国主要是佛教国家，但圣诞节已成为一个主要的节日景点，吸引了成千上万的本地和国际游客参加庆祝活动，展示了泰国的传统文化。",
         "url": "https://www.bernama.com/en/news.php?id=2651962",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 05:00",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       },
       {
@@ -262,7 +272,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2651957",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 05:00",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       },
       {
@@ -272,27 +282,17 @@
         "url": "https://www.bernama.com/en/news.php?id=2651950",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 05:00",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       },
       {
-        "id": "6d15c2834201",
-        "title": "全球：瑞士铁路子公司数据泄露，影响 31,000 名客户",
-        "summary": "伊斯坦布尔，12 月 25 日（伯纳马-阿纳多卢）——据 Anadolu Ajansi 援引当地媒体报道，瑞士联邦铁路 (SBB) 子公司 RailAway 的数据泄露已影响约 31,000 名客户。",
-        "url": "https://www.bernama.com/en/news.php?id=2651944",
+        "id": "3c5e67646681",
+        "title": "大马年底前料迎来17新航司·与各国网络衔接进一步加强",
+        "summary": "大马年底前料迎来17新航司·与各国网�",
+        "url": "https://www.bernama.com/man/news.php?id=2651797",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 05:00",
-        "cluster_count": 1
-      },
-      {
-        "id": "2ab360905f9d",
-        "title": "世界：随着人道主义危机加深，加沙流离失所的儿童面临致命的冬天",
-        "summary": "吉隆坡12月25日电（马新社）——一名巴勒斯坦记者称，大雨和洪水进一步恶化了近200万流离失所的巴勒斯坦人的生活条件，导致加沙的五名巴勒斯坦儿童冻死。",
-        "url": "https://www.bernama.com/en/news.php?id=2651943",
-        "source": "马新社",
-        "category": "综合",
-        "published_at": "2026-12-26 05:00",
+        "published_at": "2026-12-26 08:58",
         "cluster_count": 1
       }
     ]
