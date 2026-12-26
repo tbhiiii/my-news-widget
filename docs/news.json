@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 02:36",
-  "updated_time": "02:36",
+  "updated_at": "2026-12-27 06:33",
+  "updated_time": "06:33",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.7,
       "change_display": "+0.70%",
       "change_sign": "up",
-      "as_of": "2026-12-27 02:36",
+      "as_of": "2026-12-27 06:33",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.41,
       "change_display": "+1.41%",
       "change_sign": "up",
-      "as_of": "2026-12-27 02:36",
+      "as_of": "2026-12-27 06:33",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.57,
       "change_display": "+1.57%",
       "change_sign": "up",
-      "as_of": "2026-12-27 02:36",
+      "as_of": "2026-12-27 06:33",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2026-12-27 02:36",
+      "as_of": "2026-12-27 06:33",
       "stale": false
     },
     {
@@ -70,20 +70,20 @@
       "change_pct": 0.55,
       "change_display": "+0.55%",
       "change_sign": "up",
-      "as_of": "2026-12-27 02:36",
+      "as_of": "2026-12-27 06:33",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "6d5def0a8b62",
-      "title": "雪苏丹度完假后揭新大臣人选",
-      "summary": "雪苏丹度完假后揭新大臣人选",
-      "url": "https://www.bernama.com/man/news.php?id=2652152",
-      "source": "马新社",
+      "id": "54140155e47e",
+      "title": "遵从元首劝谕 亚瑟古律留任部长",
+      "summary": "（亚庇26日讯）沙巴人民团结党（PBRS）主席兼天然资源及环境永续部长拿督斯里亚瑟古律表态，愿意遵从国家元首劝谕，继续留在联邦政府行政团队服务。人民团结党是国阵沙巴成员党。亚瑟古律今日致函首相拿督斯里安华，正式表达愿意继续在安华领导下担任联邦政府行政团队成员的意愿，并将后续安排交由首相考量。他在信中表示，这项决定是基…",
+      "url": "https://www.sinchew.com.my/news/20261226/nation/8236297",
+      "source": "星洲网",
       "category": "政治",
-      "published_at": "2026-12-27 02:36",
-      "cluster_count": 1
+      "published_at": "2026-12-27 06:33",
+      "cluster_count": 2
     },
     {
       "id": "7f2fafc20c48",
@@ -92,90 +92,90 @@
       "url": "https://www.bernama.com/man/news.php?id=2652054",
       "source": "马新社",
       "category": "财经",
-      "published_at": "2026-12-27 02:36",
+      "published_at": "2026-12-27 06:33",
       "cluster_count": 1
     },
     {
-      "id": "796a3582fa1c",
-      "title": "军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患",
-      "summary": "军方随时准备助丹州应对水灾·沿海及",
-      "url": "https://www.bernama.com/man/news.php?id=2652065",
-      "source": "马新社",
+      "id": "1a8e40d1f139",
+      "title": "疑交通灯处失控 驾院车翻覆 2死2伤",
+      "summary": "（八打灵再也26日讯）一辆驾驶学院轿车在交通灯路口处疑因失控而翻覆，导致车内的一对男女当场丧命，另外2人则分别受轻重伤。这起事件于今午发生在本查阿南第五工业区一带的交通灯路口处。雪州消防及拯救局助理局长阿斯鲁里扎发文告指出，当局在今午4时31分接获投报后，立即从八丁燕带消拯局调派共4名消拯员及一辆消防车，赶往现场救援…",
+      "url": "https://www.sinchew.com.my/news/20261226/nation/8236272",
+      "source": "星洲网",
       "category": "社会",
-      "published_at": "2026-12-27 02:36",
+      "published_at": "2026-12-27 06:33",
       "cluster_count": 1
     },
     {
-      "id": "a62256136f4a",
-      "title": "阿邦佐哈里：维护政经稳定·砂盟挺安华政府至国会解散",
-      "summary": "阿邦佐哈里：维护政经稳定·砂盟挺安",
-      "url": "https://www.bernama.com/man/news.php?id=2652095",
-      "source": "马新社",
-      "category": "政治",
-      "published_at": "2026-12-27 02:36",
+      "id": "a8184be3da58",
+      "title": "槟岛今午下暴雨沟渠排水不及 市中心低洼地区突发性积水",
+      "summary": "（槟城26日讯）槟岛今午一场暴雨，造成市中心及多个低洼地区因沟渠排水不及，引发出现突发性积水。乔治市光大一带的道路，在暴雨持续约1小时后，陆续出现积水，汽车、摩托车和行人皆得涉水而过。光大州议员郑来兴说，他和团队正密切关注现场积水的情况。他提醒民众和驾车人士提高警惕，同时也向槟岛市政厅反映该问题。另外，白云山Jala…",
+      "url": "https://northern.sinchew.com.my/news/20261226/northern/8236049",
+      "source": "星洲网",
+      "category": "社会",
+      "published_at": "2026-12-27 06:33",
       "cluster_count": 1
     },
     {
-      "id": "7d94bbc64e2a",
-      "title": "Mycc与政府部门联手打击围标集团·阿米占：采购官员已成第一道防线",
-      "summary": "Mycc与政府部门联手打击围标集团·阿�",
-      "url": "https://www.bernama.com/man/news.php?id=2652053",
-      "source": "马新社",
-      "category": "政治",
-      "published_at": "2026-12-27 02:36",
+      "id": "48f7aefb27a4",
+      "title": "大耳窿泼漆恐吓受害者 还扬言放火烧屋",
+      "summary": "（加影26日讯）嚣张老千大耳窿不将警方放在眼里，胆敢向求职遭诈骗事件受害者家属停放屋外轿车泼红漆，甚至恐吓下一步纵火烧屋，并出言挑衅为受害者家属提供协助的雪州行动党公共投诉局副主任李文彬，多准备几个灭火器自保。李文彬收到受害者家属通知，他们今早起床后发现屋外轿车和屋外围墙被泼红漆，过后分别在今午1时40分和3时09分…",
+      "url": "https://www.sinchew.com.my/news/20261226/nation/8235999",
+      "source": "星洲网",
+      "category": "社会",
+      "published_at": "2026-12-27 06:33",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
       {
-        "id": "6d5def0a8b62",
-        "title": "雪苏丹度完假后揭新大臣人选",
-        "summary": "雪苏丹度完假后揭新大臣人选",
-        "url": "https://www.bernama.com/man/news.php?id=2652152",
-        "source": "马新社",
+        "id": "54140155e47e",
+        "title": "遵从元首劝谕 亚瑟古律留任部长",
+        "summary": "（亚庇26日讯）沙巴人民团结党（PBRS）主席兼天然资源及环境永续部长拿督斯里亚瑟古律表态，愿意遵从国家元首劝谕，继续留在联邦政府行政团队服务。人民团结党是国阵沙巴成员党。亚瑟古律今日致函首相拿督斯里安华，正式表达愿意继续在安华领导下担任联邦政府行政团队成员的意愿，并将后续安排交由首相考量。他在信中表示，这项决定是基…",
+        "url": "https://www.sinchew.com.my/news/20261226/nation/8236297",
+        "source": "星洲网",
         "category": "政治",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
+        "cluster_count": 2
+      },
+      {
+        "id": "d91c60945a0f",
+        "title": "否认亚瑟受施压辞职 人团党驳退国阵传闻",
+        "summary": "（亚庇26日讯）沙巴人民团结党（PBRS）否认该党主席拿督斯里亚瑟古律遭受施压，被迫辞去沙巴国阵主席一职，并退出国阵的传闻。人团党宣传主任拿督弗勒迪苏亚表示，社交媒体流传有关亚瑟受到施压的消息并不属实，他更形容这些消息是某些不负责任分子散播的虚假信息。他今天发文告指出，自国家元首劝谕国阵内阁部长留任以来，无论是人团党…",
+        "url": "https://sabah.sinchew.com.my/news/20261226/sabah/8235956",
+        "source": "星洲网",
+        "category": "政治",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
-        "id": "a62256136f4a",
-        "title": "阿邦佐哈里：维护政经稳定·砂盟挺安华政府至国会解散",
-        "summary": "阿邦佐哈里：维护政经稳定·砂盟挺安",
-        "url": "https://www.bernama.com/man/news.php?id=2652095",
-        "source": "马新社",
+        "id": "cc604589fd32",
+        "title": "人团党驳斥施压传闻 亚瑟没被迫辞沙国阵主席",
+        "summary": "（亚庇26日讯）沙巴人民团结党（PBRS）否认该党主席拿督斯里亚瑟古律遭受施压，被迫辞去沙巴国阵主席一职，并退出国阵的传闻。人团党宣传主任拿督弗勒迪苏亚表示，社交媒体流传有关亚瑟受到施压的消息并不属实，他更形容这些消息是某些不负责任分子散播的虚假信息。他今天发文告指出，自国家元首劝谕国阵内阁部长留任以来，无论是人团党…",
+        "url": "https://www.sinchew.com.my/news/20261226/nation/8236303",
+        "source": "星洲网",
         "category": "政治",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
-        "id": "7d94bbc64e2a",
-        "title": "Mycc与政府部门联手打击围标集团·阿米占：采购官员已成第一道防线",
-        "summary": "Mycc与政府部门联手打击围标集团·阿�",
-        "url": "https://www.bernama.com/man/news.php?id=2652053",
-        "source": "马新社",
+        "id": "94aec680ba47",
+        "title": "马六甲州行政议员与人民同在日 民众与议员面对面交流",
+        "summary": "（马六甲17日讯）甲州新届州政府兑现百日宣言承诺，今日举办马六甲州行政议员与人民同在日（HEBAT）活动，吸引超过300名民众到场反映问题、寻求协助及提出意见，首席部长拿督斯里阿都拉勿夫也亲自坐镇柜台，聆听民声。 现场设有超过10个行政议员及政府部门柜台，所有行政议员、副行政议员及各政府部门主管与官员均有出席，直接与…",
+        "url": "https://melaka.sinchew.com.my/news/20261217/melaka/8204841",
+        "source": "星洲网",
         "category": "政治",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
-        "id": "a82497d177df",
-        "title": "高教部长去留至今未定案·阿当阿里：部门如常运作",
-        "summary": "高教部长去留至今未定案·阿当阿里：",
-        "url": "https://www.bernama.com/man/news.php?id=2652047",
-        "source": "马新社",
+        "id": "007ed9f38003",
+        "title": "夫妇怀抱佩戴氧气输送管孩子 手拖氧气筒寻求议员协助",
+        "summary": "（马六甲17日讯）一对年轻父母抱着佩戴输氧管的年幼儿子，并拖着氧气筒前来“马六甲州行政议员与人民同在日”的活动寻求协助，引起现场人士的关注，官员们纷纷热心趋前给予帮忙，让他们能够与求助的对象接洽。 来自野新实甘的莫哈末阿占（32岁）及诺艾丝达（35岁），他们的儿子莫哈末法益纳兹里 （1岁3个月）患有“多平面气道软化”…",
+        "url": "https://melaka.sinchew.com.my/news/20261217/melaka/8204741",
+        "source": "星洲网",
         "category": "政治",
-        "published_at": "2026-12-27 02:36",
-        "cluster_count": 1
-      },
-      {
-        "id": "d8b7afeebd9d",
-        "title": "洛曼认为佐哈里会“U转” 最终选择离开团结政府",
-        "summary": "（吉隆坡26日讯）巫统最高理事拿督洛曼阿当认为，巫统副主席拿督斯里佐哈里阿都干尼的立场会出现变化，最终会选择退出内阁和离开团结政府。他质疑佐哈里是否要落实巫统最高理事会的辞官决议，或是继续坚持担任部长的立场。洛曼认为，这是佐哈里必须回应的核心问题，无需在每次受到质疑时，就以等待巫统主席拿督斯里阿末扎希发表声明为借口回…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/26/873089",
-        "source": "东方日报",
-        "category": "政治",
-        "published_at": "2026-12-26 22:14",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       }
     ],
@@ -187,7 +187,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652054",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       }
     ],
@@ -200,47 +200,47 @@
         "url": "https://www.bernama.com/en/news.php?id=2652214",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
-        "id": "796a3582fa1c",
-        "title": "军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患",
-        "summary": "军方随时准备助丹州应对水灾·沿海及",
-        "url": "https://www.bernama.com/man/news.php?id=2652065",
-        "source": "马新社",
+        "id": "1a8e40d1f139",
+        "title": "疑交通灯处失控 驾院车翻覆 2死2伤",
+        "summary": "（八打灵再也26日讯）一辆驾驶学院轿车在交通灯路口处疑因失控而翻覆，导致车内的一对男女当场丧命，另外2人则分别受轻重伤。这起事件于今午发生在本查阿南第五工业区一带的交通灯路口处。雪州消防及拯救局助理局长阿斯鲁里扎发文告指出，当局在今午4时31分接获投报后，立即从八丁燕带消拯局调派共4名消拯员及一辆消防车，赶往现场救援…",
+        "url": "https://www.sinchew.com.my/news/20261226/nation/8236272",
+        "source": "星洲网",
         "category": "社会",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
-        "id": "4b2183c06e18",
-        "title": "气象局预警 关丹出现“危险”级豪雨",
-        "summary": "（吉隆坡26日讯）大马气象局向彭亨州关丹发出“危险”级别的持续豪雨警报，预计持续至12月27日。气象局发文告表示，当局也向登嘉楼龙运及甘马挽，以及彭亨北根发出“严重”级持续豪雨警报，同样持续至明日。此外，登嘉楼（乌鲁登嘉楼、勿述、士兆、瓜拉尼鲁斯、瓜拉登嘉楼、马江及甘马挽）、彭亨（而连突、云冰及马兰）以及柔佛（丰盛港…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/26/873094",
-        "source": "东方日报",
+        "id": "a8184be3da58",
+        "title": "槟岛今午下暴雨沟渠排水不及 市中心低洼地区突发性积水",
+        "summary": "（槟城26日讯）槟岛今午一场暴雨，造成市中心及多个低洼地区因沟渠排水不及，引发出现突发性积水。乔治市光大一带的道路，在暴雨持续约1小时后，陆续出现积水，汽车、摩托车和行人皆得涉水而过。光大州议员郑来兴说，他和团队正密切关注现场积水的情况。他提醒民众和驾车人士提高警惕，同时也向槟岛市政厅反映该问题。另外，白云山Jala…",
+        "url": "https://northern.sinchew.com.my/news/20261226/northern/8236049",
+        "source": "星洲网",
         "category": "社会",
-        "published_at": "2026-12-26 23:56",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
-        "id": "db93884d0230",
-        "title": "克什米尔大雪阻交通 14大马人滞留求助",
-        "summary": "（吉隆坡26日讯）印度克什米尔斯利那加连日遭遇大雪，多趟航班因此被迫取消，约14名大马公民滞留当地，至今仍无法离开。Threads用户“@harnitah”透露，她们原定今日搭乘从新德里飞往新加坡的航班，但由于当地昨日取消离境航班，因此无法离开斯利那加。“我们曾试图乘坐两辆巴士前往德里。第一辆巴士因道路封闭甚至无法出…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/26/873092",
-        "source": "东方日报",
+        "id": "48f7aefb27a4",
+        "title": "大耳窿泼漆恐吓受害者 还扬言放火烧屋",
+        "summary": "（加影26日讯）嚣张老千大耳窿不将警方放在眼里，胆敢向求职遭诈骗事件受害者家属停放屋外轿车泼红漆，甚至恐吓下一步纵火烧屋，并出言挑衅为受害者家属提供协助的雪州行动党公共投诉局副主任李文彬，多准备几个灭火器自保。李文彬收到受害者家属通知，他们今早起床后发现屋外轿车和屋外围墙被泼红漆，过后分别在今午1时40分和3时09分…",
+        "url": "https://www.sinchew.com.my/news/20261226/nation/8235999",
+        "source": "星洲网",
         "category": "社会",
-        "published_at": "2026-12-26 23:25",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
-        "id": "4573b35286c5",
-        "title": "驾驶学院车辆路上打滑翻覆 1男1女身亡 另两人受伤",
-        "summary": "（瓜雪26日讯）一辆属于驾驶学院的第二国产车Axia轿车，今日在阿南柏兰岭主要大路（Persiaran Alam Perdana） 打滑并翻覆，造成车内2人伤重身亡，另2人受伤。据悉，这起死亡车祸事故是在今日下午逾4时，发生在Sunsuria Ixora Eco Park 附近的阿南柏兰岭主要大路（Persiaran…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/873086",
-        "source": "东方日报",
+        "id": "02e7c26daadd",
+        "title": "吉打居林博彩投注站何时可重开？ 夏建强：市议会近期讨论",
+        "summary": "（居林26日讯）居林市议员夏建强说，有关居林市议会管辖范围内博彩投注站是否获准恢复营业事项，预料将于近期内的会议上讨论。他今日接受本报访问并时指出，根据他所了解，目前只有双溪大年的投注站重开。在吉打州地方政府陆续拟定博彩业新指南后，双溪大年今日已有部分投注站率先重开营业。至于吉打亚罗士打和居林的博彩投注站，目前未见重…",
+        "url": "https://www.sinchew.com.my/news/20261226/nation/8235984",
+        "source": "星洲网",
         "category": "社会",
-        "published_at": "2026-12-26 21:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       }
     ],
@@ -252,7 +252,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652217",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
@@ -262,7 +262,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652212",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
@@ -272,7 +272,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652207",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
@@ -282,7 +282,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652205",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       },
       {
@@ -292,7 +292,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652204",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 02:36",
+        "published_at": "2026-12-27 06:33",
         "cluster_count": 1
       }
     ]
@@ -300,10 +300,10 @@
   "sources_status": {
     "马新社中文": "ok (10)",
     "东方日报": "ok (20)",
-    "星洲网": "HTTP 403",
+    "星洲网": "ok (20)",
     "中国报": "HTTP 403",
     "南洋商报": "HTTP 403, HTTP 403 (0)",
     "马新社英文": "ok (8)",
-    "The Star": "ok (8)"
+    "The Star": "HTTP 503"
   }
 }
