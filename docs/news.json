@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 14:58",
-  "updated_time": "14:58",
+  "updated_at": "2026-12-26 21:57",
+  "updated_time": "21:57",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.7,
       "change_display": "+0.70%",
       "change_sign": "up",
-      "as_of": "2026-12-26 14:58",
+      "as_of": "2026-12-26 21:57",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.41,
       "change_display": "+1.41%",
       "change_sign": "up",
-      "as_of": "2026-12-26 14:58",
+      "as_of": "2026-12-26 21:57",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.57,
       "change_display": "+1.57%",
       "change_sign": "up",
-      "as_of": "2026-12-26 14:58",
+      "as_of": "2026-12-26 21:57",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2026-12-26 14:58",
+      "as_of": "2026-12-26 21:57",
       "stale": false
     },
     {
@@ -70,20 +70,20 @@
       "change_pct": 0.55,
       "change_display": "+0.55%",
       "change_sign": "up",
-      "as_of": "2026-12-26 14:58",
+      "as_of": "2026-12-26 21:57",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "a62256136f4a",
-      "title": "阿邦佐哈里：维护政经稳定·砂盟挺安华政府至国会解散",
-      "summary": "阿邦佐哈里：维护政经稳定·砂盟挺安",
-      "url": "https://www.bernama.com/man/news.php?id=2652095",
+      "id": "e6e4c53a7c76",
+      "title": "政治：亚瑟准备继续在联邦政府任职，维护国王的法令",
+      "summary": "吉隆坡，12月26日（马新社）——根据马来西亚国王苏丹易卜拉欣陛下的法令，拿督斯里亚瑟约瑟夫古鲁准备继续担任联邦政府行政成员。",
+      "url": "https://www.bernama.com/en/news.php?id=2652184",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-26 14:58",
-      "cluster_count": 2
+      "published_at": "2026-12-26 21:57",
+      "cluster_count": 1
     },
     {
       "id": "7f2fafc20c48",
@@ -92,7 +92,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2652054",
       "source": "马新社",
       "category": "财经",
-      "published_at": "2026-12-26 14:58",
+      "published_at": "2026-12-26 21:57",
       "cluster_count": 1
     },
     {
@@ -102,32 +102,52 @@
       "url": "https://www.bernama.com/man/news.php?id=2652065",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-26 14:58",
+      "published_at": "2026-12-26 21:57",
       "cluster_count": 1
     },
     {
-      "id": "2e34d6e16470",
-      "title": "外劳体检收费案：驻尼泊尔外交官再延扣3天",
-      "summary": "外劳体检收费案：驻尼泊尔外交官再�",
-      "url": "https://www.bernama.com/man/news.php?id=2652104",
-      "source": "马新社",
-      "category": "综合",
-      "published_at": "2026-12-26 14:58",
-      "cluster_count": 2
-    },
-    {
-      "id": "0b4250a287a7",
-      "title": "政治：GPS重申支持安瓦尔政府直至议会解散",
-      "summary": "古晋12月26日（马新社）——砂拉越政党联盟（GPS）将继续支持首相拿督斯里安瓦尔易卜拉欣领导的政府，直至议会解散，政治和经济稳定仍是首要任务。",
-      "url": "https://www.bernama.com/en/news.php?id=2652105",
+      "id": "6d5def0a8b62",
+      "title": "雪苏丹度完假后揭新大臣人选",
+      "summary": "雪苏丹度完假后揭新大臣人选",
+      "url": "https://www.bernama.com/man/news.php?id=2652152",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-26 14:58",
+      "published_at": "2026-12-26 21:57",
+      "cluster_count": 1
+    },
+    {
+      "id": "a62256136f4a",
+      "title": "阿邦佐哈里：维护政经稳定·砂盟挺安华政府至国会解散",
+      "summary": "阿邦佐哈里：维护政经稳定·砂盟挺安",
+      "url": "https://www.bernama.com/man/news.php?id=2652095",
+      "source": "马新社",
+      "category": "政治",
+      "published_at": "2026-12-26 21:57",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
+      {
+        "id": "e6e4c53a7c76",
+        "title": "政治：亚瑟准备继续在联邦政府任职，维护国王的法令",
+        "summary": "吉隆坡，12月26日（马新社）——根据马来西亚国王苏丹易卜拉欣陛下的法令，拿督斯里亚瑟约瑟夫古鲁准备继续担任联邦政府行政成员。",
+        "url": "https://www.bernama.com/en/news.php?id=2652184",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-26 21:57",
+        "cluster_count": 1
+      },
+      {
+        "id": "6d5def0a8b62",
+        "title": "雪苏丹度完假后揭新大臣人选",
+        "summary": "雪苏丹度完假后揭新大臣人选",
+        "url": "https://www.bernama.com/man/news.php?id=2652152",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-26 21:57",
+        "cluster_count": 1
+      },
       {
         "id": "a62256136f4a",
         "title": "阿邦佐哈里：维护政经稳定·砂盟挺安华政府至国会解散",
@@ -135,51 +155,41 @@
         "url": "https://www.bernama.com/man/news.php?id=2652095",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 14:58",
-        "cluster_count": 2
-      },
-      {
-        "id": "0b4250a287a7",
-        "title": "政治：GPS重申支持安瓦尔政府直至议会解散",
-        "summary": "古晋12月26日（马新社）——砂拉越政党联盟（GPS）将继续支持首相拿督斯里安瓦尔易卜拉欣领导的政府，直至议会解散，政治和经济稳定仍是首要任务。",
-        "url": "https://www.bernama.com/en/news.php?id=2652105",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-26 14:58",
+        "published_at": "2026-12-26 21:57",
         "cluster_count": 1
       },
       {
-        "id": "1942ade27007",
-        "title": "概述：MOHE 的运营不受部长职位不确定性的影响 - Adam Adli",
-        "summary": "AYER KEROH，12 月 26 日（马新社）——高等教育部副部长 Adam Adli Abd Halim 表示，尽管部长的职位存在不确定性，但高等教育部（MOHE）的运作仍在照常进行。",
-        "url": "https://www.bernama.com/en/news.php?id=2652101",
+        "id": "7d94bbc64e2a",
+        "title": "Mycc与政府部门联手打击围标集团·阿米占：采购官员已成第一道防线",
+        "summary": "Mycc与政府部门联手打击围标集团·阿�",
+        "url": "https://www.bernama.com/man/news.php?id=2652053",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 14:58",
+        "published_at": "2026-12-26 21:57",
         "cluster_count": 1
       },
       {
-        "id": "18989b042184",
-        "title": "一般：政府为企业家提供援助，无论政治派别如何 - Mohamad Sabu",
-        "summary": "吉隆坡，12月26日（马新社）——农业和农业部表示，政府对企业家和农业领域参与者的援助是根据他们的才能和努力提供的，无论他们的政治信仰或派别如何。",
-        "url": "https://www.bernama.com/en/news.php?id=2652099",
+        "id": "a82497d177df",
+        "title": "高教部长去留至今未定案·阿当阿里：部门如常运作",
+        "summary": "高教部长去留至今未定案·阿当阿里：",
+        "url": "https://www.bernama.com/man/news.php?id=2652047",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-26 14:58",
-        "cluster_count": 1
-      },
-      {
-        "id": "f46eca644caa",
-        "title": "世界：目前没有进行认真的美伊停火谈判——伊朗外长",
-        "summary": "塔什干12月26日电 据俄罗斯通讯社塔斯社报道，伊朗外交部长阿巴斯·阿拉格奇表示，伊朗目前并未就停火问题与美国进行任何认真的谈判。",
-        "url": "https://www.bernama.com/en/news.php?id=2652093",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-26 14:58",
+        "published_at": "2026-12-26 21:57",
         "cluster_count": 1
       }
     ],
     "财经": [
+      {
+        "id": "14b7b8285a14",
+        "title": "世界：银行面临人工智能驱动的网络攻击激增：报告",
+        "summary": "哈密​​尔顿（加拿大）12 月 26 日电（伯纳马-阿纳多卢）——银行和其他金融机构正面临人工智能 (AI) 协助下不断升级的网络攻击浪潮，引发了人们对金融稳定潜在风险的担忧。",
+        "url": "https://www.bernama.com/en/news.php?id=2652187",
+        "source": "马新社",
+        "category": "财经",
+        "published_at": "2026-12-26 21:57",
+        "cluster_count": 1
+      },
       {
         "id": "7f2fafc20c48",
         "title": "国行：银行体系稳健存款安全·民众可通过多种渠道办理交易",
@@ -187,47 +197,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652054",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2026-12-26 14:58",
-        "cluster_count": 1
-      },
-      {
-        "id": "c11a13eed176",
-        "title": "日本黄瓜价格涨至有统计以来最高 单根逾10令吉",
-        "summary": "（东京26日讯）日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值。在部分地区的超市里，单根黄瓜价格涨至逾400日圆（约10令吉28仙）。日本农林水产省周五表示，由于天气条件不利导致产量减少，预计黄瓜价格将继续上涨。新华社据《日本农业新闻》报导，日本全国7家主要批发商数据显示，12月24日市场黄瓜平均批发价格为每…",
-        "url": "https://www.orientaldaily.com.my/news/international/2026/12/26/873015",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2026-12-26 14:53",
-        "cluster_count": 1
-      },
-      {
-        "id": "1970f51bcade",
-        "title": "社险“先申报后聘用”新规 经济学者：3D行业短期缺工但长远合理",
-        "summary": "（新山26日讯）针对社会保险机构（PERKESO）将于明年1月2日起落实强制雇主“先申报、后聘用”的新规，受访经济学者认为，政府此举有助于平衡国内外劳的聘雇，避免外籍劳工泛滥及工作准证遭滥用的现象 。根据明年1月2日生效的《2026年就业保险制度（修正）法令》第45F条文，雇主须在招聘前至少14个工作日申报职缺，并透…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/26/872985",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2026-12-26 13:50",
-        "cluster_count": 1
-      },
-      {
-        "id": "7f40675bebfd",
-        "title": "米莱预言阿根廷通胀将“不可避免地终结”",
-        "summary": "（布宜诺斯艾利斯26日讯）阿根廷总统米莱近日在圣诞致辞中表示，阿根廷通胀率持续下降，正接近“不可避免的终结”。距离明年10月总统选举还有约10个月，米莱届时将寻求连任。法新社报导，米莱当地时间周四晚间在社交平台TikTok发布一段约一分钟的视频。他说：“通胀正在下降，正走向其不可避免的终结。”但他没有说明预计何时能够…",
-        "url": "https://www.orientaldaily.com.my/news/international/2026/12/26/873000",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2026-12-26 13:38",
-        "cluster_count": 1
-      },
-      {
-        "id": "ea07be9ddbf3",
-        "title": "中国同湄公河五国贸易额突破2兆",
-        "summary": "（北京26日讯）今年是澜沧江—湄公河合作（澜湄合作）全面启动10周年。中国外交部发言人郭嘉昆周五在例行记者会应询表示，中国同湄公河五国贸易额已突破5000亿美元（约2兆792亿令吉），较10年前增长150％。香港中通社报导，谈及澜湄合作的新趋势，郭嘉昆说，作为区域合作的“金色样板”，澜湄合作“含金量”日益显现，中国同…",
-        "url": "https://www.orientaldaily.com.my/news/international/2026/12/26/872992",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2026-12-26 13:11",
+        "published_at": "2026-12-26 21:57",
         "cluster_count": 1
       }
     ],
@@ -240,99 +210,99 @@
         "url": "https://www.bernama.com/man/news.php?id=2652065",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-26 14:58",
+        "published_at": "2026-12-26 21:57",
         "cluster_count": 1
       },
       {
-        "id": "fb5bd4e3e47d",
-        "title": "19岁陆军巡逻坠河失踪 今早寻获遗体",
-        "summary": "（哥打丁宜26日讯）一名大马陆军人员昨日凌晨在哥打丁宜丹绒素里里海事执法机构（APMM）码头执行哨站巡逻任务时，不慎坠入河中失踪；历经超过一天搜救后，警方巡逻艇于今早寻获该名军人，惟已不幸罹难。哥打丁宜警区主任尤索夫警监证实，搜救队伍今早在大马海事执法机构丹绒素里里码头约300公尺外发现一具成年男性遗体，经大马陆军初…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/873001",
+        "id": "4573b35286c5",
+        "title": "驾驶学院车辆路上打滑翻覆 1男1女身亡 另两人受伤",
+        "summary": "（瓜雪26日讯）一辆属于驾驶学院的第二国产车Axia轿车，今日在阿南柏兰岭主要大路（Persiaran Alam Perdana） 打滑并翻覆，造成车内2人伤重身亡，另2人受伤。据悉，这起死亡车祸事故是在今日下午逾4时，发生在Sunsuria Ixora Eco Park 附近的阿南柏兰岭主要大路（Persiaran…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/873086",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-26 13:38",
+        "published_at": "2026-12-26 21:36",
         "cluster_count": 1
       },
       {
-        "id": "bdf6aab3473f",
-        "title": "中缅泰警方妙瓦底联手抓获 478涉诈嫌犯押解返华",
-        "summary": "（北京25日讯）中国公安部通报，将中缅泰警方联手在缅甸抓获的478名涉诈嫌犯押解回国，并解救多名失联人员。江西及广西公安机关月初将相关嫌犯押解回国。据新华社报导，中国公安部微信公号周五发布消息，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方近日密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区，抓获478名…",
-        "url": "https://www.orientaldaily.com.my/news/international/2026/12/26/872996",
+        "id": "64d22f2218da",
+        "title": "修车厂火灾烧毁6车 员工从办公室逃出生天",
+        "summary": "（亚庇26日讯）一间汽车维修厂今日中午发生火灾，停放在内的6辆轿车遭大火吞噬，庆幸没有酿成伤亡报告。这场大火是于中午12时15分左右，在必打丹广场后方的甘榜乌鲁必打丹发生，当时有一名员工在办公室内，大火烧起时成功逃出火海，没有受伤。这名维修厂员工胡申（41岁）在场向记者披露，当时他在办公室，突然听见外面有人大声呼喊他…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/873079",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-26 13:31",
+        "published_at": "2026-12-26 20:23",
         "cluster_count": 1
       },
       {
-        "id": "0b0fd6344ed8",
-        "title": "圣诞节遇“路霸” 司机鸣笛示警被比中指拦路",
-        "summary": "（八打灵再也26日讯）圣诞节开车出门竟遇上“路霸”！一名车主驾车途经雪州八打灵再也万达镇时，疑遭一辆深色本田轿车强行切入车道，车主鸣笛示警后，对方不但没有收敛，反而竖起中指挑衅，甚至超车拦路，嚣张行径全被行车记录仪拍下。根据网民Chris Chooiiii在社交媒体Threads上传的行车记录仪视频显示，事件于昨日（…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/872994",
+        "id": "f2046b1ac9b0",
+        "title": "海滩戏水失足坠海失踪 吧巴15岁少年溺毙",
+        "summary": "（亚庇26日讯）一名15岁少年在吧巴班带马尼士海滩戏水时失踪，其遗体于今日凌晨被寻获，证实溺毙身亡。据悉，少年死者在上述海滩戏水时疑因失足滑倒，跌入水深约1.8公尺的海水中，之后便从海面失去踪影，在场者迅速向相关救援单位求助。当地消拯局于22日下午5时28分接获紧急投报后，立即派遣8人小组以及来自警方和民防局成员，共…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/873078",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-26 13:16",
+        "published_at": "2026-12-26 20:20",
         "cluster_count": 1
       },
       {
-        "id": "30a90a765dfc",
-        "title": "警方吁提防网络儿童性剥削 警惕熟人作案",
-        "summary": "（吉隆坡26日讯）马来西亚皇家警察部队（PDRM）今日通过官方社交媒体发布宣导帖文，提醒民众提防线上儿童性剥削风险，并指出涉案掠夺者未必是陌生人，也可能是孩子认识且信任的对象。大马皇家警察部队今日发帖文指出，不法分子可能利用儿童的信任展开操纵，以谋取私利。配合宣导发布的海报亦列明掠夺者的常见手法，包括建立关系与信任再…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/872991",
+        "id": "e42b3c9dacc3",
+        "title": "疑从砂中央医院8楼坠下 女病患抢救不治",
+        "summary": "（古晋26日讯）砂中央医院发生坠楼事故，一名21岁女子疑从医院大楼8楼坠下，倒卧在大楼下方，过后被送往急诊部抢救，惟因伤势严重，最终宣告不治。诗华日报报道，这起事故于昨早8时许发生，死者为来自阿沙再也甘榜三文科利利的友族女子。据了解，死者当时因病入住砂中央医院8楼病房接受后续治疗，并与另外两名病人同住一间病房。事发时…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/26/873075",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-26 13:03",
+        "published_at": "2026-12-26 19:57",
         "cluster_count": 1
       }
     ],
     "综合": [
       {
-        "id": "2e34d6e16470",
-        "title": "外劳体检收费案：驻尼泊尔外交官再延扣3天",
-        "summary": "外劳体检收费案：驻尼泊尔外交官再�",
-        "url": "https://www.bernama.com/man/news.php?id=2652104",
+        "id": "531c3a63660f",
+        "title": "一般：威省妆艺大游行庆祝槟城文化多样性",
+        "summary": "北海，12 月 26 日（马新社）——2026 年威省妆艺大游行 (Seberang Perai Chingay Parade 2026) 今晚以充满活力的文化表演、色彩缤纷的花车和传统艺术展示，让北海的街道充满生机，庆祝槟城丰富的多元文化。",
+        "url": "https://www.bernama.com/en/news.php?id=2652198",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 14:58",
-        "cluster_count": 2
-      },
-      {
-        "id": "1eacc9113a34",
-        "title": "世界：韩国开始建造核动力潜艇",
-        "summary": "首尔，12月26日（马新社-韩联社）——韩国总统李在明周六表示，韩国已开始开发国产核动力潜艇，强调自力更生防御能力的重要性，韩联社",
-        "url": "https://www.bernama.com/en/news.php?id=2652107",
-        "source": "马新社",
-        "category": "综合",
-        "published_at": "2026-12-26 14:58",
+        "published_at": "2026-12-26 21:57",
         "cluster_count": 1
       },
       {
-        "id": "11cb29ab28af",
-        "title": "一般：Syarif 和 Siti Fatimah 的爱没有障碍",
-        "summary": "怡保，12 月 26 日（马新社）——对于 47 岁的 Syarif Hidayat A. Karim 来说，爱是无国界的，他妻子的身体残疾从来没有阻碍他们共同建设生活的决定。",
-        "url": "https://www.bernama.com/en/news.php?id=2652106",
+        "id": "6de7a72ae1a1",
+        "title": "世界：日本新千岁机场暂时停止接收抵达航班",
+        "summary": "札幌（日本）12 月 26 日（马新社-共同社）—— 据共同社报道，日本最北端主岛北海道的新千岁机场在大雪期间表示，直到周六晚些时候才接受抵达的航班。",
+        "url": "https://www.bernama.com/en/news.php?id=2652195",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 14:58",
+        "published_at": "2026-12-26 21:57",
         "cluster_count": 1
       },
       {
-        "id": "e3f3a99abaa8",
-        "title": "一般：采购官员被授权作为打击串通投标卡特尔的第一线 - Armizan",
-        "summary": "吉隆坡，12月26日（马新社）——通过马来西亚竞争委员会之间的战略合作，政府采购官员现在被授权作为保护公共资金免受串通投标卡特尔侵害的第一道防线",
-        "url": "https://www.bernama.com/en/news.php?id=2652100",
+        "id": "d5123741a2fd",
+        "title": "一般：UTM 为巴勒斯坦儿童制作 3D 打印的假手原型",
+        "summary": "新山，12月26日（马新社）——马来西亚工艺大学（UTM）开发了一款3D打印的假手原型，通过启动创新项目来帮助受巴勒斯坦冲突影响的残疾儿童（PwD）",
+        "url": "https://www.bernama.com/en/news.php?id=2652189",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 14:58",
+        "published_at": "2026-12-26 21:57",
         "cluster_count": 1
       },
       {
-        "id": "c74a476a524f",
-        "title": "体育：Shah Firdaus“终结者”之眼将于 2027 年复苏",
-        "summary": "吉隆坡，12月26日（马新社）——国家场地自行车名将穆罕默德·沙·菲尔道斯·萨罗姆（Muhammad Shah Firdaus Sahrom）在经历了充满挑战的2026年赛季并继续从去年的膝盖手术中恢复后，决心让2027年成为他的复兴之年。",
-        "url": "https://www.bernama.com/en/news.php?id=2652098",
+        "id": "92cb94bfc265",
+        "title": "一般：从今天到 12 月 28 日北根和云冰的洪水预报",
+        "summary": "马新社关丹12月26日电 据国家洪水预报中心称，从今天到12月28日，除了关丹之外，北根和云冰地区也预计将遭遇洪水，尤其是低洼和洪水易发地区。",
+        "url": "https://www.bernama.com/en/news.php?id=2652180",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-26 14:58",
+        "published_at": "2026-12-26 21:57",
+        "cluster_count": 1
+      },
+      {
+        "id": "ff9ec6712b38",
+        "title": "一般：安瓦尔向东帝汶总统拉莫斯·奥尔塔致生日祝福",
+        "summary": "吉隆坡，12月26日（马新社）——总理拿督斯里安瓦尔易卜拉欣向东帝汶总统何塞拉莫斯-奥尔塔转达了他的77岁生日祝福。",
+        "url": "https://www.bernama.com/en/news.php?id=2652176",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2026-12-26 21:57",
         "cluster_count": 1
       }
     ]
