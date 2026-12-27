@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 17:05",
-  "updated_time": "17:05",
+  "updated_at": "2026-12-28 00:25",
+  "updated_time": "00:25",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.7,
       "change_display": "+0.70%",
       "change_sign": "up",
-      "as_of": "2026-12-27 17:06",
+      "as_of": "2026-12-28 00:26",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.41,
       "change_display": "+1.41%",
       "change_sign": "up",
-      "as_of": "2026-12-27 17:06",
+      "as_of": "2026-12-28 00:26",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.57,
       "change_display": "+1.57%",
       "change_sign": "up",
-      "as_of": "2026-12-27 17:06",
+      "as_of": "2026-12-28 00:26",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2026-12-27 17:06",
+      "as_of": "2026-12-28 00:26",
       "stale": false
     },
     {
@@ -70,30 +70,20 @@
       "change_pct": 0.55,
       "change_display": "+0.55%",
       "change_sign": "up",
-      "as_of": "2026-12-27 17:06",
+      "as_of": "2026-12-28 00:26",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "57e0087f25d8",
-      "title": "一般：首相就权力移交寻求雪兰莪苏丹的建议",
-      "summary": "吉隆坡，12月27日（马新社） - 总理拿督斯里安瓦尔易卜拉欣表示，他已就最新事态发展和州政府权力过渡向雪兰莪苏丹沙拉弗丁伊德里斯沙阿寻求建议。",
-      "url": "https://www.bernama.com/en/news.php?id=2652359",
+      "id": "562e040e565e",
+      "title": "安华明日入宫觐见元首 · 今晤哈芝芝谈加强合作",
+      "summary": "安华明日入宫觐见元首 · 今晤哈芝芝�",
+      "url": "https://www.bernama.com/man/news.php?id=2652365",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-27 17:05",
-      "cluster_count": 1
-    },
-    {
-      "id": "be92140e058a",
-      "title": "孟加拉国流亡前总理扬言返国 印度边境贸易商忧局势动荡冲击生计",
-      "summary": "（贝纳波尔27日讯）周日，印度边境城镇的贸易商表示担忧，认为遭罢黜的孟加拉国前总理哈西娜扬言返国之举，恐将引发混乱并干扰商业活动，进而威胁到本已因政治紧张局势而脆弱不堪的生计。法新社报导，哈西娜所属的“人民联盟”（Awami League）表示，她计画于周一经由印度边境的贝纳波尔（Benapole）关口进入孟加拉国…",
-      "url": "https://www.orientaldaily.com.my/news/international/2026/12/27/873198",
-      "source": "东方日报",
-      "category": "财经",
-      "published_at": "2026-12-27 15:30",
-      "cluster_count": 1
+      "published_at": "2026-12-28 00:25",
+      "cluster_count": 2
     },
     {
       "id": "5813cd273471",
@@ -102,60 +92,60 @@
       "url": "https://www.bernama.com/man/news.php?id=2652290",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-27 17:05",
+      "published_at": "2026-12-28 00:25",
       "cluster_count": 1
     },
     {
-      "id": "4084f51c9b6c",
-      "title": "政治：GPS 向联邦内阁职位开放（如有） – Abang Johari",
-      "summary": "古晋，12月27日（马新社）——如果首相拿督斯里安瓦尔易卜拉欣提出的话，砂拉越团结党（GPS）愿意接受其国会议员的额外联邦内阁任命。",
-      "url": "https://www.bernama.com/en/news.php?id=2652348",
+      "id": "c94a9bfcd89e",
+      "title": "政治：安华需要有能力治理的团队，而不是玩弄政治——穆斯塔法",
+      "summary": "亚庇12月27日电 沙巴希望联盟首相拿督斯里安瓦尔需要一支能够肩负治理国家信任和责任的团队，而不是那些只玩政治的人",
+      "url": "https://www.bernama.com/en/news.php?id=2652449",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-27 17:05",
+      "published_at": "2026-12-28 00:25",
       "cluster_count": 1
     },
     {
-      "id": "562e040e565e",
-      "title": "安华明面圣商部长任命国会解散事宜",
-      "summary": "安华明面圣商部长任命国会解散事宜",
-      "url": "https://www.bernama.com/man/news.php?id=2652365",
+      "id": "42f68e1c0785",
+      "title": "安华就雪州政局发展觐见雪苏丹",
+      "summary": "安华就雪州政局发展觐见雪苏丹",
+      "url": "https://www.bernama.com/man/news.php?id=2652345",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-27 17:05",
+      "published_at": "2026-12-28 00:25",
+      "cluster_count": 1
+    },
+    {
+      "id": "72697e17e12c",
+      "title": "首相若献议砂盟任联邦部长·阿邦佐：愿意接受但不强求",
+      "summary": "首相若献议砂盟任联邦部长·阿邦佐：",
+      "url": "https://www.bernama.com/man/news.php?id=2652341",
+      "source": "马新社",
+      "category": "政治",
+      "published_at": "2026-12-28 00:25",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
       {
-        "id": "57e0087f25d8",
-        "title": "一般：首相就权力移交寻求雪兰莪苏丹的建议",
-        "summary": "吉隆坡，12月27日（马新社） - 总理拿督斯里安瓦尔易卜拉欣表示，他已就最新事态发展和州政府权力过渡向雪兰莪苏丹沙拉弗丁伊德里斯沙阿寻求建议。",
-        "url": "https://www.bernama.com/en/news.php?id=2652359",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-27 17:05",
-        "cluster_count": 1
-      },
-      {
-        "id": "4084f51c9b6c",
-        "title": "政治：GPS 向联邦内阁职位开放（如有） – Abang Johari",
-        "summary": "古晋，12月27日（马新社）——如果首相拿督斯里安瓦尔易卜拉欣提出的话，砂拉越团结党（GPS）愿意接受其国会议员的额外联邦内阁任命。",
-        "url": "https://www.bernama.com/en/news.php?id=2652348",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-27 17:05",
-        "cluster_count": 1
-      },
-      {
         "id": "562e040e565e",
-        "title": "安华明面圣商部长任命国会解散事宜",
-        "summary": "安华明面圣商部长任命国会解散事宜",
+        "title": "安华明日入宫觐见元首 · 今晤哈芝芝谈加强合作",
+        "summary": "安华明日入宫觐见元首 · 今晤哈芝芝�",
         "url": "https://www.bernama.com/man/news.php?id=2652365",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-27 17:05",
+        "published_at": "2026-12-28 00:25",
+        "cluster_count": 2
+      },
+      {
+        "id": "c94a9bfcd89e",
+        "title": "政治：安华需要有能力治理的团队，而不是玩弄政治——穆斯塔法",
+        "summary": "亚庇12月27日电 沙巴希望联盟首相拿督斯里安瓦尔需要一支能够肩负治理国家信任和责任的团队，而不是那些只玩政治的人",
+        "url": "https://www.bernama.com/en/news.php?id=2652449",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-28 00:25",
         "cluster_count": 1
       },
       {
@@ -165,7 +155,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652345",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-27 17:05",
+        "published_at": "2026-12-28 00:25",
         "cluster_count": 1
       },
       {
@@ -175,22 +165,21 @@
         "url": "https://www.bernama.com/man/news.php?id=2652341",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-27 17:05",
+        "published_at": "2026-12-28 00:25",
         "cluster_count": 1
-      }
-    ],
-    "财经": [
+      },
       {
-        "id": "be92140e058a",
-        "title": "孟加拉国流亡前总理扬言返国 印度边境贸易商忧局势动荡冲击生计",
-        "summary": "（贝纳波尔27日讯）周日，印度边境城镇的贸易商表示担忧，认为遭罢黜的孟加拉国前总理哈西娜扬言返国之举，恐将引发混乱并干扰商业活动，进而威胁到本已因政治紧张局势而脆弱不堪的生计。法新社报导，哈西娜所属的“人民联盟”（Awami League）表示，她计画于周一经由印度边境的贝纳波尔（Benapole）关口进入孟加拉国…",
-        "url": "https://www.orientaldaily.com.my/news/international/2026/12/27/873198",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2026-12-27 15:30",
+        "id": "c570de8c6c11",
+        "title": "沙拉尼获23在野议员SD支持 · 重申霹州议会与国会同步解散",
+        "summary": "沙拉尼获23在野议员SD支持 · 重申霹州",
+        "url": "https://www.bernama.com/man/news.php?id=2652334",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-28 00:25",
         "cluster_count": 1
       }
     ],
+    "财经": [],
     "股票": [],
     "社会": [
       {
@@ -200,99 +189,99 @@
         "url": "https://www.bernama.com/man/news.php?id=2652290",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-27 17:05",
+        "published_at": "2026-12-28 00:25",
         "cluster_count": 1
       },
       {
-        "id": "b5576bc0267c",
-        "title": "我国5年通报1293宗土崩·极端天气加剧斜坡失稳",
-        "summary": "我国5年通报1293宗土崩·极端天气加剧�",
-        "url": "https://www.bernama.com/man/news.php?id=2652251",
-        "source": "马新社",
-        "category": "社会",
-        "published_at": "2026-12-27 17:05",
-        "cluster_count": 1
-      },
-      {
-        "id": "2add2cd50d53",
-        "title": "男子疑持镰刀追砍流浪狗致死 凌晨凄厉狗吠声惊醒居民报案",
-        "summary": "（加影27日讯）雪兰莪加影美华山庄（Taman Bukit Mewah）一公寓疑发生虐待动物事件，一流浪狗据称凌晨遭一男子持镰刀追砍，导致腿部严重受伤，最终伤重死亡引起民众愤慨。根据爱护动物人士韩协峰（28岁）昨日（26日）在面子书发文揭露此事，并分享相关闭路电视画面及照片，事件在社媒流传引起广大爱狗人士愤怒！根据闭…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/27/873214",
+        "id": "7317abfa7b24",
+        "title": "追捕嫌犯佩枪走火 警员右脚中弹送院",
+        "summary": "（古晋27日讯）古晋火车路今日中午约12时，发生警匪追逐事件，一名警员在执行逮捕行动、下车追捕嫌犯时，佩枪竟意外“走火”，子弹击中本身右脚部，导致受伤送院治疗，所幸伤势无大碍，目前情况良好，没有生命危险。据悉，2名共乘一辆国产英雄轿车的惯犯遭警方截查时，非但没有停车配合，反而加速逃逸，引发警匪追逐，最终双双落网。 嫌…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/27/873255",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-27 17:00",
+        "published_at": "2026-12-27 20:07",
         "cluster_count": 1
       },
       {
-        "id": "88d551532bc5",
-        "title": "刚果（金）本轮埃博拉疫情已超7000人死亡",
-        "summary": "（金沙萨27日讯）根据刚果（金）卫生部门最新公布的数据，截至12月26日，本轮埃博拉疫情已累计确诊病例达13946例，死亡人数超过7000人。法新社报导，这轮疫情于今年5月中旬正式宣布暴发，目前已成为刚果（金）历史上死亡人数最多的一次埃博拉疫情，是刚果（金）有记录以来第17轮埃博拉疫情。世界卫生组织（WHO）周五表示…",
-        "url": "https://www.orientaldaily.com.my/news/international/2026/12/27/873209",
-        "source": "东方日报",
+        "id": "3b2a9973ca33",
+        "title": "吉兰丹遭遇洪水，瓜拉吉赖开设三个救援中心",
+        "summary": "点击下方「查看原文」阅读完整报道。",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkxxZWc5ek5MUmVvci1jR0JUQXZpVS1DVlhWZVdYRVBCWTVNLVdjQVpJUEdHTmJ4cWMwSmJpVFFrTWZCMXNjSHZpVmthYUVreVN3TlpLbmEzSGV0bmxFSUViaEQ1QnpLVnFsR1RRZjlCRmFZYUZ2NW9GNWhLTHZmUlk0cEpEOFBodkxEMHk5aE9NYWs0SGN3QVJKOUM4UGNPVWdSREVDRXdlYUpISmNwLQ?oc=5",
+        "source": "The Star",
         "category": "社会",
-        "published_at": "2026-12-27 16:33",
+        "published_at": "2026-12-27 19:02",
         "cluster_count": 1
       },
       {
-        "id": "97baa089c537",
-        "title": "登5县海岸发现111.74公斤大麻花 警方：市值890万非供应本地市场",
-        "summary": "（瓜拉登嘉楼27日讯）登嘉楼州5个县的海岸线在短短6天内，陆续发现总重量达111.74公斤的大麻花，估计市值高达890万令吉，警方相信这批毒品可能原定供应国际市场。登州总警长莫哈末凯里指出，首批大麻花于本月21日在马江县默昌（Merchang）斯拉丁村（Kampung Serating）海岸被村民发现，随后警方扩大搜…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/27/873208",
+        "id": "f62298e076eb",
+        "title": "假期结束游子返城 大道交通拥堵淡马鲁往雪隆方向车龙绵延",
+        "summary": "（吉隆坡27日讯）东海岸大道（LPT）及吉隆坡－加叻大道（KLK）今日出现交通拥堵情况，大批游子趁著假期结束前陆续启程返回巴生河流域，导致往吉隆坡方向的车流量大增。根据多名网民在社交媒体Threads分享的路况，交通阻塞主要是因为不少在东海岸工作或居住的游子，开始返回巴生河流域。一网民指出，从淡马鲁（Temerloh…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/27/873246",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-27 16:05",
+        "published_at": "2026-12-27 18:58",
+        "cluster_count": 1
+      },
+      {
+        "id": "c69b9a651d78",
+        "title": "雪州莎阿南3层厂房失火 40%面积遭焚毁",
+        "summary": "（莎阿南27日讯）雪州莎阿南第U8区一栋3层楼厂房今日发生火灾，约40%的建筑面积遭大火吞噬，所幸没有造成人命伤亡。雪州消拯局发文告指出，这起火灾于今日下午12时59分在莎阿南第U8区一间工厂发生。消拯人员于下午1时02分抵达现场，发现一栋3层楼的双连式建筑物失火，建筑面积约为40乘40平方尺，估计约40%面积被烧毁…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/27/873247",
+        "source": "东方日报",
+        "category": "社会",
+        "published_at": "2026-12-27 18:50",
         "cluster_count": 1
       }
     ],
     "综合": [
       {
-        "id": "c4571ffd0c50",
-        "title": "世界：印尼塞梅鲁火山四次喷发，火山灰柱达一公里",
-        "summary": "印度尼西亚卢马江 (Bernama-ANTARA) 12 月 27 日电 据安塔拉通讯社报道，印度尼西亚东爪哇省的塞梅鲁火山周日早上喷发了四次，火山灰柱高出山顶一公里。",
-        "url": "https://www.bernama.com/en/news.php?id=2652367",
+        "id": "9fc072f16f88",
+        "title": "体育 : 超级联赛：马六甲足球俱乐部3-1韩元，古晋城后来居上击败星城",
+        "summary": "吉隆坡，12月27日（马新社）——吉兰丹红勇士队（KRW）今天未能利用主场优势，以1-3输给马六甲FC。",
+        "url": "https://www.bernama.com/en/news.php?id=2652458",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 17:05",
+        "published_at": "2026-12-28 00:25",
         "cluster_count": 1
       },
       {
-        "id": "04cb5b37a4e9",
-        "title": "政治：亨利辞去人民民主党副主席职务",
-        "summary": "古晋，12月27日（马新社）——Tasik Biru议员Datuk Henry Harry Jinep辞去进步民主党（PDP）副主席职务，立即生效。",
-        "url": "https://www.bernama.com/en/news.php?id=2652364",
+        "id": "7caddf126a2e",
+        "title": "一般：货运列车机车在金宝-打巴公路路线上着火",
+        "summary": "吉隆坡12月27日电（马新社）—今天晚上8时40分左右，一列货运列车机车在霹雳州金宝至打巴路之间第227.377公里处起火，所幸无人受伤。",
+        "url": "https://www.bernama.com/en/news.php?id=2652457",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 17:05",
+        "published_at": "2026-12-28 00:25",
         "cluster_count": 1
       },
       {
-        "id": "2ff8f33db2d1",
-        "title": "一般：油棕种植园SUV陷入洪水后四人获救",
-        "summary": "NIBONG TEBAL，12月27日（马新社）——包括两名儿童在内的四名家庭成员在Kampung Mang的一个油棕种植园乘坐的运动型多用途车（SUV）被卷入不断上涨的洪水中，遭受了可怕的磨难。",
-        "url": "https://www.bernama.com/en/news.php?id=2652357",
+        "id": "a50c80feba3f",
+        "title": "一般：ECRL 珍拉丁站因洪水影响通行而暂时关闭",
+        "summary": "关丹，12月27日（马新社）——东海岸铁路线（ECRL）的珍拉丁站因洪水中断了车站的通行，已暂时对乘客关闭。",
+        "url": "https://www.bernama.com/en/news.php?id=2652455",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 17:05",
+        "published_at": "2026-12-28 00:25",
         "cluster_count": 1
       },
       {
-        "id": "50a265c916c7",
-        "title": "一般：随着洪水上涨，Kampung Pasir Raja 居民争先恐后地离开家园",
-        "summary": "龙运12月27日电（马新社）——连日暴雨和涨潮后，附近双溪龙运水位迅速上涨，昨晚乌鲁龙运甘榜巴西拉惹300多名居民不得不离开家园。",
-        "url": "https://www.bernama.com/en/news.php?id=2652351",
+        "id": "0949c1892fb1",
+        "title": "世界：寒流席卷首尔，大雪覆盖首尔",
+        "summary": "首尔12月27日电（马新社-韩联社）——据韩联社报道，国家气象局表示，周日，一股寒流袭击了首尔，该市部分地区积雪近6厘米。",
+        "url": "https://www.bernama.com/en/news.php?id=2652453",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 17:05",
+        "published_at": "2026-12-28 00:25",
         "cluster_count": 1
       },
       {
-        "id": "9514ac53cb50",
-        "title": "世界：伊朗总统赞扬马来西亚的支持，呼吁更广泛的双边合作",
-        "summary": "德黑兰，12月27日（马新社-伊斯兰共和国通讯社）——伊朗总统马苏德·佩泽什基安赞扬马来西亚支持伊朗的原则立场，称吉隆坡的立场是宝贵且值得赞赏的，伊斯兰共和国通讯社（",
-        "url": "https://www.bernama.com/en/news.php?id=2652349",
+        "id": "b03819c03579",
+        "title": "概要：PTM 概述了 2027-2029 年国家剧院振兴议程",
+        "summary": "吉隆坡，12月27日（马新社）——马来西亚戏剧协会（PTM）概述了2027年至2029年的振兴议程，重点是发展可持续和有竞争力的戏剧生态系统，超越其传统角色",
+        "url": "https://www.bernama.com/en/news.php?id=2652445",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 17:05",
+        "published_at": "2026-12-28 00:25",
         "cluster_count": 1
       }
     ]
