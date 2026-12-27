@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 00:25",
-  "updated_time": "00:25",
+  "updated_at": "2026-12-28 04:51",
+  "updated_time": "04:51",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.7,
       "change_display": "+0.70%",
       "change_sign": "up",
-      "as_of": "2026-12-28 00:26",
+      "as_of": "2026-12-28 04:51",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.41,
       "change_display": "+1.41%",
       "change_sign": "up",
-      "as_of": "2026-12-28 00:26",
+      "as_of": "2026-12-28 04:51",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.57,
       "change_display": "+1.57%",
       "change_sign": "up",
-      "as_of": "2026-12-28 00:26",
+      "as_of": "2026-12-28 04:51",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2026-12-28 00:26",
+      "as_of": "2026-12-28 04:51",
       "stale": false
     },
     {
@@ -70,7 +70,7 @@
       "change_pct": 0.55,
       "change_display": "+0.55%",
       "change_sign": "up",
-      "as_of": "2026-12-28 00:26",
+      "as_of": "2026-12-28 04:51",
       "stale": false
     }
   ],
@@ -82,7 +82,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2652365",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-28 00:25",
+      "published_at": "2026-12-28 04:51",
       "cluster_count": 2
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2652290",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-28 00:25",
+      "published_at": "2026-12-28 04:51",
       "cluster_count": 1
     },
     {
@@ -102,7 +102,7 @@
       "url": "https://www.bernama.com/en/news.php?id=2652449",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-28 00:25",
+      "published_at": "2026-12-28 04:51",
       "cluster_count": 1
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2652345",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-28 00:25",
+      "published_at": "2026-12-28 04:51",
       "cluster_count": 1
     },
     {
@@ -122,7 +122,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2652341",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-28 00:25",
+      "published_at": "2026-12-28 04:51",
       "cluster_count": 1
     }
   ],
@@ -135,7 +135,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652365",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 2
       },
       {
@@ -145,7 +145,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652449",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 1
       },
       {
@@ -155,7 +155,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652345",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 1
       },
       {
@@ -165,7 +165,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652341",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 1
       },
       {
@@ -175,7 +175,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652334",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 1
       }
     ],
@@ -189,7 +189,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652290",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 1
       },
       {
@@ -200,16 +200,6 @@
         "source": "东方日报",
         "category": "社会",
         "published_at": "2026-12-27 20:07",
-        "cluster_count": 1
-      },
-      {
-        "id": "3b2a9973ca33",
-        "title": "吉兰丹遭遇洪水，瓜拉吉赖开设三个救援中心",
-        "summary": "点击下方「查看原文」阅读完整报道。",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkxxZWc5ek5MUmVvci1jR0JUQXZpVS1DVlhWZVdYRVBCWTVNLVdjQVpJUEdHTmJ4cWMwSmJpVFFrTWZCMXNjSHZpVmthYUVreVN3TlpLbmEzSGV0bmxFSUViaEQ1QnpLVnFsR1RRZjlCRmFZYUZ2NW9GNWhLTHZmUlk0cEpEOFBodkxEMHk5aE9NYWs0SGN3QVJKOUM4UGNPVWdSREVDRXdlYUpISmNwLQ?oc=5",
-        "source": "The Star",
-        "category": "社会",
-        "published_at": "2026-12-27 19:02",
         "cluster_count": 1
       },
       {
@@ -241,7 +231,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652458",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 1
       },
       {
@@ -251,7 +241,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652457",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 1
       },
       {
@@ -261,7 +251,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652455",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 1
       },
       {
@@ -271,7 +261,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652453",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 1
       },
       {
@@ -281,7 +271,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2652445",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-28 00:25",
+        "published_at": "2026-12-28 04:51",
         "cluster_count": 1
       }
     ]
