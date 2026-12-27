@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 10:07",
-  "updated_time": "10:07",
+  "updated_at": "2026-12-27 17:05",
+  "updated_time": "17:05",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.7,
       "change_display": "+0.70%",
       "change_sign": "up",
-      "as_of": "2026-12-27 10:07",
+      "as_of": "2026-12-27 17:06",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.41,
       "change_display": "+1.41%",
       "change_sign": "up",
-      "as_of": "2026-12-27 10:07",
+      "as_of": "2026-12-27 17:06",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.57,
       "change_display": "+1.57%",
       "change_sign": "up",
-      "as_of": "2026-12-27 10:07",
+      "as_of": "2026-12-27 17:06",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2026-12-27 10:07",
+      "as_of": "2026-12-27 17:06",
       "stale": false
     },
     {
@@ -70,260 +70,229 @@
       "change_pct": 0.55,
       "change_display": "+0.55%",
       "change_sign": "up",
-      "as_of": "2026-12-27 10:07",
+      "as_of": "2026-12-27 17:06",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "d081d8664d83",
-      "title": "南苏丹军用直升机坠毁15死 迫降后再起飞竟半空爆炸",
-      "summary": "（朱巴26日讯）南苏丹圣诞节发生致命坠机事故，一架负责撤运受伤军民的军用直升机，在飞往首都途中因技术故障紧急迫降，不料在排除部分故障重新起飞后，却在半空中爆炸坠毁，导致机上15人全数罹难。综合法新社与美联社报道，这起事故于周五（25日）发生在南苏丹北部的瓦拉普州（Warrap）。当地近期因部族冲突酿成伤亡，南苏丹人民…",
-      "url": "https://www.sinchew.com.my/news/20261227/international/8236386",
-      "source": "星洲网",
-      "category": "政治",
-      "published_at": "2026-12-27 10:07",
-      "cluster_count": 2
-    },
-    {
-      "id": "7f2fafc20c48",
-      "title": "国行：银行体系稳健存款安全·民众可通过多种渠道办理交易",
-      "summary": "国行：银行体系稳健存款安全·民众可",
-      "url": "https://www.bernama.com/man/news.php?id=2652054",
+      "id": "57e0087f25d8",
+      "title": "一般：首相就权力移交寻求雪兰莪苏丹的建议",
+      "summary": "吉隆坡，12月27日（马新社） - 总理拿督斯里安瓦尔易卜拉欣表示，他已就最新事态发展和州政府权力过渡向雪兰莪苏丹沙拉弗丁伊德里斯沙阿寻求建议。",
+      "url": "https://www.bernama.com/en/news.php?id=2652359",
       "source": "马新社",
-      "category": "财经",
-      "published_at": "2026-12-27 10:07",
+      "category": "政治",
+      "published_at": "2026-12-27 17:05",
       "cluster_count": 1
     },
     {
-      "id": "192afd6f05d3",
-      "title": "【2026年10大财经事件】一年两破全球最大IPO纪录 SpaceX与Anthropic引爆资本盛宴",
-      "summary": "（吉隆坡27日讯）在太空业化与人工商智能（AI）算力狂潮的推动下，美国太空探索技术公司——SpaceX与AI大模型巨擘——Anthropic今年先后登陆那斯达克交易所。这两家科技公司在短短5个月内接连打破沙地阿美（Saudi Aramco）于2019年创下的294亿美元（约1223亿令吉）全球最大首次公开售股（IPO…",
-      "url": "https://www.orientaldaily.com.my/news/business/2026/12/27/873084",
+      "id": "be92140e058a",
+      "title": "孟加拉国流亡前总理扬言返国 印度边境贸易商忧局势动荡冲击生计",
+      "summary": "（贝纳波尔27日讯）周日，印度边境城镇的贸易商表示担忧，认为遭罢黜的孟加拉国前总理哈西娜扬言返国之举，恐将引发混乱并干扰商业活动，进而威胁到本已因政治紧张局势而脆弱不堪的生计。法新社报导，哈西娜所属的“人民联盟”（Awami League）表示，她计画于周一经由印度边境的贝纳波尔（Benapole）关口进入孟加拉国…",
+      "url": "https://www.orientaldaily.com.my/news/international/2026/12/27/873198",
       "source": "东方日报",
-      "category": "股票",
-      "published_at": "2026-12-27 09:18",
+      "category": "财经",
+      "published_at": "2026-12-27 15:30",
       "cluster_count": 1
     },
     {
-      "id": "1bc2363cceb3",
-      "title": "女子晒照炫“看戏前先改SPM考卷” 考试局追查或触犯机密法",
-      "summary": "（吉隆坡27日讯）一名女子被指在公共场所使用手提电脑批改大马教育文凭（SPM）考卷，相关照片在社交媒体Threads疯传并引发网民热议，引起大马考试局高度关注及展开追查。综合《每日新闻》与《大都会日报》报道，一名账号为“@zyzyzyzyy10”的网民日前在Threads上传一张照片，画面显示一名女子正在使用手提电脑…",
-      "url": "https://www.sinchew.com.my/news/20261227/nation/8236380",
-      "source": "星洲网",
+      "id": "5813cd273471",
+      "title": "遮拉丁站入口道路因水灾受阻·东铁促乘客改用邻近车站乘车",
+      "summary": "遮拉丁站入口道路因水灾受阻·东铁促",
+      "url": "https://www.bernama.com/man/news.php?id=2652290",
+      "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-27 10:07",
+      "published_at": "2026-12-27 17:05",
       "cluster_count": 1
     },
     {
-      "id": "1bf5a5a12eb7",
-      "title": "警揭露诈骗集团狡猾手法 300酬劳诱骗做钱骡",
-      "summary": "（八打灵再也27日讯）全国警察商业罪案调查总监拿督鲁斯迪揭露，如今的诈骗集团的手法日新月异，利用慈善等不同的方式，并以每月200至300令吉的酬劳，诱使民众交出自己的提款卡及银行户口资料，成为钱骡。鲁斯迪今日告诉《每日新闻》，如今诈骗集团以大耳窿贷款、就业机会，甚至以慈善援助给予食物援助为诱饵，诱骗民众开设或交出银行…",
-      "url": "https://www.sinchew.com.my/news/20261227/nation/8236335",
-      "source": "星洲网",
-      "category": "社会",
-      "published_at": "2026-12-27 10:07",
+      "id": "4084f51c9b6c",
+      "title": "政治：GPS 向联邦内阁职位开放（如有） – Abang Johari",
+      "summary": "古晋，12月27日（马新社）——如果首相拿督斯里安瓦尔易卜拉欣提出的话，砂拉越团结党（GPS）愿意接受其国会议员的额外联邦内阁任命。",
+      "url": "https://www.bernama.com/en/news.php?id=2652348",
+      "source": "马新社",
+      "category": "政治",
+      "published_at": "2026-12-27 17:05",
+      "cluster_count": 1
+    },
+    {
+      "id": "562e040e565e",
+      "title": "安华明面圣商部长任命国会解散事宜",
+      "summary": "安华明面圣商部长任命国会解散事宜",
+      "url": "https://www.bernama.com/man/news.php?id=2652365",
+      "source": "马新社",
+      "category": "政治",
+      "published_at": "2026-12-27 17:05",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
       {
-        "id": "d081d8664d83",
-        "title": "南苏丹军用直升机坠毁15死 迫降后再起飞竟半空爆炸",
-        "summary": "（朱巴26日讯）南苏丹圣诞节发生致命坠机事故，一架负责撤运受伤军民的军用直升机，在飞往首都途中因技术故障紧急迫降，不料在排除部分故障重新起飞后，却在半空中爆炸坠毁，导致机上15人全数罹难。综合法新社与美联社报道，这起事故于周五（25日）发生在南苏丹北部的瓦拉普州（Warrap）。当地近期因部族冲突酿成伤亡，南苏丹人民…",
-        "url": "https://www.sinchew.com.my/news/20261227/international/8236386",
-        "source": "星洲网",
-        "category": "政治",
-        "published_at": "2026-12-27 10:07",
-        "cluster_count": 2
-      },
-      {
-        "id": "7cf1f25e0404",
-        "title": "世界：伊朗外长：伊朗核政策保持不变",
-        "summary": "伊斯坦布尔，12月27日（伯纳马-阿纳多卢通讯社）——伊朗外交部长阿巴斯·阿拉格奇周六表示，伊朗的核政策保持不变，重申德黑兰致力于仅将核能用于和平目的。",
-        "url": "https://www.bernama.com/en/news.php?id=2652236",
+        "id": "57e0087f25d8",
+        "title": "一般：首相就权力移交寻求雪兰莪苏丹的建议",
+        "summary": "吉隆坡，12月27日（马新社） - 总理拿督斯里安瓦尔易卜拉欣表示，他已就最新事态发展和州政府权力过渡向雪兰莪苏丹沙拉弗丁伊德里斯沙阿寻求建议。",
+        "url": "https://www.bernama.com/en/news.php?id=2652359",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 17:05",
         "cluster_count": 1
       },
       {
-        "id": "94aec680ba47",
-        "title": "马六甲州行政议员与人民同在日 民众与议员面对面交流",
-        "summary": "（马六甲17日讯）甲州新届州政府兑现百日宣言承诺，今日举办马六甲州行政议员与人民同在日（HEBAT）活动，吸引超过300名民众到场反映问题、寻求协助及提出意见，首席部长拿督斯里阿都拉勿夫也亲自坐镇柜台，聆听民声。 现场设有超过10个行政议员及政府部门柜台，所有行政议员、副行政议员及各政府部门主管与官员均有出席，直接与…",
-        "url": "https://melaka.sinchew.com.my/news/20261217/melaka/8204841",
-        "source": "星洲网",
-        "category": "政治",
-        "published_at": "2026-12-27 10:07",
-        "cluster_count": 1
-      },
-      {
-        "id": "007ed9f38003",
-        "title": "夫妇怀抱佩戴氧气输送管孩子 手拖氧气筒寻求议员协助",
-        "summary": "（马六甲17日讯）一对年轻父母抱着佩戴输氧管的年幼儿子，并拖着氧气筒前来“马六甲州行政议员与人民同在日”的活动寻求协助，引起现场人士的关注，官员们纷纷热心趋前给予帮忙，让他们能够与求助的对象接洽。 来自野新实甘的莫哈末阿占（32岁）及诺艾丝达（35岁），他们的儿子莫哈末法益纳兹里 （1岁3个月）患有“多平面气道软化”…",
-        "url": "https://melaka.sinchew.com.my/news/20261217/melaka/8204741",
-        "source": "星洲网",
-        "category": "政治",
-        "published_at": "2026-12-27 10:07",
-        "cluster_count": 1
-      },
-      {
-        "id": "6d5def0a8b62",
-        "title": "雪苏丹度完假后揭新大臣人选",
-        "summary": "雪苏丹度完假后揭新大臣人选",
-        "url": "https://www.bernama.com/man/news.php?id=2652152",
+        "id": "4084f51c9b6c",
+        "title": "政治：GPS 向联邦内阁职位开放（如有） – Abang Johari",
+        "summary": "古晋，12月27日（马新社）——如果首相拿督斯里安瓦尔易卜拉欣提出的话，砂拉越团结党（GPS）愿意接受其国会议员的额外联邦内阁任命。",
+        "url": "https://www.bernama.com/en/news.php?id=2652348",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 17:05",
+        "cluster_count": 1
+      },
+      {
+        "id": "562e040e565e",
+        "title": "安华明面圣商部长任命国会解散事宜",
+        "summary": "安华明面圣商部长任命国会解散事宜",
+        "url": "https://www.bernama.com/man/news.php?id=2652365",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-27 17:05",
+        "cluster_count": 1
+      },
+      {
+        "id": "42f68e1c0785",
+        "title": "安华就雪州政局发展觐见雪苏丹",
+        "summary": "安华就雪州政局发展觐见雪苏丹",
+        "url": "https://www.bernama.com/man/news.php?id=2652345",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-27 17:05",
+        "cluster_count": 1
+      },
+      {
+        "id": "72697e17e12c",
+        "title": "首相若献议砂盟任联邦部长·阿邦佐：愿意接受但不强求",
+        "summary": "首相若献议砂盟任联邦部长·阿邦佐：",
+        "url": "https://www.bernama.com/man/news.php?id=2652341",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-27 17:05",
         "cluster_count": 1
       }
     ],
     "财经": [
       {
-        "id": "7f2fafc20c48",
-        "title": "国行：银行体系稳健存款安全·民众可通过多种渠道办理交易",
-        "summary": "国行：银行体系稳健存款安全·民众可",
-        "url": "https://www.bernama.com/man/news.php?id=2652054",
-        "source": "马新社",
-        "category": "财经",
-        "published_at": "2026-12-27 10:07",
-        "cluster_count": 1
-      },
-      {
-        "id": "b724baaee976",
-        "title": "【年终透视・承变启新：收入3/3】加薪减税一体两面 消费添动能企业添压力",
-        "summary": "（吉隆坡27日讯）加薪与减税，有望让人民手中多一笔可支配收入，为国内消费市场注入活水。然而，对企业而言，加薪也意味著营运成本上升。马来西亚中小企业公会的调查显示，随著最低薪金调高，57.4%的受访中小企业可能调高产品或服务价格，另有44.1%可能减少或放缓招聘新员工。可支配收入增加 有望刺激消费不过，最低薪金、生活工…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/27/872797",
+        "id": "be92140e058a",
+        "title": "孟加拉国流亡前总理扬言返国 印度边境贸易商忧局势动荡冲击生计",
+        "summary": "（贝纳波尔27日讯）周日，印度边境城镇的贸易商表示担忧，认为遭罢黜的孟加拉国前总理哈西娜扬言返国之举，恐将引发混乱并干扰商业活动，进而威胁到本已因政治紧张局势而脆弱不堪的生计。法新社报导，哈西娜所属的“人民联盟”（Awami League）表示，她计画于周一经由印度边境的贝纳波尔（Benapole）关口进入孟加拉国…",
+        "url": "https://www.orientaldaily.com.my/news/international/2026/12/27/873198",
         "source": "东方日报",
         "category": "财经",
-        "published_at": "2026-12-27 09:20",
-        "cluster_count": 1
-      },
-      {
-        "id": "ccd7eae7ffd1",
-        "title": "【年终透视・承变启新：收入1/3】最低薪金迈向2000令吉 打工族同薪不同命",
-        "summary": "（吉隆坡27日讯）同样是月薪1700令吉的打工族，有人明年6月起有望每月加薪300令吉，有人却可能因受雇于获暂时豁免的中小微型企业，仍得继续等待。2026年，我国薪资改革迎来两项重要进展。政府宣布将法定最低薪金提高至2000令吉之际，6大官联投资机构也将生活工资基准从3100令吉上调至3400令吉。然而，巴生谷使用公…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/27/872791",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2026-12-27 09:00",
+        "published_at": "2026-12-27 15:30",
         "cluster_count": 1
       }
     ],
-    "股票": [
-      {
-        "id": "192afd6f05d3",
-        "title": "【2026年10大财经事件】一年两破全球最大IPO纪录 SpaceX与Anthropic引爆资本盛宴",
-        "summary": "（吉隆坡27日讯）在太空业化与人工商智能（AI）算力狂潮的推动下，美国太空探索技术公司——SpaceX与AI大模型巨擘——Anthropic今年先后登陆那斯达克交易所。这两家科技公司在短短5个月内接连打破沙地阿美（Saudi Aramco）于2019年创下的294亿美元（约1223亿令吉）全球最大首次公开售股（IPO…",
-        "url": "https://www.orientaldaily.com.my/news/business/2026/12/27/873084",
-        "source": "东方日报",
-        "category": "股票",
-        "published_at": "2026-12-27 09:18",
-        "cluster_count": 1
-      }
-    ],
+    "股票": [],
     "社会": [
       {
-        "id": "29bdbaaf6bbf",
-        "title": "世界：厄瓜多尔与厄尔尼诺现象有关的降雨导致 101 人死亡，影响超过 372,000 人",
-        "summary": "新华社基多12月27日电 据新华社报道，厄瓜多尔国家风险管理秘书处称，厄尔尼诺现象继续在厄瓜多尔造成严重破坏，截至周五全国死亡人数已上升至101人。",
-        "url": "https://www.bernama.com/en/news.php?id=2652238",
+        "id": "5813cd273471",
+        "title": "遮拉丁站入口道路因水灾受阻·东铁促乘客改用邻近车站乘车",
+        "summary": "遮拉丁站入口道路因水灾受阻·东铁促",
+        "url": "https://www.bernama.com/man/news.php?id=2652290",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 17:05",
         "cluster_count": 1
       },
       {
-        "id": "8569e455f1fc",
-        "title": "世界：尼日利亚东北部圣诞集会发生踩踏事件，至少20人死亡",
-        "summary": "尼日利亚拉各斯12月26日电 据《阿纳多卢阿扬西》报道，尼日利亚东北部包奇州政府大楼一年一度的圣诞聚会期间发生踩踏事件，造成至少20人死亡、多人受伤。",
-        "url": "https://www.bernama.com/en/news.php?id=2652214",
+        "id": "b5576bc0267c",
+        "title": "我国5年通报1293宗土崩·极端天气加剧斜坡失稳",
+        "summary": "我国5年通报1293宗土崩·极端天气加剧�",
+        "url": "https://www.bernama.com/man/news.php?id=2652251",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 17:05",
         "cluster_count": 1
       },
       {
-        "id": "1bc2363cceb3",
-        "title": "女子晒照炫“看戏前先改SPM考卷” 考试局追查或触犯机密法",
-        "summary": "（吉隆坡27日讯）一名女子被指在公共场所使用手提电脑批改大马教育文凭（SPM）考卷，相关照片在社交媒体Threads疯传并引发网民热议，引起大马考试局高度关注及展开追查。综合《每日新闻》与《大都会日报》报道，一名账号为“@zyzyzyzyy10”的网民日前在Threads上传一张照片，画面显示一名女子正在使用手提电脑…",
-        "url": "https://www.sinchew.com.my/news/20261227/nation/8236380",
-        "source": "星洲网",
+        "id": "2add2cd50d53",
+        "title": "男子疑持镰刀追砍流浪狗致死 凌晨凄厉狗吠声惊醒居民报案",
+        "summary": "（加影27日讯）雪兰莪加影美华山庄（Taman Bukit Mewah）一公寓疑发生虐待动物事件，一流浪狗据称凌晨遭一男子持镰刀追砍，导致腿部严重受伤，最终伤重死亡引起民众愤慨。根据爱护动物人士韩协峰（28岁）昨日（26日）在面子书发文揭露此事，并分享相关闭路电视画面及照片，事件在社媒流传引起广大爱狗人士愤怒！根据闭…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/27/873214",
+        "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 17:00",
         "cluster_count": 1
       },
       {
-        "id": "1bf5a5a12eb7",
-        "title": "警揭露诈骗集团狡猾手法 300酬劳诱骗做钱骡",
-        "summary": "（八打灵再也27日讯）全国警察商业罪案调查总监拿督鲁斯迪揭露，如今的诈骗集团的手法日新月异，利用慈善等不同的方式，并以每月200至300令吉的酬劳，诱使民众交出自己的提款卡及银行户口资料，成为钱骡。鲁斯迪今日告诉《每日新闻》，如今诈骗集团以大耳窿贷款、就业机会，甚至以慈善援助给予食物援助为诱饵，诱骗民众开设或交出银行…",
-        "url": "https://www.sinchew.com.my/news/20261227/nation/8236335",
-        "source": "星洲网",
+        "id": "88d551532bc5",
+        "title": "刚果（金）本轮埃博拉疫情已超7000人死亡",
+        "summary": "（金沙萨27日讯）根据刚果（金）卫生部门最新公布的数据，截至12月26日，本轮埃博拉疫情已累计确诊病例达13946例，死亡人数超过7000人。法新社报导，这轮疫情于今年5月中旬正式宣布暴发，目前已成为刚果（金）历史上死亡人数最多的一次埃博拉疫情，是刚果（金）有记录以来第17轮埃博拉疫情。世界卫生组织（WHO）周五表示…",
+        "url": "https://www.orientaldaily.com.my/news/international/2026/12/27/873209",
+        "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 16:33",
         "cluster_count": 1
       },
       {
-        "id": "73872f9b1c13",
-        "title": "大马年底前迎17新航司 国际航空网络持续扩大",
-        "summary": "（吉隆坡27日讯）马来西亚机场控股公司（MAHB）预计，截至今年底将共有17家新航空公司进驻我国营运，使在马营运的航空公司总数增至85家，进一步扩大我国的国际航空网络。大马机场市场营销与航空发展总经理再纳丁指出，相比2025年的约79家，今年在马营运的航空公司增至85家，增幅令人鼓舞。他日前接受马新社电视台《Ruan…",
-        "url": "https://www.sinchew.com.my/news/20261227/nation/8236411",
-        "source": "星洲网",
+        "id": "97baa089c537",
+        "title": "登5县海岸发现111.74公斤大麻花 警方：市值890万非供应本地市场",
+        "summary": "（瓜拉登嘉楼27日讯）登嘉楼州5个县的海岸线在短短6天内，陆续发现总重量达111.74公斤的大麻花，估计市值高达890万令吉，警方相信这批毒品可能原定供应国际市场。登州总警长莫哈末凯里指出，首批大麻花于本月21日在马江县默昌（Merchang）斯拉丁村（Kampung Serating）海岸被村民发现，随后警方扩大搜…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/27/873208",
+        "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 16:05",
         "cluster_count": 1
       }
     ],
     "综合": [
       {
-        "id": "d5672729bb22",
-        "title": "一般：印度尼西亚班达海发生 5.5 级中度地震 - MetMalaysia",
-        "summary": "吉隆坡，12月27日（马新社）——今天凌晨5点08分，印度尼西亚班达海发生里氏5.5级地震。",
-        "url": "https://www.bernama.com/en/news.php?id=2652235",
+        "id": "c4571ffd0c50",
+        "title": "世界：印尼塞梅鲁火山四次喷发，火山灰柱达一公里",
+        "summary": "印度尼西亚卢马江 (Bernama-ANTARA) 12 月 27 日电 据安塔拉通讯社报道，印度尼西亚东爪哇省的塞梅鲁火山周日早上喷发了四次，火山灰柱高出山顶一公里。",
+        "url": "https://www.bernama.com/en/news.php?id=2652367",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 17:05",
         "cluster_count": 1
       },
       {
-        "id": "aa074695e102",
-        "title": "世界：哈马斯确认高级成员在以色列对加沙的空袭中丧生",
-        "summary": "伊斯坦布尔，12月27日（伯纳马-阿纳多卢）——巴勒斯坦组织哈马斯周六证实，其约旦河西岸领导办公室成员、前囚犯沙基布·巴赫·阿维维在以色列对阿纳多卢省加沙市的空袭中丧生",
-        "url": "https://www.bernama.com/en/news.php?id=2652230",
+        "id": "04cb5b37a4e9",
+        "title": "政治：亨利辞去人民民主党副主席职务",
+        "summary": "古晋，12月27日（马新社）——Tasik Biru议员Datuk Henry Harry Jinep辞去进步民主党（PDP）副主席职务，立即生效。",
+        "url": "https://www.bernama.com/en/news.php?id=2652364",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 17:05",
         "cluster_count": 1
       },
       {
-        "id": "13b63de5c21f",
-        "title": "体育 : Batrisyia、Jun Han 在 Sportexcel-Milo M’sian 青少年精英高尔夫巡回赛中取得胜利",
-        "summary": "吉隆坡，12 月 25 日（马新社）—Nur Batrisyia Balqis 和 Chan Jun Han 在 2026 年 Sportexcel-Milo-NSC 马来西亚青少年顶级精英高尔夫巡回赛上横扫同侪，夺得各自的冠军，让马来西亚国旗飘扬。",
-        "url": "https://www.bernama.com/en/news.php?id=2652217",
+        "id": "2ff8f33db2d1",
+        "title": "一般：油棕种植园SUV陷入洪水后四人获救",
+        "summary": "NIBONG TEBAL，12月27日（马新社）——包括两名儿童在内的四名家庭成员在Kampung Mang的一个油棕种植园乘坐的运动型多用途车（SUV）被卷入不断上涨的洪水中，遭受了可怕的磨难。",
+        "url": "https://www.bernama.com/en/news.php?id=2652357",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 17:05",
         "cluster_count": 1
       },
       {
-        "id": "04d20d6eaf0f",
-        "title": "一般：彭亨州、登嘉楼州危险、严重持续降雨警告",
-        "summary": "吉隆坡12月26日电马来西亚气象局（MetMalaysia）向彭亨州关丹发出危险级连续大雨警告，直至明天（12月27日）。",
-        "url": "https://www.bernama.com/en/news.php?id=2652212",
+        "id": "50a265c916c7",
+        "title": "一般：随着洪水上涨，Kampung Pasir Raja 居民争先恐后地离开家园",
+        "summary": "龙运12月27日电（马新社）——连日暴雨和涨潮后，附近双溪龙运水位迅速上涨，昨晚乌鲁龙运甘榜巴西拉惹300多名居民不得不离开家园。",
+        "url": "https://www.bernama.com/en/news.php?id=2652351",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 17:05",
         "cluster_count": 1
       },
       {
-        "id": "b8d41fadba93",
-        "title": "世界：印度尼西亚、菲律宾和泰国的头条新闻：2026 年 12 月 27 日",
-        "summary": "点击下方「查看原文」阅读完整报道。",
-        "url": "https://www.bernama.com/en/news.php?id=2652241",
+        "id": "9514ac53cb50",
+        "title": "世界：伊朗总统赞扬马来西亚的支持，呼吁更广泛的双边合作",
+        "summary": "德黑兰，12月27日（马新社-伊斯兰共和国通讯社）——伊朗总统马苏德·佩泽什基安赞扬马来西亚支持伊朗的原则立场，称吉隆坡的立场是宝贵且值得赞赏的，伊斯兰共和国通讯社（",
+        "url": "https://www.bernama.com/en/news.php?id=2652349",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-27 10:07",
+        "published_at": "2026-12-27 17:05",
         "cluster_count": 1
       }
     ]
@@ -331,7 +300,7 @@
   "sources_status": {
     "马新社中文": "ok (10)",
     "东方日报": "ok (20)",
-    "星洲网": "ok (20)",
+    "星洲网": "HTTP 403",
     "中国报": "HTTP 403",
     "南洋商报": "HTTP 403, HTTP 403 (0)",
     "马新社英文": "ok (8)",
