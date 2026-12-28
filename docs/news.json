@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 04:51",
-  "updated_time": "04:51",
+  "updated_at": "2026-12-28 08:25",
+  "updated_time": "08:25",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.7,
       "change_display": "+0.70%",
       "change_sign": "up",
-      "as_of": "2026-12-28 04:51",
+      "as_of": "2026-12-28 08:25",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.41,
       "change_display": "+1.41%",
       "change_sign": "up",
-      "as_of": "2026-12-28 04:51",
+      "as_of": "2026-12-28 08:25",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.57,
       "change_display": "+1.57%",
       "change_sign": "up",
-      "as_of": "2026-12-28 04:51",
+      "as_of": "2026-12-28 08:25",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2026-12-28 04:51",
+      "as_of": "2026-12-28 08:25",
       "stale": false
     },
     {
@@ -70,7 +70,7 @@
       "change_pct": 0.55,
       "change_display": "+0.55%",
       "change_sign": "up",
-      "as_of": "2026-12-28 04:51",
+      "as_of": "2026-12-28 08:25",
       "stale": false
     }
   ],
@@ -82,27 +82,27 @@
       "url": "https://www.bernama.com/man/news.php?id=2652365",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-28 04:51",
+      "published_at": "2026-12-28 08:25",
       "cluster_count": 2
     },
     {
-      "id": "5813cd273471",
-      "title": "遮拉丁站入口道路因水灾受阻·东铁促乘客改用邻近车站乘车",
-      "summary": "遮拉丁站入口道路因水灾受阻·东铁促",
-      "url": "https://www.bernama.com/man/news.php?id=2652290",
+      "id": "7caddf126a2e",
+      "title": "一般消息：货运列车机车在金宝-打巴公路路线上起火",
+      "summary": "吉隆坡，12月27日（马新社讯）——今天晚上8点40分左右，一列货运列车的机车在霹雳州金宝和打巴路之间的227.377公里处发生火灾，但未有人员受伤的报告。",
+      "url": "https://www.bernama.com/en/news.php?id=2652457",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-28 04:51",
+      "published_at": "2026-12-28 08:25",
       "cluster_count": 1
     },
     {
       "id": "c94a9bfcd89e",
-      "title": "政治：安华需要有能力治理的团队，而不是玩弄政治——穆斯塔法",
-      "summary": "亚庇12月27日电 沙巴希望联盟首相拿督斯里安瓦尔需要一支能够肩负治理国家信任和责任的团队，而不是那些只玩政治的人",
+      "title": "政治：穆斯塔法表示，安瓦尔需要一支有能力执政的团队，而不是玩弄政治的团队",
+      "summary": "哥打基纳巴卢，12月27日（马新社讯）——沙巴希望联盟表示，总理安瓦尔·易卜拉欣需要一支能够担负起治理国家信任和责任的团队，而不是那些只是一味玩弄政治的人。",
       "url": "https://www.bernama.com/en/news.php?id=2652449",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-28 04:51",
+      "published_at": "2026-12-28 08:25",
       "cluster_count": 1
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2652345",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-28 04:51",
+      "published_at": "2026-12-28 08:25",
       "cluster_count": 1
     },
     {
@@ -122,7 +122,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2652341",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-28 04:51",
+      "published_at": "2026-12-28 08:25",
       "cluster_count": 1
     }
   ],
@@ -135,17 +135,17 @@
         "url": "https://www.bernama.com/man/news.php?id=2652365",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-28 04:51",
+        "published_at": "2026-12-28 08:25",
         "cluster_count": 2
       },
       {
         "id": "c94a9bfcd89e",
-        "title": "政治：安华需要有能力治理的团队，而不是玩弄政治——穆斯塔法",
-        "summary": "亚庇12月27日电 沙巴希望联盟首相拿督斯里安瓦尔需要一支能够肩负治理国家信任和责任的团队，而不是那些只玩政治的人",
+        "title": "政治：穆斯塔法表示，安瓦尔需要一支有能力执政的团队，而不是玩弄政治的团队",
+        "summary": "哥打基纳巴卢，12月27日（马新社讯）——沙巴希望联盟表示，总理安瓦尔·易卜拉欣需要一支能够担负起治理国家信任和责任的团队，而不是那些只是一味玩弄政治的人。",
         "url": "https://www.bernama.com/en/news.php?id=2652449",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-28 04:51",
+        "published_at": "2026-12-28 08:25",
         "cluster_count": 1
       },
       {
@@ -155,7 +155,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652345",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-28 04:51",
+        "published_at": "2026-12-28 08:25",
         "cluster_count": 1
       },
       {
@@ -165,7 +165,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652341",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-28 04:51",
+        "published_at": "2026-12-28 08:25",
         "cluster_count": 1
       },
       {
@@ -175,7 +175,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652334",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-28 04:51",
+        "published_at": "2026-12-28 08:25",
         "cluster_count": 1
       }
     ],
@@ -183,13 +183,33 @@
     "股票": [],
     "社会": [
       {
+        "id": "7caddf126a2e",
+        "title": "一般消息：货运列车机车在金宝-打巴公路路线上起火",
+        "summary": "吉隆坡，12月27日（马新社讯）——今天晚上8点40分左右，一列货运列车的机车在霹雳州金宝和打巴路之间的227.377公里处发生火灾，但未有人员受伤的报告。",
+        "url": "https://www.bernama.com/en/news.php?id=2652457",
+        "source": "马新社",
+        "category": "社会",
+        "published_at": "2026-12-28 08:25",
+        "cluster_count": 1
+      },
+      {
         "id": "5813cd273471",
         "title": "遮拉丁站入口道路因水灾受阻·东铁促乘客改用邻近车站乘车",
         "summary": "遮拉丁站入口道路因水灾受阻·东铁促",
         "url": "https://www.bernama.com/man/news.php?id=2652290",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-28 04:51",
+        "published_at": "2026-12-28 08:25",
+        "cluster_count": 1
+      },
+      {
+        "id": "4d40c1498ff7",
+        "title": "祖传青花瓷盆捐出近40年竟失踪 官方认了：开展联合调查",
+        "summary": "（上海28日讯）中国上海近日也传出博物馆文物失踪争议。有民众投诉，近日重访祖父当年捐赠的祖传瓷盆时，却被受赠单位上海嘉定秋霞圃告知，该瓷盆目前已下落不明。据《现代快报》报导，杭州市民汤先生近日反映，其家族祖籍上海嘉定，祖父汤寿松于1987年应上海嘉定秋霞圃邀请，捐出一个祖传青花瓷盆。据称，该瓷盆可能制作于明清时期，属…",
+        "url": "https://www.orientaldaily.com.my/news/international/2026/12/28/873279",
+        "source": "东方日报",
+        "category": "社会",
+        "published_at": "2026-12-28 08:16",
         "cluster_count": 1
       },
       {
@@ -201,77 +221,57 @@
         "category": "社会",
         "published_at": "2026-12-27 20:07",
         "cluster_count": 1
-      },
-      {
-        "id": "f62298e076eb",
-        "title": "假期结束游子返城 大道交通拥堵淡马鲁往雪隆方向车龙绵延",
-        "summary": "（吉隆坡27日讯）东海岸大道（LPT）及吉隆坡－加叻大道（KLK）今日出现交通拥堵情况，大批游子趁著假期结束前陆续启程返回巴生河流域，导致往吉隆坡方向的车流量大增。根据多名网民在社交媒体Threads分享的路况，交通阻塞主要是因为不少在东海岸工作或居住的游子，开始返回巴生河流域。一网民指出，从淡马鲁（Temerloh…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/27/873246",
-        "source": "东方日报",
-        "category": "社会",
-        "published_at": "2026-12-27 18:58",
-        "cluster_count": 1
-      },
-      {
-        "id": "c69b9a651d78",
-        "title": "雪州莎阿南3层厂房失火 40%面积遭焚毁",
-        "summary": "（莎阿南27日讯）雪州莎阿南第U8区一栋3层楼厂房今日发生火灾，约40%的建筑面积遭大火吞噬，所幸没有造成人命伤亡。雪州消拯局发文告指出，这起火灾于今日下午12时59分在莎阿南第U8区一间工厂发生。消拯人员于下午1时02分抵达现场，发现一栋3层楼的双连式建筑物失火，建筑面积约为40乘40平方尺，估计约40%面积被烧毁…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/27/873247",
-        "source": "东方日报",
-        "category": "社会",
-        "published_at": "2026-12-27 18:50",
-        "cluster_count": 1
       }
     ],
     "综合": [
       {
+        "id": "0e942ed9f04d",
+        "title": "世界：施普林格·自然遭遇网络安全事件，全球范围内科学出版物的访问受到影响",
+        "summary": "安卡拉，12月27日（马新社-安纳多卢通讯社）——学术出版巨头施普林格·自然集团（Springer Nature）在发生网络安全事件后暂停了对多个数字平台的访问，导致对科学出版物和稿件提交服务的访问中断。",
+        "url": "https://www.bernama.com/en/news.php?id=2652438",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2026-12-28 08:25",
+        "cluster_count": 2
+      },
+      {
         "id": "9fc072f16f88",
-        "title": "体育 : 超级联赛：马六甲足球俱乐部3-1韩元，古晋城后来居上击败星城",
-        "summary": "吉隆坡，12月27日（马新社）——吉兰丹红勇士队（KRW）今天未能利用主场优势，以1-3输给马六甲FC。",
+        "title": "体育：超级联赛：马六甲联队以 3-1 击败吉隆坡皇家空军，古晋城队上演逆转好戏，击败星城队",
+        "summary": "吉隆坡，12月27日（马新社讯）——吉兰丹红战士队（KRW）未能利用主场优势，今日以1-3不敌马六甲足球俱乐部。",
         "url": "https://www.bernama.com/en/news.php?id=2652458",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-28 04:51",
-        "cluster_count": 1
-      },
-      {
-        "id": "7caddf126a2e",
-        "title": "一般：货运列车机车在金宝-打巴公路路线上着火",
-        "summary": "吉隆坡12月27日电（马新社）—今天晚上8时40分左右，一列货运列车机车在霹雳州金宝至打巴路之间第227.377公里处起火，所幸无人受伤。",
-        "url": "https://www.bernama.com/en/news.php?id=2652457",
-        "source": "马新社",
-        "category": "综合",
-        "published_at": "2026-12-28 04:51",
+        "published_at": "2026-12-28 08:25",
         "cluster_count": 1
       },
       {
         "id": "a50c80feba3f",
-        "title": "一般：ECRL 珍拉丁站因洪水影响通行而暂时关闭",
-        "summary": "关丹，12月27日（马新社）——东海岸铁路线（ECRL）的珍拉丁站因洪水中断了车站的通行，已暂时对乘客关闭。",
+        "title": "一般消息：受洪水影响，东海岸铁路计划（ECRL）的遮拉汀站暂时关闭",
+        "summary": "关丹，12月27日（马新社讯）——由于洪水阻断了通往车站的道路，东海岸铁路（ECRL）的遮拉汀车站已暂时停止载客。",
         "url": "https://www.bernama.com/en/news.php?id=2652455",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-28 04:51",
+        "published_at": "2026-12-28 08:25",
         "cluster_count": 1
       },
       {
         "id": "0949c1892fb1",
-        "title": "世界：寒流席卷首尔，大雪覆盖首尔",
-        "summary": "首尔12月27日电（马新社-韩联社）——据韩联社报道，国家气象局表示，周日，一股寒流袭击了首尔，该市部分地区积雪近6厘米。",
+        "title": "世界：寒流席卷首尔，大雪覆盖全市",
+        "summary": "首尔，12月27日（马新社-韩联社）——据韩联社报道，韩国气象局表示，首尔周日遭遇寒流袭击，该市部分地区积雪近6厘米。",
         "url": "https://www.bernama.com/en/news.php?id=2652453",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-28 04:51",
+        "published_at": "2026-12-28 08:25",
         "cluster_count": 1
       },
       {
         "id": "b03819c03579",
-        "title": "概要：PTM 概述了 2027-2029 年国家剧院振兴议程",
-        "summary": "吉隆坡，12月27日（马新社）——马来西亚戏剧协会（PTM）概述了2027年至2029年的振兴议程，重点是发展可持续和有竞争力的戏剧生态系统，超越其传统角色",
+        "title": "综述：PTM 概述 2027-2029 年国家大剧院振兴议程",
+        "summary": "吉隆坡，12月27日（马新社讯）——马来西亚戏剧协会（PTM）已制定了2027年至2029年的振兴议程，重点是发展一个可持续且具有竞争力的戏剧生态系统，使其超越其作为",
         "url": "https://www.bernama.com/en/news.php?id=2652445",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-28 04:51",
+        "published_at": "2026-12-28 08:25",
         "cluster_count": 1
       }
     ]
