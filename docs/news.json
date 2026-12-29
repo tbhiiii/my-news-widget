@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 00:54",
-  "updated_time": "00:54",
+  "updated_at": "2026-12-30 06:31",
+  "updated_time": "06:31",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.78,
       "change_display": "+0.78%",
       "change_sign": "up",
-      "as_of": "2026-12-30 00:54",
+      "as_of": "2026-12-30 06:32",
       "stale": false
     },
     {
@@ -22,13 +22,13 @@
       "name": "马银行 Maybank",
       "short_name": "Maybank",
       "unit": "RM",
-      "price": 10.12,
-      "price_display": "10.12",
-      "change": 0.02,
-      "change_pct": 0.2,
-      "change_display": "+0.20%",
+      "price": 10.32,
+      "price_display": "10.32",
+      "change": 0.2,
+      "change_pct": 1.98,
+      "change_display": "+1.98%",
       "change_sign": "up",
-      "as_of": "2026-12-30 00:54",
+      "as_of": "2026-12-30 06:32",
       "stale": false
     },
     {
@@ -36,13 +36,13 @@
       "name": "大众银行 Public Bank",
       "short_name": "大众银行",
       "unit": "RM",
-      "price": 4.59,
-      "price_display": "4.59",
-      "change": 0.07,
-      "change_pct": 1.55,
-      "change_display": "+1.55%",
+      "price": 4.61,
+      "price_display": "4.61",
+      "change": 0.02,
+      "change_pct": 0.44,
+      "change_display": "+0.44%",
       "change_sign": "up",
-      "as_of": "2026-12-30 00:54",
+      "as_of": "2026-12-30 06:32",
       "stale": false
     },
     {
@@ -50,13 +50,13 @@
       "name": "国家能源 Tenaga",
       "short_name": "国能",
       "unit": "RM",
-      "price": 12.4,
-      "price_display": "12.40",
-      "change": 0.02,
-      "change_pct": 0.16,
-      "change_display": "+0.16%",
+      "price": 12.54,
+      "price_display": "12.54",
+      "change": 0.14,
+      "change_pct": 1.13,
+      "change_display": "+1.13%",
       "change_sign": "up",
-      "as_of": "2026-12-30 00:54",
+      "as_of": "2026-12-30 06:32",
       "stale": false
     },
     {
@@ -64,13 +64,13 @@
       "name": "联昌集团 CIMB",
       "short_name": "CIMB",
       "unit": "RM",
-      "price": 7.52,
-      "price_display": "7.52",
-      "change": 0.22,
-      "change_pct": 3.01,
-      "change_display": "+3.01%",
+      "price": 7.61,
+      "price_display": "7.61",
+      "change": 0.09,
+      "change_pct": 1.2,
+      "change_display": "+1.20%",
       "change_sign": "up",
-      "as_of": "2026-12-30 00:54",
+      "as_of": "2026-12-30 06:32",
       "stale": false
     }
   ],
@@ -82,7 +82,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2653030",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-30 00:54",
+      "published_at": "2026-12-30 06:31",
       "cluster_count": 2
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2652961",
       "source": "马新社",
       "category": "财经",
-      "published_at": "2026-12-30 00:54",
+      "published_at": "2026-12-30 06:31",
       "cluster_count": 1
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://www.bernama.com/en/news.php?id=2653102",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-30 00:54",
+      "published_at": "2026-12-30 06:31",
       "cluster_count": 1
     },
     {
@@ -122,7 +122,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2653009",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-30 00:54",
+      "published_at": "2026-12-30 06:31",
       "cluster_count": 1
     }
   ],
@@ -135,7 +135,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653030",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 2
       },
       {
@@ -145,7 +145,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2653102",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       },
       {
@@ -155,7 +155,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653009",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       },
       {
@@ -165,7 +165,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652924",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       },
       {
@@ -175,7 +175,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652869",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       }
     ],
@@ -187,7 +187,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652961",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       },
       {
@@ -197,7 +197,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652949",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       },
       {
@@ -207,7 +207,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2652854",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       },
       {
@@ -282,7 +282,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2653106",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       },
       {
@@ -292,7 +292,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2653105",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       },
       {
@@ -302,7 +302,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2653104",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       },
       {
@@ -312,7 +312,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2653103",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       },
       {
@@ -322,7 +322,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2653101",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-30 00:54",
+        "published_at": "2026-12-30 06:31",
         "cluster_count": 1
       }
     ]
