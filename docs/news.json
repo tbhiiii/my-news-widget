@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 19:00",
-  "updated_time": "19:00",
+  "updated_at": "2026-12-31 02:19",
+  "updated_time": "02:19",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -8,13 +8,13 @@
       "name": "富时隆综指",
       "short_name": "隆综指",
       "unit": "PTS",
-      "price": 1582.98,
-      "price_display": "1,582.98",
-      "change": 6.49,
-      "change_pct": 0.41,
-      "change_display": "+0.41%",
+      "price": 1576.49,
+      "price_display": "1,576.49",
+      "change": 16.88,
+      "change_pct": 1.08,
+      "change_display": "+1.08%",
       "change_sign": "up",
-      "as_of": "2026-12-30 19:00",
+      "as_of": "2026-12-31 02:20",
       "stale": false
     },
     {
@@ -22,13 +22,13 @@
       "name": "马银行 Maybank",
       "short_name": "Maybank",
       "unit": "RM",
-      "price": 10.26,
-      "price_display": "10.26",
-      "change": -0.06,
-      "change_pct": -0.58,
-      "change_display": "-0.58%",
-      "change_sign": "down",
-      "as_of": "2026-12-30 19:00",
+      "price": 10.32,
+      "price_display": "10.32",
+      "change": 0.2,
+      "change_pct": 1.98,
+      "change_display": "+1.98%",
+      "change_sign": "up",
+      "as_of": "2026-12-31 02:20",
       "stale": false
     },
     {
@@ -36,13 +36,13 @@
       "name": "大众银行 Public Bank",
       "short_name": "大众银行",
       "unit": "RM",
-      "price": 4.62,
-      "price_display": "4.62",
-      "change": 0.01,
-      "change_pct": 0.22,
-      "change_display": "+0.22%",
+      "price": 4.61,
+      "price_display": "4.61",
+      "change": 0.02,
+      "change_pct": 0.44,
+      "change_display": "+0.44%",
       "change_sign": "up",
-      "as_of": "2026-12-30 19:00",
+      "as_of": "2026-12-31 02:20",
       "stale": false
     },
     {
@@ -50,13 +50,13 @@
       "name": "国家能源 Tenaga",
       "short_name": "国能",
       "unit": "RM",
-      "price": 12.68,
-      "price_display": "12.68",
+      "price": 12.54,
+      "price_display": "12.54",
       "change": 0.14,
-      "change_pct": 1.12,
-      "change_display": "+1.12%",
+      "change_pct": 1.13,
+      "change_display": "+1.13%",
       "change_sign": "up",
-      "as_of": "2026-12-30 19:00",
+      "as_of": "2026-12-31 02:20",
       "stale": false
     },
     {
@@ -64,25 +64,25 @@
       "name": "联昌集团 CIMB",
       "short_name": "CIMB",
       "unit": "RM",
-      "price": 7.75,
-      "price_display": "7.75",
-      "change": 0.14,
-      "change_pct": 1.84,
-      "change_display": "+1.84%",
+      "price": 7.61,
+      "price_display": "7.61",
+      "change": 0.09,
+      "change_pct": 1.2,
+      "change_display": "+1.20%",
       "change_sign": "up",
-      "as_of": "2026-12-30 19:00",
+      "as_of": "2026-12-31 02:20",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "a04f543c1921",
-      "title": "商业：Johan 承诺确保政策的连续性、MADANI 经济框架",
-      "summary": "布特拉贾亚，12月30日（马新社）——刚刚被任命为​​财政部长的丹斯里约翰马哈茂德梅里坎表示，他将确保政策的连续性和总理拿督斯里安瓦尔易卜拉提出的MADANI经济框架",
-      "url": "https://www.bernama.com/en/news.php?id=2653348",
+      "id": "4fa0ae43b961",
+      "title": "政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训",
+      "summary": "政府开拓经济机会提高家庭收入 赛夫�",
+      "url": "https://www.bernama.com/man/news.php?id=2653255",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-30 19:00",
+      "published_at": "2026-12-31 02:19",
       "cluster_count": 1
     },
     {
@@ -96,58 +96,38 @@
       "cluster_count": 1
     },
     {
-      "id": "96cf3db76fc5",
-      "title": "尾盘发力冲刺 马股六连涨",
-      "summary": "（吉隆坡30日讯）尽管富时综合指数早盘开低走低，一度下探至1570点水平，但随后逐步收复失地，并在尾盘发力走高，最终连续第6个交易日收涨。综指今日收报1582.98点，起6.49点或0.41%。综指今早以1572.58点低开后，盘中一度下探至1570点水平，随后在1575至1579点之间窄幅波动。直至下午4时30分…",
-      "url": "https://www.orientaldaily.com.my/news/business/2026/12/30/873897",
-      "source": "东方日报",
-      "category": "股票",
-      "published_at": "2026-12-30 17:39",
-      "cluster_count": 1
-    },
-    {
-      "id": "9b2e2ceed5d6",
-      "title": "总则：交通运输部推动绿色港口发展，实现海洋产业可持续发展",
-      "summary": "布特拉贾亚，12月30日（马新社）——根据国家海事局的说法，该国海事部门的发展继续通过采用低碳技术、清洁能源和提高港口运营效率来优先考虑可持续性。",
-      "url": "https://www.bernama.com/en/news.php?id=2653340",
+      "id": "822806ac81db",
+      "title": "大潮叠加强降雨引发数州水灾·NADMA：柔佛防范第二波水灾",
+      "summary": "大潮叠加强降雨引发数州水灾·NADMA：�",
+      "url": "https://www.bernama.com/man/news.php?id=2653275",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-30 19:00",
+      "published_at": "2026-12-31 02:19",
       "cluster_count": 1
     },
     {
-      "id": "18802f9dfa8b",
-      "title": "PLUS耗资逾五千万提升厕所 · 98地点厕所获五星评级",
-      "summary": "PLUS耗资逾五千万提升厕所 · 98地点厕�",
-      "url": "https://www.bernama.com/man/news.php?id=2653310",
+      "id": "d469968c18b7",
+      "title": "临时疏散中心没暴发传染病 · 卫生部：灾民减至4024人",
+      "summary": "临时疏散中心没暴发传染病 · 卫生部�",
+      "url": "https://www.bernama.com/man/news.php?id=2653258",
       "source": "马新社",
-      "category": "综合",
-      "published_at": "2026-12-30 19:00",
-      "cluster_count": 2
+      "category": "社会",
+      "published_at": "2026-12-31 02:19",
+      "cluster_count": 1
+    },
+    {
+      "id": "fdf89c07e0d6",
+      "title": "涉嫌策划推动党最高领导层 ·沙巴立新党署理主席遭开除",
+      "summary": "涉嫌策划推动党最高领导层 ·沙巴立�",
+      "url": "https://www.bernama.com/man/news.php?id=2653206",
+      "source": "马新社",
+      "category": "政治",
+      "published_at": "2026-12-31 02:19",
+      "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
-      {
-        "id": "a04f543c1921",
-        "title": "商业：Johan 承诺确保政策的连续性、MADANI 经济框架",
-        "summary": "布特拉贾亚，12月30日（马新社）——刚刚被任命为​​财政部长的丹斯里约翰马哈茂德梅里坎表示，他将确保政策的连续性和总理拿督斯里安瓦尔易卜拉提出的MADANI经济框架",
-        "url": "https://www.bernama.com/en/news.php?id=2653348",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-30 19:00",
-        "cluster_count": 1
-      },
-      {
-        "id": "d0ee9b3a7310",
-        "title": "政治：祖基菲里敦促各方在表达不同观点时保持礼貌",
-        "summary": "怡保12月30日（马新社）——首相署部长（宗教事务）祖基菲里哈山博士敦促各方在表达不同观点时保持适当的礼仪，无论是在解释问题还是政治问题上，",
-        "url": "https://www.bernama.com/en/news.php?id=2653343",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2026-12-30 19:00",
-        "cluster_count": 1
-      },
       {
         "id": "4fa0ae43b961",
         "title": "政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训",
@@ -155,7 +135,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653255",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-30 19:00",
+        "published_at": "2026-12-31 02:19",
         "cluster_count": 1
       },
       {
@@ -165,17 +145,37 @@
         "url": "https://www.bernama.com/man/news.php?id=2653206",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-30 19:00",
+        "published_at": "2026-12-31 02:19",
         "cluster_count": 1
       },
       {
-        "id": "63b5a23b774b",
-        "title": "拉西迪撤回辞呈续任槟州行政议员·曹观友：任期至第15届州议会届满",
-        "summary": "拉西迪撤回辞呈续任槟州行政议员·曹",
-        "url": "https://www.bernama.com/man/news.php?id=2653181",
-        "source": "马新社",
+        "id": "0fb42935d211",
+        "title": "是否接受官职留在团结政府 巫统明年1月9日特大最终决定",
+        "summary": "（吉隆坡30日讯）今晚备受关注的巫统最高理事会特别会议，在历经长达4个小时的讨论后，数项关键立场悬而未决，没有就是否接受首相拿督斯里安华的职位献议做出决定，也没有明确表达是否支持安华政府，而是留待明年1月9日召开的特别代表大会上，作出最终决定。在巫统最高理事会特别会议结束后，巫统宣传主任拿督斯里阿莎丽娜发文告指出，首…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/31/873954",
+        "source": "东方日报",
         "category": "政治",
-        "published_at": "2026-12-30 19:00",
+        "published_at": "2026-12-31 00:32",
+        "cluster_count": 1
+      },
+      {
+        "id": "dfb67505f892",
+        "title": "阿克玛抨安华未遵元首“维持现状”谕令 撤副揆及高教部长难称小规模改组",
+        "summary": "（吉隆坡30日讯）巫统青年团长拿督阿克玛抨击，首相拿督斯里安华未按照国家元首苏丹依布拉欣陛下的谕令原意落实内阁改组安排，导致当前政局陷入纷争。他指出，巫青团认为，安华于12月29日宣布的内阁改组安排，与国家元首于12月28日指示“维持现状”（status quo）及“小规模改组”（rombakan kecil）的谕令…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/30/873948",
+        "source": "东方日报",
+        "category": "政治",
+        "published_at": "2026-12-30 21:22",
+        "cluster_count": 1
+      },
+      {
+        "id": "585a00445bf6",
+        "title": "涉收受贿赂利用空军资产运毒走私 空军高级军官遭反贪会逮捕",
+        "summary": "（吉隆坡30日讯）一名大马皇家空军高级军官涉嫌收受走私集团贿赂，利用空军资产将包括毒品在内的各类货物，从半岛走私至纳闽，遭反贪会逮捕。落网嫌犯是一名50馀岁男子，他于今日傍晚约6时，前往布城反贪会总部录取口供时被捕。反贪会是在跟进警方此前展开的毒品走私案调查时，发现嫌犯涉嫌从2020年至2022年期间，参与上述走私活…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/30/873945",
+        "source": "东方日报",
+        "category": "政治",
+        "published_at": "2026-12-30 20:39",
         "cluster_count": 1
       }
     ],
@@ -199,61 +199,10 @@
         "category": "财经",
         "published_at": "2026-12-30 18:15",
         "cluster_count": 1
-      },
-      {
-        "id": "eb7bbb45d1e2",
-        "title": "新一周油价 RON97、无津贴RON95及柴油价格维持不变",
-        "summary": "（吉隆坡30日讯）财政部公布最新燃油顶价，无津贴RON 95汽油、无津贴柴油，以及RON 97汽油价格皆维持不变。至于津贴RON 95汽油与津贴柴油的价格，同样维持不变。来临一周，无津贴RON95每公升售3令吉37仙，津贴RON95每公升售1令吉99仙，至于RON 97汽油每公升则售3令吉70仙。在柴油方面，无津贴柴…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/30/873907",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2026-12-30 18:05",
-        "cluster_count": 1
       }
     ],
-    "股票": [
-      {
-        "id": "96cf3db76fc5",
-        "title": "尾盘发力冲刺 马股六连涨",
-        "summary": "（吉隆坡30日讯）尽管富时综合指数早盘开低走低，一度下探至1570点水平，但随后逐步收复失地，并在尾盘发力走高，最终连续第6个交易日收涨。综指今日收报1582.98点，起6.49点或0.41%。综指今早以1572.58点低开后，盘中一度下探至1570点水平，随后在1575至1579点之间窄幅波动。直至下午4时30分…",
-        "url": "https://www.orientaldaily.com.my/news/business/2026/12/30/873897",
-        "source": "东方日报",
-        "category": "股票",
-        "published_at": "2026-12-30 17:39",
-        "cluster_count": 1
-      },
-      {
-        "id": "f0c79543ede6",
-        "title": "科技股热潮到顶？四类股明年看俏",
-        "summary": "（吉隆坡30日讯）2027年即将到来，分析员认为，科技股或许不再是马股的主角，而明年首季有4个领域的股项值得关注。肯那格投行近日发布了2027年首季市场展望报告。分析员指出，富时综合指数近期回调已使市场估值，逐渐回至2023年数据中心投资热潮爆发前的水平，因此认为目前的抛售幅度过大。分析员将2027年尾综指目标维持在…",
-        "url": "https://www.orientaldaily.com.my/news/business/2026/12/30/873883",
-        "source": "东方日报",
-        "category": "股票",
-        "published_at": "2026-12-30 16:54",
-        "cluster_count": 1
-      }
-    ],
+    "股票": [],
     "社会": [
-      {
-        "id": "9b2e2ceed5d6",
-        "title": "总则：交通运输部推动绿色港口发展，实现海洋产业可持续发展",
-        "summary": "布特拉贾亚，12月30日（马新社）——根据国家海事局的说法，该国海事部门的发展继续通过采用低碳技术、清洁能源和提高港口运营效率来优先考虑可持续性。",
-        "url": "https://www.bernama.com/en/news.php?id=2653340",
-        "source": "马新社",
-        "category": "社会",
-        "published_at": "2026-12-30 19:00",
-        "cluster_count": 1
-      },
-      {
-        "id": "4c9c3bdbe6dc",
-        "title": "世界 : 政治暴力导致至少 17 人死亡后，孟加拉国发起新的镇压行动",
-        "summary": "达卡，12 月 30 日（伯纳马-阿纳多卢通讯社）——警方周三表示，孟加拉国执法机构周二晚上发起了新的镇压行动，此前一波政治暴力导致全国至少 17 人死亡。",
-        "url": "https://www.bernama.com/en/news.php?id=2653328",
-        "source": "马新社",
-        "category": "社会",
-        "published_at": "2026-12-30 19:00",
-        "cluster_count": 1
-      },
       {
         "id": "822806ac81db",
         "title": "大潮叠加强降雨引发数州水灾·NADMA：柔佛防范第二波水灾",
@@ -261,7 +210,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653275",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-30 19:00",
+        "published_at": "2026-12-31 02:19",
         "cluster_count": 1
       },
       {
@@ -271,7 +220,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653258",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-30 19:00",
+        "published_at": "2026-12-31 02:19",
         "cluster_count": 1
       },
       {
@@ -281,59 +230,79 @@
         "url": "https://www.bernama.com/man/news.php?id=2653195",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-30 19:00",
+        "published_at": "2026-12-31 02:19",
+        "cluster_count": 1
+      },
+      {
+        "id": "39e66f48ba0f",
+        "title": "初生女婴疑被人从公寓抛下丧命 警捕2女子助查",
+        "summary": "（吉隆坡30日讯）蒲种乌达玛一栋公寓单位今日疑似发生弃婴案，一名初生女婴疑被人从高楼抛下，警方随后逮捕2名女子，其中一人为泰国籍。梳邦再也警区主任旺阿兹兰助理总监发文告指出，警方是于上午11时07分接获报警电话。他说，警方在公寓范围内进行检查时，在一个绿色垃圾袋内发现了一具女婴尸体，脐带尚未脱落。根据现场初步调查，推…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/30/873953",
+        "source": "东方日报",
+        "category": "社会",
+        "published_at": "2026-12-30 23:07",
+        "cluster_count": 1
+      },
+      {
+        "id": "cb2140530251",
+        "title": "3车连环撞 男童魂断公路",
+        "summary": "（金马利30日讯）金马利-根地咬公路第32公里处昨发生三连撞死亡车祸，酿1名男童不幸魂断公路。涉及车辆包括了一辆丰田皮卡、一辆四驱豪车以及一辆摩哆，遇难男童从四轮朝天的皮卡被救出时，证实伤重不治。金马利消拯局局长尼森本吉表示，该局12月29日下午5时33分接到民众通报有关车祸，要求紧急前往现场救援。他说，消拯队员在傍…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/30/873939",
+        "source": "东方日报",
+        "category": "社会",
+        "published_at": "2026-12-30 20:10",
         "cluster_count": 1
       }
     ],
     "综合": [
       {
+        "id": "d4eca375d6c5",
+        "title": "I LITE U 2.0周六武吉免登引爆 · 周边道路下午5时至午夜暂封",
+        "summary": "点击下方「查看原文」阅读完整报道。",
+        "url": "https://www.bernama.com/man/news.php?id=2653361",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2026-12-31 02:19",
+        "cluster_count": 1
+      },
+      {
         "id": "18802f9dfa8b",
         "title": "PLUS耗资逾五千万提升厕所 · 98地点厕所获五星评级",
-        "summary": "PLUS耗资逾五千万提升厕所 · 98地点厕�",
+        "summary": "点击下方「查看原文」阅读完整报道。",
         "url": "https://www.bernama.com/man/news.php?id=2653310",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-30 19:00",
-        "cluster_count": 2
-      },
-      {
-        "id": "e5ae80b7746a",
-        "title": "一般：德国女人用马来西亚烹饪赢得人心",
-        "summary": "马六甲12月30日电（马六甲）——看着一位身材高大的女士灵巧的双手熟练地混合食材，准备马六甲标志性甜点之一的煎蕊，很难想象她只是通过观察别人和询问而获得了这项技能。",
-        "url": "https://www.bernama.com/en/news.php?id=2653354",
-        "source": "马新社",
-        "category": "综合",
-        "published_at": "2026-12-30 19:00",
+        "published_at": "2026-12-31 02:19",
         "cluster_count": 1
       },
       {
-        "id": "e07fcc7736a4",
-        "title": "一般：MATTA 监控影响旅行、票务代理商的网络攻击",
-        "summary": "吉隆坡，12 月 30 日（马新社）——马来西亚旅游和旅行社协会 (MATTA) 正在密切关注针对旅行和票务代理商的网络攻击，涉及票务系统受损、欺诈交易和欺诈行为。",
-        "url": "https://www.bernama.com/en/news.php?id=2653342",
+        "id": "ab453b3389c0",
+        "title": "波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐",
+        "summary": "点击下方「查看原文」阅读完整报道。",
+        "url": "https://www.bernama.com/man/news.php?id=2653262",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-30 19:00",
+        "published_at": "2026-12-31 02:19",
         "cluster_count": 1
       },
       {
-        "id": "942cde6834c0",
-        "title": "一般规定：吉隆坡所有斋月集市均需获得吉隆坡市政局批准",
-        "summary": "吉隆坡12月30日（马新社）——吉隆坡联邦直辖区的所有斋月集市活动，包括Jalan Raja Alang、Jalan Raja Muda Musa和Jalan Raja Uda沿线的活动，必须事先获得吉隆坡市政厅的批准",
-        "url": "https://www.bernama.com/en/news.php?id=2653333",
+        "id": "8e3ed5f23dcd",
+        "title": "YYForce (NASDAQ：YFOR) 完成高管团队组建，为 2027 年全球扩张蓄势",
+        "summary": "点击下方「查看原文」阅读完整报道。",
+        "url": "https://www.bernama.com/man/news.php?id=2653259",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-30 19:00",
+        "published_at": "2026-12-31 02:19",
         "cluster_count": 1
       },
       {
-        "id": "460f9b7646bc",
-        "title": "世界 : 阿联酋因劫机、宣扬恐怖主义而将迪拜航空副驾驶员送审",
-        "summary": "伊斯坦布尔，12 月 30 日（伯纳马-阿纳多卢）——据阿纳多卢·阿詹西 (AA) 报道，阿拉伯联合酋长国 (阿联酋) 总检察长周三下令迪拜航空副驾驶接受审判，罪名包括劫持飞机和宣扬恐怖主义。",
-        "url": "https://www.bernama.com/en/news.php?id=2653327",
+        "id": "d6c7479a72e7",
+        "title": "MICSEA促雇主委任专人监督守法 · 加强查核电子病假单以防造假",
+        "summary": "点击下方「查看原文」阅读完整报道。",
+        "url": "https://www.bernama.com/man/news.php?id=2653217",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-30 19:00",
+        "published_at": "2026-12-31 02:19",
         "cluster_count": 1
       }
     ]
