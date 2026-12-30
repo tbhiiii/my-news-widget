@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 02:19",
-  "updated_time": "02:19",
+  "updated_at": "2026-12-31 07:51",
+  "updated_time": "07:51",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 1.08,
       "change_display": "+1.08%",
       "change_sign": "up",
-      "as_of": "2026-12-31 02:20",
+      "as_of": "2026-12-31 07:52",
       "stale": false
     },
     {
@@ -22,13 +22,13 @@
       "name": "马银行 Maybank",
       "short_name": "Maybank",
       "unit": "RM",
-      "price": 10.32,
-      "price_display": "10.32",
-      "change": 0.2,
-      "change_pct": 1.98,
-      "change_display": "+1.98%",
-      "change_sign": "up",
-      "as_of": "2026-12-31 02:20",
+      "price": 10.26,
+      "price_display": "10.26",
+      "change": -0.06,
+      "change_pct": -0.58,
+      "change_display": "-0.58%",
+      "change_sign": "down",
+      "as_of": "2026-12-31 07:52",
       "stale": false
     },
     {
@@ -36,13 +36,13 @@
       "name": "大众银行 Public Bank",
       "short_name": "大众银行",
       "unit": "RM",
-      "price": 4.61,
-      "price_display": "4.61",
-      "change": 0.02,
-      "change_pct": 0.44,
-      "change_display": "+0.44%",
+      "price": 4.62,
+      "price_display": "4.62",
+      "change": 0.01,
+      "change_pct": 0.22,
+      "change_display": "+0.22%",
       "change_sign": "up",
-      "as_of": "2026-12-31 02:20",
+      "as_of": "2026-12-31 07:52",
       "stale": false
     },
     {
@@ -50,13 +50,13 @@
       "name": "国家能源 Tenaga",
       "short_name": "国能",
       "unit": "RM",
-      "price": 12.54,
-      "price_display": "12.54",
+      "price": 12.68,
+      "price_display": "12.68",
       "change": 0.14,
-      "change_pct": 1.13,
-      "change_display": "+1.13%",
+      "change_pct": 1.12,
+      "change_display": "+1.12%",
       "change_sign": "up",
-      "as_of": "2026-12-31 02:20",
+      "as_of": "2026-12-31 07:52",
       "stale": false
     },
     {
@@ -64,25 +64,25 @@
       "name": "联昌集团 CIMB",
       "short_name": "CIMB",
       "unit": "RM",
-      "price": 7.61,
-      "price_display": "7.61",
-      "change": 0.09,
-      "change_pct": 1.2,
-      "change_display": "+1.20%",
+      "price": 7.75,
+      "price_display": "7.75",
+      "change": 0.14,
+      "change_pct": 1.84,
+      "change_display": "+1.84%",
       "change_sign": "up",
-      "as_of": "2026-12-31 02:20",
+      "as_of": "2026-12-31 07:52",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "4fa0ae43b961",
-      "title": "政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训",
-      "summary": "政府开拓经济机会提高家庭收入 赛夫�",
-      "url": "https://www.bernama.com/man/news.php?id=2653255",
+      "id": "89dc1bb2dc0c",
+      "title": "政治：巫统将于1月9日举行特别大会作出最终决定 - Azalina",
+      "summary": "吉隆坡，12月30日（马新社）——巫统新闻主管拿督斯里阿扎里娜奥斯曼表示，巫统将通过定于1月9日举行的特别大会来敲定该党的立场。",
+      "url": "https://www.bernama.com/en/news.php?id=2653432",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-31 02:19",
+      "published_at": "2026-12-31 07:51",
       "cluster_count": 1
     },
     {
@@ -102,7 +102,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2653275",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-31 02:19",
+      "published_at": "2026-12-31 07:51",
       "cluster_count": 1
     },
     {
@@ -112,22 +112,32 @@
       "url": "https://www.bernama.com/man/news.php?id=2653258",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2026-12-31 02:19",
+      "published_at": "2026-12-31 07:51",
       "cluster_count": 1
     },
     {
-      "id": "fdf89c07e0d6",
-      "title": "涉嫌策划推动党最高领导层 ·沙巴立新党署理主席遭开除",
-      "summary": "涉嫌策划推动党最高领导层 ·沙巴立�",
-      "url": "https://www.bernama.com/man/news.php?id=2653206",
+      "id": "4fa0ae43b961",
+      "title": "政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训",
+      "summary": "政府开拓经济机会提高家庭收入 赛夫�",
+      "url": "https://www.bernama.com/man/news.php?id=2653255",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-31 02:19",
+      "published_at": "2026-12-31 07:51",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
+      {
+        "id": "89dc1bb2dc0c",
+        "title": "政治：巫统将于1月9日举行特别大会作出最终决定 - Azalina",
+        "summary": "吉隆坡，12月30日（马新社）——巫统新闻主管拿督斯里阿扎里娜奥斯曼表示，巫统将通过定于1月9日举行的特别大会来敲定该党的立场。",
+        "url": "https://www.bernama.com/en/news.php?id=2653432",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2026-12-31 07:51",
+        "cluster_count": 1
+      },
       {
         "id": "4fa0ae43b961",
         "title": "政府开拓经济机会提高家庭收入 赛夫丁：提供乡区青年技能培训",
@@ -135,7 +145,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653255",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-31 02:19",
+        "published_at": "2026-12-31 07:51",
         "cluster_count": 1
       },
       {
@@ -145,7 +155,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653206",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-31 02:19",
+        "published_at": "2026-12-31 07:51",
         "cluster_count": 1
       },
       {
@@ -159,27 +169,37 @@
         "cluster_count": 1
       },
       {
-        "id": "dfb67505f892",
-        "title": "阿克玛抨安华未遵元首“维持现状”谕令 撤副揆及高教部长难称小规模改组",
-        "summary": "（吉隆坡30日讯）巫统青年团长拿督阿克玛抨击，首相拿督斯里安华未按照国家元首苏丹依布拉欣陛下的谕令原意落实内阁改组安排，导致当前政局陷入纷争。他指出，巫青团认为，安华于12月29日宣布的内阁改组安排，与国家元首于12月28日指示“维持现状”（status quo）及“小规模改组”（rombakan kecil）的谕令…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/30/873948",
-        "source": "东方日报",
+        "id": "4ad477fff9b8",
+        "title": "阿末扎希女儿表示信任比内阁职位更重要",
+        "summary": "点击下方「查看原文」阅读完整报道。",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLXZkNE1PVmJjdHQtWV9KTUhYaENPVXpQU2w1WkpBbWVVejBUcWhzMDVKM0pBeWVHY01fUS00OFc5SW9wMi1CTHQwTE1IbHlmdlJSYjF0TmJxbnlwbW55MTBVTTVTc1NMUlNQTTFGUjZGTHlRZzB6ekNvdm5uTG5MQlp0T3pXdmVRd3JxNXczN2JNNVJ3Y2U3TWxXMnRzUUZhQ3dJNFdSUXBLemc?oc=5",
+        "source": "The Star",
         "category": "政治",
-        "published_at": "2026-12-30 21:22",
-        "cluster_count": 1
-      },
-      {
-        "id": "585a00445bf6",
-        "title": "涉收受贿赂利用空军资产运毒走私 空军高级军官遭反贪会逮捕",
-        "summary": "（吉隆坡30日讯）一名大马皇家空军高级军官涉嫌收受走私集团贿赂，利用空军资产将包括毒品在内的各类货物，从半岛走私至纳闽，遭反贪会逮捕。落网嫌犯是一名50馀岁男子，他于今日傍晚约6时，前往布城反贪会总部录取口供时被捕。反贪会是在跟进警方此前展开的毒品走私案调查时，发现嫌犯涉嫌从2020年至2022年期间，参与上述走私活…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/30/873945",
-        "source": "东方日报",
-        "category": "政治",
-        "published_at": "2026-12-30 20:39",
+        "published_at": "2026-12-30 23:41",
         "cluster_count": 1
       }
     ],
     "财经": [
+      {
+        "id": "cf99fc00d1b9",
+        "title": "世界：由于身份验证缺陷导致马来亚银行新加坡网络事件",
+        "summary": "新加坡，12 月 30 日（马新社）——新加坡马来亚银行最近发生的网络事件起因于该银行专有的消费者网上银行应用程序的身份验证过程中的弱点。",
+        "url": "https://www.bernama.com/en/news.php?id=2653429",
+        "source": "马新社",
+        "category": "财经",
+        "published_at": "2026-12-31 07:51",
+        "cluster_count": 1
+      },
+      {
+        "id": "1abf0bba62df",
+        "title": "世界：新加坡银行将赔偿客户因网络安全漏洞造成的损失 - ABS",
+        "summary": "吉隆坡，12月30日（马新社）——新加坡银行将赔偿因银行或其外包服务提供商新加坡银行公会的网络安全防御遭到破坏而造成的账户损失。",
+        "url": "https://www.bernama.com/en/news.php?id=2653408",
+        "source": "马新社",
+        "category": "财经",
+        "published_at": "2026-12-31 07:51",
+        "cluster_count": 1
+      },
       {
         "id": "4e387e2554e0",
         "title": "联合药业获10年胰岛素药品制造合约",
@@ -210,7 +230,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653275",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-31 02:19",
+        "published_at": "2026-12-31 07:51",
         "cluster_count": 1
       },
       {
@@ -220,7 +240,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653258",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-31 02:19",
+        "published_at": "2026-12-31 07:51",
         "cluster_count": 1
       },
       {
@@ -230,7 +250,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653195",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-31 02:19",
+        "published_at": "2026-12-31 07:51",
         "cluster_count": 1
       },
       {
@@ -256,53 +276,53 @@
     ],
     "综合": [
       {
-        "id": "d4eca375d6c5",
-        "title": "I LITE U 2.0周六武吉免登引爆 · 周边道路下午5时至午夜暂封",
-        "summary": "点击下方「查看原文」阅读完整报道。",
-        "url": "https://www.bernama.com/man/news.php?id=2653361",
+        "id": "ad5b02826185",
+        "title": "概要：总理安瓦尔向马来西亚人民表示感谢，回顾 2026 年的回忆",
+        "summary": "吉隆坡12月30日电 首相拿督斯里安瓦尔易卜拉欣感谢马来西亚人民一直提醒他，国家决不能失去对人民的同情心，权力必须始终得到保障。",
+        "url": "https://www.bernama.com/en/news.php?id=2653422",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-31 02:19",
+        "published_at": "2026-12-31 07:51",
         "cluster_count": 1
       },
       {
-        "id": "18802f9dfa8b",
-        "title": "PLUS耗资逾五千万提升厕所 · 98地点厕所获五星评级",
-        "summary": "点击下方「查看原文」阅读完整报道。",
-        "url": "https://www.bernama.com/man/news.php?id=2653310",
+        "id": "6a38260055f7",
+        "title": "体育 : 超级联赛：槟城足球俱乐部以0比0战平古晋城",
+        "summary": "古晋12月30日电 古晋城足球俱乐部今晚在塔哈阿里芬体育场举行的2026年超级联赛最后一场比赛中与槟城足球俱乐部0-0战平，创下了本赛季的首次平局。",
+        "url": "https://www.bernama.com/en/news.php?id=2653421",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-31 02:19",
+        "published_at": "2026-12-31 07:51",
         "cluster_count": 1
       },
       {
-        "id": "ab453b3389c0",
-        "title": "波哥大居民携手为 Ciudad Bolívar 的 200 名儿童带去圣诞欢乐",
-        "summary": "点击下方「查看原文」阅读完整报道。",
-        "url": "https://www.bernama.com/man/news.php?id=2653262",
+        "id": "a1775ae3bbcf",
+        "title": "一般：安瓦尔指示对关丹卫生诊所损坏的沙发迅速采取行动",
+        "summary": "关丹，12月30日（马新社）——首相拿督斯里安瓦尔易卜拉欣指示他的政治秘书拿督艾哈迈德法尔汉福齐在收到关于库尼亚健康诊所沙发损坏的投诉后立即采取行动。",
+        "url": "https://www.bernama.com/en/news.php?id=2653418",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-31 02:19",
+        "published_at": "2026-12-31 07:51",
         "cluster_count": 1
       },
       {
-        "id": "8e3ed5f23dcd",
-        "title": "YYForce (NASDAQ：YFOR) 完成高管团队组建，为 2027 年全球扩张蓄势",
-        "summary": "点击下方「查看原文」阅读完整报道。",
-        "url": "https://www.bernama.com/man/news.php?id=2653259",
+        "id": "0b9b20ccd0de",
+        "title": "综合：夜间旅游增添吉隆坡的魅力",
+        "summary": "吉隆坡，12月30日（马新社）——充满活力的夜生活一直持续到凌晨，灯火通明的标志性地标和各种天黑后的活动巩固了吉隆坡作为不夜城的声誉，为游客提供了",
+        "url": "https://www.bernama.com/en/news.php?id=2653416",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-31 02:19",
+        "published_at": "2026-12-31 07:51",
         "cluster_count": 1
       },
       {
-        "id": "d6c7479a72e7",
-        "title": "MICSEA促雇主委任专人监督守法 · 加强查核电子病假单以防造假",
-        "summary": "点击下方「查看原文」阅读完整报道。",
-        "url": "https://www.bernama.com/man/news.php?id=2653217",
+        "id": "5cad993c0457",
+        "title": "世界：古巴总统称美国袭击哈瓦那的炉灶和炊具厂受损",
+        "summary": "伊斯坦布尔，12月30日（伯纳马-阿纳多卢）——古巴总统米格尔·迪亚斯-卡内尔周三表示，美国周一对哈瓦那的空袭损坏了生产炉灶和炊具的民用装配厂，并驳斥了华盛顿关于此次行动的说法。",
+        "url": "https://www.bernama.com/en/news.php?id=2653414",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-31 02:19",
+        "published_at": "2026-12-31 07:51",
         "cluster_count": 1
       }
     ]
