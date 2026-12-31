@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 20:34",
-  "updated_time": "20:34",
+  "updated_at": "2027-01-01 04:19",
+  "updated_time": "04:19",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -8,13 +8,13 @@
       "name": "富时隆综指",
       "short_name": "隆综指",
       "unit": "PTS",
-      "price": 1601.16,
-      "price_display": "1,601.16",
-      "change": 18.18,
-      "change_pct": 1.15,
-      "change_display": "+1.15%",
+      "price": 1582.98,
+      "price_display": "1,582.98",
+      "change": 6.49,
+      "change_pct": 0.41,
+      "change_display": "+0.41%",
       "change_sign": "up",
-      "as_of": "2026-12-31 20:35",
+      "as_of": "2027-01-01 04:19",
       "stale": false
     },
     {
@@ -22,13 +22,13 @@
       "name": "马银行 Maybank",
       "short_name": "Maybank",
       "unit": "RM",
-      "price": 10.46,
-      "price_display": "10.46",
-      "change": 0.2,
-      "change_pct": 1.95,
-      "change_display": "+1.95%",
-      "change_sign": "up",
-      "as_of": "2026-12-31 20:35",
+      "price": 10.26,
+      "price_display": "10.26",
+      "change": -0.06,
+      "change_pct": -0.58,
+      "change_display": "-0.58%",
+      "change_sign": "down",
+      "as_of": "2027-01-01 04:19",
       "stale": false
     },
     {
@@ -36,13 +36,13 @@
       "name": "大众银行 Public Bank",
       "short_name": "大众银行",
       "unit": "RM",
-      "price": 4.67,
-      "price_display": "4.67",
-      "change": 0.05,
-      "change_pct": 1.08,
-      "change_display": "+1.08%",
+      "price": 4.62,
+      "price_display": "4.62",
+      "change": 0.01,
+      "change_pct": 0.22,
+      "change_display": "+0.22%",
       "change_sign": "up",
-      "as_of": "2026-12-31 20:35",
+      "as_of": "2027-01-01 04:19",
       "stale": false
     },
     {
@@ -50,13 +50,13 @@
       "name": "国家能源 Tenaga",
       "short_name": "国能",
       "unit": "RM",
-      "price": 12.94,
-      "price_display": "12.94",
-      "change": 0.26,
-      "change_pct": 2.05,
-      "change_display": "+2.05%",
+      "price": 12.68,
+      "price_display": "12.68",
+      "change": 0.14,
+      "change_pct": 1.12,
+      "change_display": "+1.12%",
       "change_sign": "up",
-      "as_of": "2026-12-31 20:35",
+      "as_of": "2027-01-01 04:19",
       "stale": false
     },
     {
@@ -64,55 +64,25 @@
       "name": "联昌集团 CIMB",
       "short_name": "CIMB",
       "unit": "RM",
-      "price": 7.8,
-      "price_display": "7.80",
-      "change": 0.05,
-      "change_pct": 0.65,
-      "change_display": "+0.65%",
+      "price": 7.75,
+      "price_display": "7.75",
+      "change": 0.14,
+      "change_pct": 1.84,
+      "change_display": "+1.84%",
       "change_sign": "up",
-      "as_of": "2026-12-31 20:35",
+      "as_of": "2027-01-01 04:19",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "b9502a9d552d",
-      "title": "总则：安瓦尔总理赞扬 S'wak 领导层对 MADANI 政府的坚定支持",
-      "summary": "吉隆坡，12月31日（马新社）——首相拿督斯里安瓦尔易卜拉欣对砂拉越领导层继续支持马达尼政府加强国家稳定和维护砂拉越的坚定立场表示赞赏",
-      "url": "https://www.bernama.com/en/news.php?id=2653728",
+      "id": "0bd5501a38fc",
+      "title": "总则：内阁致力于到2027年加强发展、增进人民福祉",
+      "summary": "吉隆坡12月31日（马新社）——内阁希望2027年为马来西亚带来积极发展，并致力于加强发展、人民福祉和国家竞争力。",
+      "url": "https://www.bernama.com/en/news.php?id=2653800",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2026-12-31 20:34",
-      "cluster_count": 1
-    },
-    {
-      "id": "da995e8d74a2",
-      "title": "商业：尽管全球动荡，马来西亚仍以强劲经济结束 2026 年 - 总理安瓦尔",
-      "summary": "吉隆坡，12月31日（马新社）——马来西亚总理安瓦尔·易卜拉欣表示，尽管地缘政治动荡和全球能源危机，马来西亚将以富有弹性的经济结束2026年。",
-      "url": "https://www.bernama.com/en/news.php?id=2653734",
-      "source": "马新社",
-      "category": "财经",
-      "published_at": "2026-12-31 20:34",
-      "cluster_count": 1
-    },
-    {
-      "id": "e48cbb2c7671",
-      "title": "一般：LHDN 的电子发票和数据部门明天开始运营",
-      "summary": "布特拉贾亚，12月31日（马新社）——内陆税收局（LHDN）正在通过建立电子发票和数据部门（JEDA）来推进国家税务管理的数字化转型，该部门将于明天开始运营。",
-      "url": "https://www.bernama.com/en/news.php?id=2653724",
-      "source": "马新社",
-      "category": "财经",
-      "published_at": "2026-12-31 20:34",
-      "cluster_count": 1
-    },
-    {
-      "id": "81c96434c8b6",
-      "title": "明年聚焦改善民生增收入 · 安华：致力完成体制改革",
-      "summary": "明年聚焦改善民生增收入 · 安华：致�",
-      "url": "https://www.bernama.com/man/news.php?id=2653711",
-      "source": "马新社",
-      "category": "政治",
-      "published_at": "2026-12-31 20:34",
+      "published_at": "2027-01-01 04:19",
       "cluster_count": 1
     },
     {
@@ -122,20 +92,60 @@
       "url": "https://www.bernama.com/man/news.php?id=2653557",
       "source": "马新社",
       "category": "财经",
-      "published_at": "2026-12-31 20:34",
+      "published_at": "2027-01-01 04:19",
+      "cluster_count": 1
+    },
+    {
+      "id": "ef473d291937",
+      "title": "距离跨年不到1小时 独立广场民众纷引颈期盼",
+      "summary": "（吉隆坡31日讯）距离2027年的到来仅剩不到1小时！截至晚上11时，吉隆坡独立广场已聚集大批等待跨年倒数的民众，现场气氛逐渐升温。尽管夜已深，民众的热情丝毫未减，在一连串歌舞表演的陪伴下，度过2026年的最后一个小时。除了许多本地知名歌手的献唱，活动也将呈献“昌明鼓乐”和“马来西亚之声”等文化表演，为跨年倒数暖场…",
+      "url": "https://www.orientaldaily.com.my/news/nation/2026/12/31/874202",
+      "source": "东方日报",
+      "category": "社会",
+      "published_at": "2026-12-31 23:15",
+      "cluster_count": 1
+    },
+    {
+      "id": "0def09930e3e",
+      "title": "总则：2027 年砂拉越人有更多就业机会 – Abang Johari",
+      "summary": "马新社古晋12月31日电 砂拉越州州长丹斯里阿邦佐哈里敦奥表示，希望该州经济的持续增长将创造更多就业机会，使砂拉越人能够在自己的家乡建立光明的未来",
+      "url": "https://www.bernama.com/en/news.php?id=2653794",
+      "source": "马新社",
+      "category": "政治",
+      "published_at": "2027-01-01 04:19",
+      "cluster_count": 1
+    },
+    {
+      "id": "81c96434c8b6",
+      "title": "明年聚焦改善民生增收入 · 安华：致力完成体制改革",
+      "summary": "明年聚焦改善民生增收入 · 安华：致�",
+      "url": "https://www.bernama.com/man/news.php?id=2653711",
+      "source": "马新社",
+      "category": "政治",
+      "published_at": "2027-01-01 04:19",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
       {
-        "id": "b9502a9d552d",
-        "title": "总则：安瓦尔总理赞扬 S'wak 领导层对 MADANI 政府的坚定支持",
-        "summary": "吉隆坡，12月31日（马新社）——首相拿督斯里安瓦尔易卜拉欣对砂拉越领导层继续支持马达尼政府加强国家稳定和维护砂拉越的坚定立场表示赞赏",
-        "url": "https://www.bernama.com/en/news.php?id=2653728",
+        "id": "0bd5501a38fc",
+        "title": "总则：内阁致力于到2027年加强发展、增进人民福祉",
+        "summary": "吉隆坡12月31日（马新社）——内阁希望2027年为马来西亚带来积极发展，并致力于加强发展、人民福祉和国家竞争力。",
+        "url": "https://www.bernama.com/en/news.php?id=2653800",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-31 20:34",
+        "published_at": "2027-01-01 04:19",
+        "cluster_count": 1
+      },
+      {
+        "id": "0def09930e3e",
+        "title": "总则：2027 年砂拉越人有更多就业机会 – Abang Johari",
+        "summary": "马新社古晋12月31日电 砂拉越州州长丹斯里阿邦佐哈里敦奥表示，希望该州经济的持续增长将创造更多就业机会，使砂拉越人能够在自己的家乡建立光明的未来",
+        "url": "https://www.bernama.com/en/news.php?id=2653794",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2027-01-01 04:19",
         "cluster_count": 1
       },
       {
@@ -145,31 +155,31 @@
         "url": "https://www.bernama.com/man/news.php?id=2653711",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2026-12-31 20:34",
+        "published_at": "2027-01-01 04:19",
+        "cluster_count": 1
+      },
+      {
+        "id": "61b5c7ffcc64",
+        "title": "跨年夜炸弹惊魂落幕 优大深夜宣布2校区安全",
+        "summary": "（金宝1日讯）拉曼大学（优大，UTAR）宣布，警方已完成金宝及双溪龙两所校区的安全检查，并确认两所校区均不存在任何安全威胁，校园炸弹恐吓事件有惊无险。优大于周四（31日）晚上11时许，在官方面子书专页发布最新安全通报指出，警方已完成两所校区的安全排查行动，确认校园没有任何安全威胁。校方感谢警方迅速采取行动，在处理这起…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874209",
+        "source": "东方日报",
+        "category": "政治",
+        "published_at": "2027-01-01 00:25",
+        "cluster_count": 1
+      },
+      {
+        "id": "109202a6f9ea",
+        "title": "8分钟烟花点亮隆市夜空 首相与国人独立广场欢迎2027年",
+        "summary": "（吉隆坡1日讯）“5、4、3、2、1，2027年新年快乐！”随著午夜钟声敲响，绚丽夺目的烟花在吉隆坡独立广场上空绽放，民众在一片欢呼声中正式迎来2027年！聚集在独立广场的大批民众和海内外游客，在2026年的最后数秒齐声倒数，现场欢呼声此起彼落，将跨年气氛推向最高潮。首相拿督斯里安华也亲临现场，陪同各族民众一同倒数…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874206",
+        "source": "东方日报",
+        "category": "政治",
+        "published_at": "2027-01-01 00:18",
         "cluster_count": 1
       }
     ],
     "财经": [
-      {
-        "id": "da995e8d74a2",
-        "title": "商业：尽管全球动荡，马来西亚仍以强劲经济结束 2026 年 - 总理安瓦尔",
-        "summary": "吉隆坡，12月31日（马新社）——马来西亚总理安瓦尔·易卜拉欣表示，尽管地缘政治动荡和全球能源危机，马来西亚将以富有弹性的经济结束2026年。",
-        "url": "https://www.bernama.com/en/news.php?id=2653734",
-        "source": "马新社",
-        "category": "财经",
-        "published_at": "2026-12-31 20:34",
-        "cluster_count": 1
-      },
-      {
-        "id": "e48cbb2c7671",
-        "title": "一般：LHDN 的电子发票和数据部门明天开始运营",
-        "summary": "布特拉贾亚，12月31日（马新社）——内陆税收局（LHDN）正在通过建立电子发票和数据部门（JEDA）来推进国家税务管理的数字化转型，该部门将于明天开始运营。",
-        "url": "https://www.bernama.com/en/news.php?id=2653724",
-        "source": "马新社",
-        "category": "财经",
-        "published_at": "2026-12-31 20:34",
-        "cluster_count": 1
-      },
       {
         "id": "7f82000a6339",
         "title": "国行促加强防范网络威胁·勿让AI代理操控银行户头",
@@ -177,68 +187,109 @@
         "url": "https://www.bernama.com/man/news.php?id=2653557",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2026-12-31 20:34",
+        "published_at": "2027-01-01 04:19",
+        "cluster_count": 1
+      },
+      {
+        "id": "40477f90499c",
+        "title": "称遭机场关税局官员种族歧视 砂男报警促开档调查",
+        "summary": "（古晋31日讯）一名砂拉越男子声称在机场入境时，遭关税局官员以带有种族歧视意味的言语羞辱，为此前往警局报案，要求警方开档调查有关官员的不当言论。据《诗华日报》报导，报案者为现年54岁的卓姓男子，他于今午3时15分前往实加玛警局报案。今日清晨6时，该名男子在古晋国际机场入境，关税局官员在检查其行李时，发现一条在中国机场…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/31/874171",
+        "source": "东方日报",
+        "category": "财经",
+        "published_at": "2026-12-31 20:35",
         "cluster_count": 1
       }
     ],
     "股票": [],
-    "社会": [],
+    "社会": [
+      {
+        "id": "ba6b8ecdc448",
+        "title": "世界：印尼警方在跨境走私案中查获价值3600万令吉的毒品",
+        "summary": "雅加达，12月31日（马新社）——印度尼西亚警方在苏门答腊岛上逮捕了三人，并查获了约59公斤甲基苯丙胺和其他毒品，价值估计为1,602.14亿卢比（3,621万令吉）。",
+        "url": "https://www.bernama.com/en/news.php?id=2653785",
+        "source": "马新社",
+        "category": "社会",
+        "published_at": "2027-01-01 04:19",
+        "cluster_count": 2
+      },
+      {
+        "id": "ef473d291937",
+        "title": "距离跨年不到1小时 独立广场民众纷引颈期盼",
+        "summary": "（吉隆坡31日讯）距离2027年的到来仅剩不到1小时！截至晚上11时，吉隆坡独立广场已聚集大批等待跨年倒数的民众，现场气氛逐渐升温。尽管夜已深，民众的热情丝毫未减，在一连串歌舞表演的陪伴下，度过2026年的最后一个小时。除了许多本地知名歌手的献唱，活动也将呈献“昌明鼓乐”和“马来西亚之声”等文化表演，为跨年倒数暖场…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/31/874202",
+        "source": "东方日报",
+        "category": "社会",
+        "published_at": "2026-12-31 23:15",
+        "cluster_count": 1
+      },
+      {
+        "id": "0354ef916501",
+        "title": "接获炸弹威胁 拉曼大学双校区清场警方拆弹组排查",
+        "summary": "（双溪龙31日讯）接获炸弹威胁，拉曼大学（UTAR）双溪龙及金宝两大校区于今日傍晚紧急清场，警方与相关单位随即介入展开调查及排查工作。事发后，校方立即启动安全应对机制，疏散两大校区的师生与教职员，确保校园内所有人员撤离至安全地点。警方与消拯人员及拆弹小组亦赶抵现场，全面展开排查，以防万一。据悉，这起事件源于社交媒体面…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/31/874183",
+        "source": "东方日报",
+        "category": "社会",
+        "published_at": "2026-12-31 22:09",
+        "cluster_count": 1
+      }
+    ],
     "综合": [
       {
-        "id": "815404518203",
-        "title": "一般：Se-Karang：天空与寂静之间展览延长至 2027 年 2 月 15 日",
-        "summary": "吉隆坡，12 月 31 日（马新社）——艺术家 Low Chee Peng 的《Se-Karang：天空与寂静之间》展览已延长至 2027 年 2 月 15 日，让公众有更多时间观看这个似乎漂浮在空中的大型装置。",
-        "url": "https://www.bernama.com/en/news.php?id=2653742",
+        "id": "12cb61079d0c",
+        "title": "一般：烟花点亮 2027 年新年庆祝活动",
+        "summary": "吉隆坡，12月31日（马新社）——午夜钟声敲响时，烟花照亮了天空，标志着2027年新年的到来，全国范围内举行了包括精神活动在内的各种活动来庆祝。",
+        "url": "https://www.bernama.com/en/news.php?id=2653808",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-31 20:34",
+        "published_at": "2027-01-01 04:19",
         "cluster_count": 1
       },
       {
-        "id": "80ed8449d0d9",
-        "title": "世界：英国网络安全局敦促采取行动加强在线数据安全",
-        "summary": "伦敦，12 月 31 日（Bernama-PA Media/dpa）——英国国家网络安全中心 (NCSC) 发出警告，称迫切需要转向先进的安全系统，以抵御可能破坏加密的新技术。",
-        "url": "https://www.bernama.com/en/news.php?id=2653737",
+        "id": "728b52689366",
+        "title": "一般：Menara Felda 为 2027 年除夕夜烟花表演提供媒体黄金视角",
+        "summary": "吉隆坡，12月31日（马新社）——2027年跨年夜庆祝活动，Menara Felda 大厦 50 楼再次接待媒体从业者，欣赏双峰塔（KLCC）和烟花表演。",
+        "url": "https://www.bernama.com/en/news.php?id=2653807",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-31 20:34",
+        "published_at": "2027-01-01 04:19",
         "cluster_count": 1
       },
       {
-        "id": "9bfb304e7b70",
-        "title": "体育：空手道有望在 2032 年布里斯班奥运会上重新列入比赛项目 — Nur Azmi",
-        "summary": "八打灵再也，12 月 31 日（马新社）——空手道重返奥运会舞台的希望开始显现，因为这项运动有机会重新列入 2032 年布里斯班奥运会。",
-        "url": "https://www.bernama.com/en/news.php?id=2653729",
+        "id": "43a44d549370",
+        "title": "将军：安瓦尔与数十万人一起在独立广场迎接 2027 年",
+        "summary": "吉隆坡，12月31日（马新社）——总理拿督斯里安瓦尔易卜拉欣与数十万游客一起来到独立广场迎接2027年，并于晚上10点50分抵达，与人群一起参加新年倒计时。",
+        "url": "https://www.bernama.com/en/news.php?id=2653804",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-31 20:34",
+        "published_at": "2027-01-01 04:19",
         "cluster_count": 1
       },
       {
-        "id": "cf86b7eb41fa",
-        "title": "一般：LKIM 为 100 名霹雳州希里尔渔民的孩子提供返校援助",
-        "summary": "怡保，12 月 31 日（马新社）——马来西亚渔业发展局（LKIM）通过 2027 年 MADANI 渔民儿童返校计划，向霹雳州希里尔地区的 100 名渔民儿童提供学习用品和学券",
-        "url": "https://www.bernama.com/en/news.php?id=2653727",
+        "id": "8b877c65ecf6",
+        "title": "一般：传统的Kompang表演为Papar的除夕庆祝活动增添了活力",
+        "summary": "PAPAR，12月31日（马新社）——虽然音乐会和烟花表演是除夕庆祝活动的常见特征，但该地区的居民以自己的方式迎接2027年，伴随着kompang（一种传统的马来手鼓）有节奏的敲击。",
+        "url": "https://www.bernama.com/en/news.php?id=2653802",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-31 20:34",
+        "published_at": "2027-01-01 04:19",
         "cluster_count": 1
       },
       {
-        "id": "8e8f2dbc6b06",
-        "title": "一般：从 1 月 8 日起每月将有 800 万人接受 SARA 援助 - MOF",
-        "summary": "吉隆坡，12月31日（马新社）——从1月8日起，约800万符合资格的马来西亚人将每月获得Sumbangan Asas Rahmah（SARA）援助，根据他们的资格，金额从50令吉到250令吉不等。",
-        "url": "https://www.bernama.com/en/news.php?id=2653725",
+        "id": "bdaa8687d0c9",
+        "title": "世界：以色列侵犯巴勒斯坦权利的行为在 2026 年持续存在：联合国",
+        "summary": "伊斯坦布尔，12月31日（伯纳马-阿纳多卢通讯社）——到2026年底，以色列侵犯巴勒斯坦人权利的行为依然有增无减，占领区各地持续存在杀戮、流离失所、吞并和强加不人道的生活条件",
+        "url": "https://www.bernama.com/en/news.php?id=2653786",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2026-12-31 20:34",
+        "published_at": "2027-01-01 04:19",
         "cluster_count": 1
       }
     ]
   },
   "sources_status": {
     "马新社中文": "ok (10)",
-    "东方日报": "HTTP 403",
+    "东方日报": "ok (20)",
     "星洲网": "HTTP 403",
     "中国报": "HTTP 403",
     "南洋商报": "HTTP 403, HTTP 403 (0)",
