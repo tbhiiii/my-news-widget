@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 04:19",
-  "updated_time": "04:19",
+  "updated_at": "2027-01-01 09:29",
+  "updated_time": "09:29",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 0.41,
       "change_display": "+0.41%",
       "change_sign": "up",
-      "as_of": "2027-01-01 04:19",
+      "as_of": "2027-01-01 09:29",
       "stale": false
     },
     {
@@ -22,13 +22,13 @@
       "name": "马银行 Maybank",
       "short_name": "Maybank",
       "unit": "RM",
-      "price": 10.26,
-      "price_display": "10.26",
-      "change": -0.06,
-      "change_pct": -0.58,
-      "change_display": "-0.58%",
-      "change_sign": "down",
-      "as_of": "2027-01-01 04:19",
+      "price": 10.46,
+      "price_display": "10.46",
+      "change": 0.2,
+      "change_pct": 1.95,
+      "change_display": "+1.95%",
+      "change_sign": "up",
+      "as_of": "2027-01-01 09:29",
       "stale": false
     },
     {
@@ -36,13 +36,13 @@
       "name": "大众银行 Public Bank",
       "short_name": "大众银行",
       "unit": "RM",
-      "price": 4.62,
-      "price_display": "4.62",
-      "change": 0.01,
-      "change_pct": 0.22,
-      "change_display": "+0.22%",
+      "price": 4.67,
+      "price_display": "4.67",
+      "change": 0.05,
+      "change_pct": 1.08,
+      "change_display": "+1.08%",
       "change_sign": "up",
-      "as_of": "2027-01-01 04:19",
+      "as_of": "2027-01-01 09:29",
       "stale": false
     },
     {
@@ -50,13 +50,13 @@
       "name": "国家能源 Tenaga",
       "short_name": "国能",
       "unit": "RM",
-      "price": 12.68,
-      "price_display": "12.68",
-      "change": 0.14,
-      "change_pct": 1.12,
-      "change_display": "+1.12%",
+      "price": 12.94,
+      "price_display": "12.94",
+      "change": 0.26,
+      "change_pct": 2.05,
+      "change_display": "+2.05%",
       "change_sign": "up",
-      "as_of": "2027-01-01 04:19",
+      "as_of": "2027-01-01 09:29",
       "stale": false
     },
     {
@@ -64,13 +64,13 @@
       "name": "联昌集团 CIMB",
       "short_name": "CIMB",
       "unit": "RM",
-      "price": 7.75,
-      "price_display": "7.75",
-      "change": 0.14,
-      "change_pct": 1.84,
-      "change_display": "+1.84%",
+      "price": 7.8,
+      "price_display": "7.80",
+      "change": 0.05,
+      "change_pct": 0.65,
+      "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2027-01-01 04:19",
+      "as_of": "2027-01-01 09:29",
       "stale": false
     }
   ],
@@ -82,7 +82,7 @@
       "url": "https://www.bernama.com/en/news.php?id=2653800",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-01 04:19",
+      "published_at": "2027-01-01 09:29",
       "cluster_count": 1
     },
     {
@@ -92,17 +92,17 @@
       "url": "https://www.bernama.com/man/news.php?id=2653557",
       "source": "马新社",
       "category": "财经",
-      "published_at": "2027-01-01 04:19",
+      "published_at": "2027-01-01 09:29",
       "cluster_count": 1
     },
     {
-      "id": "ef473d291937",
-      "title": "距离跨年不到1小时 独立广场民众纷引颈期盼",
-      "summary": "（吉隆坡31日讯）距离2027年的到来仅剩不到1小时！截至晚上11时，吉隆坡独立广场已聚集大批等待跨年倒数的民众，现场气氛逐渐升温。尽管夜已深，民众的热情丝毫未减，在一连串歌舞表演的陪伴下，度过2026年的最后一个小时。除了许多本地知名歌手的献唱，活动也将呈献“昌明鼓乐”和“马来西亚之声”等文化表演，为跨年倒数暖场…",
-      "url": "https://www.orientaldaily.com.my/news/nation/2026/12/31/874202",
+      "id": "ca7e1eeb602f",
+      "title": "印尼破涉大马跨境运毒案 起获逾3600万令吉毒品逮捕3人",
+      "summary": "（吉隆坡31日讯）印尼警方在苏门答腊破获一起涉及马来西亚的跨境毒品走私案，并逮捕3人、起获约59公斤冰毒及其他毒品，总值估计达1602亿1400万印尼盾（约3621万令吉）。根据马新社报导，印尼国家警察刑事侦查局毒品罪案调查局局长克里斯蒂安指出，警方与海关人员组成的联合行动小组，在接获情报指有贩毒集团计划从马来西亚经…",
+      "url": "https://www.orientaldaily.com.my/news/society/2026/12/31/874203",
       "source": "东方日报",
       "category": "社会",
-      "published_at": "2026-12-31 23:15",
+      "published_at": "2026-12-31 23:23",
       "cluster_count": 1
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://www.bernama.com/en/news.php?id=2653794",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-01 04:19",
+      "published_at": "2027-01-01 09:29",
       "cluster_count": 1
     },
     {
@@ -122,7 +122,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2653711",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-01 04:19",
+      "published_at": "2027-01-01 09:29",
       "cluster_count": 1
     }
   ],
@@ -135,7 +135,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2653800",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-01 04:19",
+        "published_at": "2027-01-01 09:29",
         "cluster_count": 1
       },
       {
@@ -145,7 +145,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2653794",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-01 04:19",
+        "published_at": "2027-01-01 09:29",
         "cluster_count": 1
       },
       {
@@ -155,27 +155,27 @@
         "url": "https://www.bernama.com/man/news.php?id=2653711",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-01 04:19",
+        "published_at": "2027-01-01 09:29",
         "cluster_count": 1
       },
       {
-        "id": "61b5c7ffcc64",
-        "title": "跨年夜炸弹惊魂落幕 优大深夜宣布2校区安全",
-        "summary": "（金宝1日讯）拉曼大学（优大，UTAR）宣布，警方已完成金宝及双溪龙两所校区的安全检查，并确认两所校区均不存在任何安全威胁，校园炸弹恐吓事件有惊无险。优大于周四（31日）晚上11时许，在官方面子书专页发布最新安全通报指出，警方已完成两所校区的安全排查行动，确认校园没有任何安全威胁。校方感谢警方迅速采取行动，在处理这起…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874209",
+        "id": "13329dfa936c",
+        "title": "【年终透视・承变启新：政治下篇3/3】安华连任迎终极考验 布城保卫战关卡重重",
+        "summary": "（吉隆坡1日讯）“既然首相的支持率节节攀升，根据他的民调，支持率已从50%升至56%，倒不如立即解散国会，重新寻求人民的委托。”这一段话是巫统主席拿督斯里阿末扎希于2026年12月21日深夜所说。当时他在主持巫统最高理事会会议后，向首相拿督斯里安华下战帖，挑战后者解散国会，以选票印证自己的民望。这番挑战，也触及安华争…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/873890",
         "source": "东方日报",
         "category": "政治",
-        "published_at": "2027-01-01 00:25",
+        "published_at": "2027-01-01 09:20",
         "cluster_count": 1
       },
       {
-        "id": "109202a6f9ea",
-        "title": "8分钟烟花点亮隆市夜空 首相与国人独立广场欢迎2027年",
-        "summary": "（吉隆坡1日讯）“5、4、3、2、1，2027年新年快乐！”随著午夜钟声敲响，绚丽夺目的烟花在吉隆坡独立广场上空绽放，民众在一片欢呼声中正式迎来2027年！聚集在独立广场的大批民众和海内外游客，在2026年的最后数秒齐声倒数，现场欢呼声此起彼落，将跨年气氛推向最高潮。首相拿督斯里安华也亲临现场，陪同各族民众一同倒数…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874206",
+        "id": "017c214f8ade",
+        "title": "【年终透视・承变启新：政治下篇2/3】慕尤丁、扎希与东马造王者 谁会是安华的大选盟友？",
+        "summary": "（吉隆坡1日讯）政治是一切皆有可能的艺术。在争夺执政权的过程中，盟友与对手、战友与宿敌之间，从来没有泾渭分明的界线。大选渐近，对首相拿督斯里安华而言，如何在希盟之外争取更多政治力量的支持，将是他能否守住布城的关键。2026年即将落幕之际，我国政坛再次见证政治盟友关系的急剧变化。昔日携手组建团结政府的政治盟友，从互信破…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/873889",
         "source": "东方日报",
         "category": "政治",
-        "published_at": "2027-01-01 00:18",
+        "published_at": "2027-01-01 09:10",
         "cluster_count": 1
       }
     ],
@@ -187,31 +187,31 @@
         "url": "https://www.bernama.com/man/news.php?id=2653557",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2027-01-01 04:19",
+        "published_at": "2027-01-01 09:29",
         "cluster_count": 1
       },
       {
-        "id": "40477f90499c",
-        "title": "称遭机场关税局官员种族歧视 砂男报警促开档调查",
-        "summary": "（古晋31日讯）一名砂拉越男子声称在机场入境时，遭关税局官员以带有种族歧视意味的言语羞辱，为此前往警局报案，要求警方开档调查有关官员的不当言论。据《诗华日报》报导，报案者为现年54岁的卓姓男子，他于今午3时15分前往实加玛警局报案。今日清晨6时，该名男子在古晋国际机场入境，关税局官员在检查其行李时，发现一条在中国机场…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/31/874171",
+        "id": "86e0450de129",
+        "title": "美国对加拿大汽车及零组件关税将提高至35%",
+        "summary": "（华盛顿1日讯）美国总统特朗普当地时间周四下令，将从加拿大进口的汽车及汽车零部件征收的关税从25%提高至35%，进一步加剧美加两国之间的贸易紧张关系。法新社报导，白宫周四发布的公告显示，特朗普指责加拿大“多年来一直在占美国便宜”。特朗普此前在8月份美加之间的贸易谈判破裂后，就曾首次宣布要提高这些关税。此次加征关税将依…",
+        "url": "https://www.orientaldaily.com.my/news/international/2027/01/01/874217",
         "source": "东方日报",
         "category": "财经",
-        "published_at": "2026-12-31 20:35",
+        "published_at": "2027-01-01 07:40",
         "cluster_count": 1
       }
     ],
     "股票": [],
     "社会": [
       {
-        "id": "ba6b8ecdc448",
-        "title": "世界：印尼警方在跨境走私案中查获价值3600万令吉的毒品",
-        "summary": "雅加达，12月31日（马新社）——印度尼西亚警方在苏门答腊岛上逮捕了三人，并查获了约59公斤甲基苯丙胺和其他毒品，价值估计为1,602.14亿卢比（3,621万令吉）。",
-        "url": "https://www.bernama.com/en/news.php?id=2653785",
-        "source": "马新社",
+        "id": "ca7e1eeb602f",
+        "title": "印尼破涉大马跨境运毒案 起获逾3600万令吉毒品逮捕3人",
+        "summary": "（吉隆坡31日讯）印尼警方在苏门答腊破获一起涉及马来西亚的跨境毒品走私案，并逮捕3人、起获约59公斤冰毒及其他毒品，总值估计达1602亿1400万印尼盾（约3621万令吉）。根据马新社报导，印尼国家警察刑事侦查局毒品罪案调查局局长克里斯蒂安指出，警方与海关人员组成的联合行动小组，在接获情报指有贩毒集团计划从马来西亚经…",
+        "url": "https://www.orientaldaily.com.my/news/society/2026/12/31/874203",
+        "source": "东方日报",
         "category": "社会",
-        "published_at": "2027-01-01 04:19",
-        "cluster_count": 2
+        "published_at": "2026-12-31 23:23",
+        "cluster_count": 1
       },
       {
         "id": "ef473d291937",
@@ -236,13 +236,33 @@
     ],
     "综合": [
       {
+        "id": "732f29e51144",
+        "title": "世界 : 美国弗吉尼亚州因网络威胁升级而宣布进入紧急状态",
+        "summary": "华盛顿，1月1日（伯纳马-阿纳多卢）——美国东部弗吉尼亚州州长周四宣布进入紧急状态，以应对不断升级的网络威胁和网络攻击目标。",
+        "url": "https://www.bernama.com/en/news.php?id=2653834",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2027-01-01 09:29",
+        "cluster_count": 1
+      },
+      {
+        "id": "e35484ba15b6",
+        "title": "世界：2026 年是整个巴勒斯坦阿克萨清真寺最艰难的一年：清真寺传教士",
+        "summary": "拉马拉/伊斯坦布尔，1 月 1 日（伯纳马-阿纳多卢通讯社）——阿克萨清真寺的传教士兼耶路撒冷伊斯兰高级委员会主席谢赫·埃克里马·萨布里周四表示，2026 年对阿克萨清真寺、耶路撒冷和耶路撒冷来说是最困难的一年。",
+        "url": "https://www.bernama.com/en/news.php?id=2653833",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2027-01-01 09:29",
+        "cluster_count": 1
+      },
+      {
         "id": "12cb61079d0c",
         "title": "一般：烟花点亮 2027 年新年庆祝活动",
         "summary": "吉隆坡，12月31日（马新社）——午夜钟声敲响时，烟花照亮了天空，标志着2027年新年的到来，全国范围内举行了包括精神活动在内的各种活动来庆祝。",
         "url": "https://www.bernama.com/en/news.php?id=2653808",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 04:19",
+        "published_at": "2027-01-01 09:29",
         "cluster_count": 1
       },
       {
@@ -252,7 +272,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2653807",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 04:19",
+        "published_at": "2027-01-01 09:29",
         "cluster_count": 1
       },
       {
@@ -262,27 +282,7 @@
         "url": "https://www.bernama.com/en/news.php?id=2653804",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 04:19",
-        "cluster_count": 1
-      },
-      {
-        "id": "8b877c65ecf6",
-        "title": "一般：传统的Kompang表演为Papar的除夕庆祝活动增添了活力",
-        "summary": "PAPAR，12月31日（马新社）——虽然音乐会和烟花表演是除夕庆祝活动的常见特征，但该地区的居民以自己的方式迎接2027年，伴随着kompang（一种传统的马来手鼓）有节奏的敲击。",
-        "url": "https://www.bernama.com/en/news.php?id=2653802",
-        "source": "马新社",
-        "category": "综合",
-        "published_at": "2027-01-01 04:19",
-        "cluster_count": 1
-      },
-      {
-        "id": "bdaa8687d0c9",
-        "title": "世界：以色列侵犯巴勒斯坦权利的行为在 2026 年持续存在：联合国",
-        "summary": "伊斯坦布尔，12月31日（伯纳马-阿纳多卢通讯社）——到2026年底，以色列侵犯巴勒斯坦人权利的行为依然有增无减，占领区各地持续存在杀戮、流离失所、吞并和强加不人道的生活条件",
-        "url": "https://www.bernama.com/en/news.php?id=2653786",
-        "source": "马新社",
-        "category": "综合",
-        "published_at": "2027-01-01 04:19",
+        "published_at": "2027-01-01 09:29",
         "cluster_count": 1
       }
     ]
