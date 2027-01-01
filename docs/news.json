@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 16:46",
-  "updated_time": "16:46",
+  "updated_at": "2027-01-02 00:59",
+  "updated_time": "00:59",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 1.15,
       "change_display": "+1.15%",
       "change_sign": "up",
-      "as_of": "2027-01-01 16:46",
+      "as_of": "2027-01-02 00:59",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.95,
       "change_display": "+1.95%",
       "change_sign": "up",
-      "as_of": "2027-01-01 16:46",
+      "as_of": "2027-01-02 00:59",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.08,
       "change_display": "+1.08%",
       "change_sign": "up",
-      "as_of": "2027-01-01 16:46",
+      "as_of": "2027-01-02 00:59",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 2.05,
       "change_display": "+2.05%",
       "change_sign": "up",
-      "as_of": "2027-01-01 16:46",
+      "as_of": "2027-01-02 00:59",
       "stale": false
     },
     {
@@ -70,30 +70,40 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2027-01-01 16:46",
+      "as_of": "2027-01-02 00:59",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "7ca9b636fe08",
-      "title": "大马迎来独立70周年 · 安华吁各族团结一心",
-      "summary": "大马迎来独立70周年 · 安华吁各族团�",
-      "url": "https://www.bernama.com/man/news.php?id=2653960",
+      "id": "4db10879fa52",
+      "title": "一般：大马气象局警告柔佛州、砂拉越州和云冰明天将有大雨",
+      "summary": "吉隆坡，1月1日（马新社）——马来西亚气象局（MetMalaysia）发出警告，预计明天将有持续大雨影响彭亨州云冰以及柔佛州和砂拉越州的多个地区。",
+      "url": "https://www.bernama.com/en/news.php?id=2654087",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-01 16:46",
-      "cluster_count": 2
+      "published_at": "2027-01-02 00:59",
+      "cluster_count": 1
     },
     {
-      "id": "24ba77894db2",
-      "title": "综合：通讯部和通讯及多媒体委员会今年将加大力度打击网络诈骗 - Teo",
-      "summary": "古来1月1日（马新社）——通讯部将与马来西亚通讯及多媒体委员会（MCMC）合作，继续加大力度应对2027年的网络诈骗威胁。",
-      "url": "https://www.bernama.com/en/news.php?id=2653993",
+      "id": "3df1119dfe84",
+      "title": "概况：马六甲旅游活动三年来创造了 420 亿令吉的旅游收入",
+      "summary": "马六甲1月1日电（马六甲）——在2024年至2026年的“访问马六甲”活动的三年期间，马六甲的旅游业收入达到了420亿令吉。",
+      "url": "https://www.bernama.com/en/news.php?id=2654104",
+      "source": "马新社",
+      "category": "财经",
+      "published_at": "2027-01-02 00:59",
+      "cluster_count": 1
+    },
+    {
+      "id": "8703f0954721",
+      "title": "AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击",
+      "summary": "AI发展加剧网络诈骗威胁 · 张念群：�",
+      "url": "https://www.bernama.com/man/news.php?id=2654008",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2027-01-01 16:46",
-      "cluster_count": 1
+      "published_at": "2027-01-02 00:59",
+      "cluster_count": 2
     },
     {
       "id": "5768a7abbfaf",
@@ -102,41 +112,31 @@
       "url": "https://www.bernama.com/man/news.php?id=2653980",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-01 16:46",
+      "published_at": "2027-01-02 00:59",
       "cluster_count": 1
     },
     {
-      "id": "a417ab7c1878",
-      "title": "大马拟推动教育与医疗旅游·增强业界韧性应对全球变局",
-      "summary": "大马拟推动教育与医疗旅游·增强业界",
-      "url": "https://www.bernama.com/man/news.php?id=2653919",
-      "source": "马新社",
-      "category": "社会",
-      "published_at": "2027-01-01 16:46",
-      "cluster_count": 1
-    },
-    {
-      "id": "2b23e3b97fb1",
-      "title": "安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕",
-      "summary": "安华与数十万民众迎接2027 · 马来西亚",
-      "url": "https://www.bernama.com/man/news.php?id=2653849",
+      "id": "7ca9b636fe08",
+      "title": "大马迎来独立70周年 · 安华吁各族团结一心",
+      "summary": "大马迎来独立70周年 · 安华吁各族团�",
+      "url": "https://www.bernama.com/man/news.php?id=2653960",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-01 16:46",
+      "published_at": "2027-01-02 00:59",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
       {
-        "id": "7ca9b636fe08",
-        "title": "大马迎来独立70周年 · 安华吁各族团结一心",
-        "summary": "大马迎来独立70周年 · 安华吁各族团�",
-        "url": "https://www.bernama.com/man/news.php?id=2653960",
+        "id": "4db10879fa52",
+        "title": "一般：大马气象局警告柔佛州、砂拉越州和云冰明天将有大雨",
+        "summary": "吉隆坡，1月1日（马新社）——马来西亚气象局（MetMalaysia）发出警告，预计明天将有持续大雨影响彭亨州云冰以及柔佛州和砂拉越州的多个地区。",
+        "url": "https://www.bernama.com/en/news.php?id=2654087",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-01 16:46",
-        "cluster_count": 2
+        "published_at": "2027-01-02 00:59",
+        "cluster_count": 1
       },
       {
         "id": "5768a7abbfaf",
@@ -145,7 +145,17 @@
         "url": "https://www.bernama.com/man/news.php?id=2653980",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-01 16:46",
+        "published_at": "2027-01-02 00:59",
+        "cluster_count": 1
+      },
+      {
+        "id": "7ca9b636fe08",
+        "title": "大马迎来独立70周年 · 安华吁各族团结一心",
+        "summary": "大马迎来独立70周年 · 安华吁各族团�",
+        "url": "https://www.bernama.com/man/news.php?id=2653960",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2027-01-02 00:59",
         "cluster_count": 1
       },
       {
@@ -155,62 +165,73 @@
         "url": "https://www.bernama.com/man/news.php?id=2653849",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-01 16:46",
+        "published_at": "2027-01-02 00:59",
         "cluster_count": 1
       },
       {
-        "id": "81c96434c8b6",
-        "title": "明年聚焦改善民生增收入 · 安华：致力完成体制改革",
-        "summary": "明年聚焦改善民生增收入 · 安华：致�",
-        "url": "https://www.bernama.com/man/news.php?id=2653711",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2027-01-01 16:46",
-        "cluster_count": 1
-      },
-      {
-        "id": "f432d3124740",
-        "title": "新学年开课倒数3天 安华吁家长专注孩子办好开学准备",
-        "summary": "（吉隆坡1日讯）首相拿督斯里安华提醒家长和学生，应暂时放下其他干扰，专注于做好迎接下周一（4日）的新学年开学准备。安华今日在第四营普通行动部队（PGA）营地完成周五聚礼后，接受媒体采访时，呼吁家长应在开学前仔细检查孩子的各项事务，确保他们已准备好迎接新学年的到来。“学校周一就要开学了。我们今天能否专注于提醒家长和学生…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874324",
+        "id": "134760202e27",
+        "title": "气象局发降雨警报 柔佛砂拉越云冰料雨势持续至明日",
+        "summary": "（吉隆坡1日讯）大马气象局发布持续降雨警报，预计柔佛、砂拉越多个地区及彭亨云冰的雨势将持续至明日（2日）。大马气象局总监莫哈末希山今日发文告指出，根据最新天气预报，西马南部及砂拉越预计将持续出现气流交汇的现象，直至明日。他说，气象局已向砂拉越4个地区，即三马拉汉、西连、斯里阿曼（板督）及古晋，发布严重级别降雨警报。至…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874382",
         "source": "东方日报",
         "category": "政治",
-        "published_at": "2027-01-01 16:04",
+        "published_at": "2027-01-01 22:33",
         "cluster_count": 1
       }
     ],
-    "财经": [],
+    "财经": [
+      {
+        "id": "62eab7e30f55",
+        "title": "世界：泰国将于 2027 年加速经济转型 – PM Anutin",
+        "summary": "曼谷1月1日电（马新社）——泰国将在2027年加速经济转型，优先考虑经济结构调整、能源转型和未来产业投资，以增强国家韧性和经济活力。",
+        "url": "https://www.bernama.com/en/news.php?id=2654105",
+        "source": "马新社",
+        "category": "财经",
+        "published_at": "2027-01-02 00:59",
+        "cluster_count": 1
+      },
+      {
+        "id": "3df1119dfe84",
+        "title": "概况：马六甲旅游活动三年来创造了 420 亿令吉的旅游收入",
+        "summary": "马六甲1月1日电（马六甲）——在2024年至2026年的“访问马六甲”活动的三年期间，马六甲的旅游业收入达到了420亿令吉。",
+        "url": "https://www.bernama.com/en/news.php?id=2654104",
+        "source": "马新社",
+        "category": "财经",
+        "published_at": "2027-01-02 00:59",
+        "cluster_count": 1
+      },
+      {
+        "id": "51f873e6ae28",
+        "title": "林福山吁各方以国家利益为重 政局稳定方能促进经济发展",
+        "summary": "（甲洞1日讯）马来西亚福建社团联合会（福联会）总会长丹斯里林福山指出，尽管国内政局出现起伏与变化，政治合作也可能有所调整，但国家利益不能改变，我国需要一个稳定及负责任的政府，以完善政策、改善营商环境及提升人民的生活水平。林福山表示，在民主社会中，政党之间有不同的立场及考量实属正常，但无论政局如何变化，各方都应循制度及…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874365",
+        "source": "东方日报",
+        "category": "财经",
+        "published_at": "2027-01-01 19:31",
+        "cluster_count": 1
+      },
+      {
+        "id": "8def3ea8267f",
+        "title": "资不抵债 恒大地产遭广州中院裁定破产",
+        "summary": "（广州1日讯）中国广州市中级人民法院公告，恒大地产集团有限公司（恒大地产）未能清偿到期债务，资产也不足以清偿全部债务，无人提出重整或和解申请，宣告恒大地产破产。据台湾中央社与《北京日报》新媒体“长安街知事”等媒体报导，广州市中级人民法院在周四公告，法院在2026年8月21日受理恒大地产破产清算案，指定清算组担任管理人…",
+        "url": "https://www.orientaldaily.com.my/news/business/2027/01/01/874361",
+        "source": "东方日报",
+        "category": "财经",
+        "published_at": "2027-01-01 19:11",
+        "cluster_count": 1
+      }
+    ],
     "股票": [],
     "社会": [
       {
-        "id": "24ba77894db2",
-        "title": "综合：通讯部和通讯及多媒体委员会今年将加大力度打击网络诈骗 - Teo",
-        "summary": "古来1月1日（马新社）——通讯部将与马来西亚通讯及多媒体委员会（MCMC）合作，继续加大力度应对2027年的网络诈骗威胁。",
-        "url": "https://www.bernama.com/en/news.php?id=2653993",
+        "id": "8703f0954721",
+        "title": "AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击",
+        "summary": "AI发展加剧网络诈骗威胁 · 张念群：�",
+        "url": "https://www.bernama.com/man/news.php?id=2654008",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-01 16:46",
-        "cluster_count": 1
-      },
-      {
-        "id": "c9e78715a6c0",
-        "title": "世界：以色列元旦袭击加沙的死亡人数上升至 10 人，其中包括 2 名儿童",
-        "summary": "加沙城/伊斯坦布尔，1月1日（伯纳马-阿纳多卢）——周五，以色列的新袭击在加沙地带造成九名巴勒斯坦人死亡，其中包括两名儿童和两名妇女，另一名巴勒斯坦人因几天前受伤而死亡",
-        "url": "https://www.bernama.com/en/news.php?id=2653992",
-        "source": "马新社",
-        "category": "社会",
-        "published_at": "2027-01-01 16:46",
-        "cluster_count": 1
-      },
-      {
-        "id": "a4a894798d5f",
-        "title": "世界：悬挂利比里亚国旗的油轮在霍尔木兹海峡附近遇袭，两名印度海员失踪",
-        "summary": "新德里 1 月 1 日（伯纳马-阿纳多卢）——印度周五早些时候表示，一艘悬挂利比里亚国旗的油轮在前往富查伊拉途经 H 海峡时遭到袭击，三名船员失踪，其中包括两名印度海员",
-        "url": "https://www.bernama.com/en/news.php?id=2653983",
-        "source": "马新社",
-        "category": "社会",
-        "published_at": "2027-01-01 16:46",
-        "cluster_count": 1
+        "published_at": "2027-01-02 00:59",
+        "cluster_count": 2
       },
       {
         "id": "a417ab7c1878",
@@ -219,69 +240,89 @@
         "url": "https://www.bernama.com/man/news.php?id=2653919",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-01 16:46",
+        "published_at": "2027-01-02 00:59",
         "cluster_count": 1
       },
       {
-        "id": "e2930e580a4a",
-        "title": "旅巴文冬往亚罗士打途中遇车祸翻覆 死者证实是印尼籍女子",
-        "summary": "（吉隆坡1日讯）旅游巴士翻覆酿一死惨剧！雪州消拯局证实死者是一名印尼籍女子，遗体已被送往新古毛医院进行剖验程序以确认死因。雪州消拯局行动副主任阿斯鲁表示，涉案的旅游巴士当时正准备返回亚罗士打，不料途中在峇冬加里通往云顶高原路段发生翻覆事故，造成一名印尼籍女乘客被抛出车外，当场证实死亡，另有26人涉及这起事故。他说，根…",
-        "url": "https://www.orientaldaily.com.my/news/society/2027/01/01/874331",
+        "id": "6b8035903059",
+        "title": "【旅巴车祸翻覆酿一死】警调查显示刹车失灵酿祸",
+        "summary": "（乌鲁雪兰莪1日讯）峇冬加里路段旅游巴士翻覆事故再有进展！警方调查显示是刹车系统故障，导致司巴士冲出路面侧翻，造成一名乘客当场丧命，另有19人受伤送院治疗。乌雪警区主任玛尼马兰警监发文告指出，警方于今日上午11时20分左右接获这起致命车祸投报。初步调查显示，事故于今日上午约11时发生，当时一辆由一名40馀岁男子驾驶的…",
+        "url": "https://www.orientaldaily.com.my/news/society/2027/01/01/874377",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2027-01-01 16:40",
+        "published_at": "2027-01-01 21:59",
+        "cluster_count": 1
+      },
+      {
+        "id": "9ac686bca2b2",
+        "title": "旅巴车祸翻覆酿一死惨剧 3人送院抢救7人重伤",
+        "summary": "（吉隆坡1日讯）峇冬加里路段旅游巴士翻覆事故再有进展！其中3人仍在加护病房抢救、7人受重伤。雪州消拯局行动副主任阿斯鲁表示，根据下午3时公布的最新医疗报告，3人列为紧急抢救级别，其中2人送往士拉央医院，另1人送往双溪毛糯医院。他说，7人列为黄色标签，其中3人送往乌鲁雪兰莪医院、2人送往双溪毛糯医院，另2人送往士拉央医…",
+        "url": "https://www.orientaldaily.com.my/news/society/2027/01/01/874370",
+        "source": "东方日报",
+        "category": "社会",
+        "published_at": "2027-01-01 20:18",
+        "cluster_count": 1
+      },
+      {
+        "id": "0f8baed66200",
+        "title": "2男子跳河失踪 1人遗体寻获",
+        "summary": "（怡保1日讯）2名印裔男子昨日凌晨跳入河中后失踪，消拯局今日接获投报展开搜救行动，其中一名34岁男子的遗体于下午在另一地点被发现，另一名32岁男子则仍下落不明。霹雳州消拯局助理局长沙巴罗兹发表文告指出，消拯局于今日上午10时11分接获投报，指怡保甘榜斗华靠近华人义山及高速公路旁的蓄水坝发生溺水事故，涉及两名分别32岁…",
+        "url": "https://www.orientaldaily.com.my/news/society/2027/01/01/874363",
+        "source": "东方日报",
+        "category": "社会",
+        "published_at": "2027-01-01 19:22",
         "cluster_count": 1
       }
     ],
     "综合": [
       {
-        "id": "54620c2f069b",
-        "title": "世界：俄罗斯从 1 月 1 日起禁止在 Telegram、Youtube 上投放广告",
-        "summary": "莫斯科，1 月 1 日（伯纳马-塔斯社）——据俄罗斯通讯社 (TASS) 报道，自 2027 年 1 月 1 日起，俄罗斯禁止在 Telegram 和 YouTube 上投放广告。",
-        "url": "https://www.bernama.com/en/news.php?id=2653989",
+        "id": "52b7dba9cb24",
+        "title": "世界：ABIM 呼吁 ECOSOC 解释以色列当选联合国儿童基金会执行委员会成员",
+        "summary": "吉隆坡，1月1日（马新社）——马来西亚穆斯林青年运动（ABIM）呼吁联合国经济及社会理事会（ECOSOC）解释以色列严重侵犯儿童的记录是否被考虑在内。",
+        "url": "https://www.bernama.com/en/news.php?id=2654111",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 16:46",
+        "published_at": "2027-01-02 00:59",
         "cluster_count": 1
       },
       {
-        "id": "233cdf36a749",
-        "title": "世界：数万人向伊斯坦布尔加拉塔大桥游行支持巴勒斯坦",
-        "summary": "伊斯坦布尔，1月1日（伯纳马-阿纳多卢通讯社）——周五，数万人在清真寺聚集晨祷后开始向伊斯坦布尔加拉塔大桥游行，参加示威活动，呼吁结束在伊斯坦布尔的屠杀。",
-        "url": "https://www.bernama.com/en/news.php?id=2653987",
+        "id": "e271a2bb03d5",
+        "title": "世界：PUM 呼吁马来西亚人庆祝世界圣城周",
+        "summary": "吉隆坡，1月1日（马新社）——马来西亚乌里玛协会（PUM）呼吁穆斯林和所有马来西亚人庆祝第七届世界圣城周，该周从今天持续到1月8日，主题是“巴勒斯坦：人道主义回应”",
+        "url": "https://www.bernama.com/en/news.php?id=2654109",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 16:46",
+        "published_at": "2027-01-02 00:59",
         "cluster_count": 1
       },
       {
-        "id": "a464885b3c63",
-        "title": "世界 : 加沙家庭恳求重新开放过境点，因为 5,200 名患病儿童正在国外等待治疗",
-        "summary": "加沙，1月1日（伯纳马-阿纳多卢通讯社）——新年前夕，巴勒斯坦家庭敦促国际社会开放过境点并拯救他们生病的孩子，因为加沙地带有5,200名儿童正在等待出国接受治疗的许可。",
-        "url": "https://www.bernama.com/en/news.php?id=2653986",
+        "id": "fcbc4da3b048",
+        "title": "世界：安瓦尔总理对 BJ Habibie 儿子去世表示哀悼",
+        "summary": "吉隆坡，1月1日（马新社）——总理拿督斯里安瓦尔易卜拉欣就已故印度尼西亚前总统B.J.哈比比的儿子塔雷克·凯末尔·哈比比的去世向他的家人表示哀悼。",
+        "url": "https://www.bernama.com/en/news.php?id=2654102",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 16:46",
+        "published_at": "2027-01-02 00:59",
         "cluster_count": 1
       },
       {
-        "id": "e33f50fc32b7",
-        "title": "世界：韩国首尔国立大学学生、教职员工的个人信息在网络攻击中泄露",
-        "summary": "首尔 1 月 1 日（马新社-韩联社）——韩国首尔国立大学 (SNU) 周五表示，使用其电子邮件帐户的学生、教职员工的个人信息因网络攻击而泄露。",
-        "url": "https://www.bernama.com/en/news.php?id=2653984",
+        "id": "7712f8dede81",
+        "title": "一般：吉兰丹州寻求利用东海岸铁路吸引更多游客 - 国务秘书",
+        "summary": "哥打巴鲁，1月1日（马新社）——吉兰丹计划在今年举办49个旅游项目，以增强该州作为度假胜地的吸引力，同时利用已开始运营的东海岸铁路（ECRL）设施。",
+        "url": "https://www.bernama.com/en/news.php?id=2654092",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 16:46",
+        "published_at": "2027-01-02 00:59",
         "cluster_count": 1
       },
       {
-        "id": "b1cb6d893595",
-        "title": "世界：阿布扎比酋长国 20 个地点燃放烟花迎接 2027 年",
-        "summary": "阿布扎比，1 月 1 日 (Bernama-WAM) -- 阿布扎比酋长国 20 个地点举行新年夜烟花表演，迎接 2027 年，家人、朋友和游客聚集在阿布扎比市、艾因地区和达夫拉地区，阿联酋新闻",
-        "url": "https://www.bernama.com/en/news.php?id=2653981",
+        "id": "aaabf723bc84",
+        "title": "世界：巴基斯坦和印度交换核装置和设施清单",
+        "summary": "伊斯坦布尔，1月1日（伯纳马-阿纳多卢通讯社）——阿纳多卢·阿詹西援引巴基斯坦外交部的话说，巴基斯坦和印度周五根据一项双边协议交换了各自核装置和设施的清单。",
+        "url": "https://www.bernama.com/en/news.php?id=2654089",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 16:46",
+        "published_at": "2027-01-02 00:59",
         "cluster_count": 1
       }
     ]
