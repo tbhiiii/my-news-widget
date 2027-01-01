@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02 00:59",
-  "updated_time": "00:59",
+  "updated_at": "2027-01-02 06:34",
+  "updated_time": "06:34",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 1.15,
       "change_display": "+1.15%",
       "change_sign": "up",
-      "as_of": "2027-01-02 00:59",
+      "as_of": "2027-01-02 06:35",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.95,
       "change_display": "+1.95%",
       "change_sign": "up",
-      "as_of": "2027-01-02 00:59",
+      "as_of": "2027-01-02 06:35",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.08,
       "change_display": "+1.08%",
       "change_sign": "up",
-      "as_of": "2027-01-02 00:59",
+      "as_of": "2027-01-02 06:35",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 2.05,
       "change_display": "+2.05%",
       "change_sign": "up",
-      "as_of": "2027-01-02 00:59",
+      "as_of": "2027-01-02 06:35",
       "stale": false
     },
     {
@@ -70,29 +70,29 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2027-01-02 00:59",
+      "as_of": "2027-01-02 06:35",
       "stale": false
     }
   ],
   "top_headlines": [
     {
       "id": "4db10879fa52",
-      "title": "一般：大马气象局警告柔佛州、砂拉越州和云冰明天将有大雨",
-      "summary": "吉隆坡，1月1日（马新社）——马来西亚气象局（MetMalaysia）发出警告，预计明天将有持续大雨影响彭亨州云冰以及柔佛州和砂拉越州的多个地区。",
+      "title": "综述：马来西亚气象局警告柔佛州、砂拉越州和隆平县将有大雨，直至明天",
+      "summary": "吉隆坡1月1日讯（马新社）——马来西亚气象局（MetMalaysia）发布警告称，预计持续强降雨将影响彭亨州云冰县以及柔佛州和砂拉越州的多个地区，直至明日。",
       "url": "https://www.bernama.com/en/news.php?id=2654087",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-02 00:59",
+      "published_at": "2027-01-02 06:34",
       "cluster_count": 1
     },
     {
-      "id": "3df1119dfe84",
-      "title": "概况：马六甲旅游活动三年来创造了 420 亿令吉的旅游收入",
-      "summary": "马六甲1月1日电（马六甲）——在2024年至2026年的“访问马六甲”活动的三年期间，马六甲的旅游业收入达到了420亿令吉。",
-      "url": "https://www.bernama.com/en/news.php?id=2654104",
-      "source": "马新社",
+      "id": "51f873e6ae28",
+      "title": "林福山吁各方以国家利益为重 政局稳定方能促进经济发展",
+      "summary": "（甲洞1日讯）马来西亚福建社团联合会（福联会）总会长丹斯里林福山指出，尽管国内政局出现起伏与变化，政治合作也可能有所调整，但国家利益不能改变，我国需要一个稳定及负责任的政府，以完善政策、改善营商环境及提升人民的生活水平。林福山表示，在民主社会中，政党之间有不同的立场及考量实属正常，但无论政局如何变化，各方都应循制度及…",
+      "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874365",
+      "source": "东方日报",
       "category": "财经",
-      "published_at": "2027-01-02 00:59",
+      "published_at": "2027-01-01 19:31",
       "cluster_count": 1
     },
     {
@@ -102,7 +102,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2654008",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2027-01-02 00:59",
+      "published_at": "2027-01-02 06:34",
       "cluster_count": 2
     },
     {
@@ -112,7 +112,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2653980",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-02 00:59",
+      "published_at": "2027-01-02 06:34",
       "cluster_count": 1
     },
     {
@@ -122,7 +122,7 @@
       "url": "https://www.bernama.com/man/news.php?id=2653960",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-02 00:59",
+      "published_at": "2027-01-02 06:34",
       "cluster_count": 1
     }
   ],
@@ -130,12 +130,12 @@
     "政治": [
       {
         "id": "4db10879fa52",
-        "title": "一般：大马气象局警告柔佛州、砂拉越州和云冰明天将有大雨",
-        "summary": "吉隆坡，1月1日（马新社）——马来西亚气象局（MetMalaysia）发出警告，预计明天将有持续大雨影响彭亨州云冰以及柔佛州和砂拉越州的多个地区。",
+        "title": "综述：马来西亚气象局警告柔佛州、砂拉越州和隆平县将有大雨，直至明天",
+        "summary": "吉隆坡1月1日讯（马新社）——马来西亚气象局（MetMalaysia）发布警告称，预计持续强降雨将影响彭亨州云冰县以及柔佛州和砂拉越州的多个地区，直至明日。",
         "url": "https://www.bernama.com/en/news.php?id=2654087",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       },
       {
@@ -145,7 +145,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653980",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       },
       {
@@ -155,7 +155,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653960",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       },
       {
@@ -165,7 +165,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653849",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       },
       {
@@ -181,23 +181,23 @@
     ],
     "财经": [
       {
-        "id": "62eab7e30f55",
-        "title": "世界：泰国将于 2027 年加速经济转型 – PM Anutin",
-        "summary": "曼谷1月1日电（马新社）——泰国将在2027年加速经济转型，优先考虑经济结构调整、能源转型和未来产业投资，以增强国家韧性和经济活力。",
-        "url": "https://www.bernama.com/en/news.php?id=2654105",
+        "id": "52b7dba9cb24",
+        "title": "世界：阿拉伯和伊斯兰国家联盟呼吁经济及社会理事会解释以色列当选联合国儿童基金会执行局成员一事",
+        "summary": "吉隆坡，1月1日（马新社讯）——马来西亚穆斯林青年运动（ABIM）呼吁联合国经济及社会理事会（经社理事会）说明是否已将以色列严重侵犯儿童权利的行为记录纳入考量。",
+        "url": "https://www.bernama.com/en/news.php?id=2654111",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       },
       {
-        "id": "3df1119dfe84",
-        "title": "概况：马六甲旅游活动三年来创造了 420 亿令吉的旅游收入",
-        "summary": "马六甲1月1日电（马六甲）——在2024年至2026年的“访问马六甲”活动的三年期间，马六甲的旅游业收入达到了420亿令吉。",
-        "url": "https://www.bernama.com/en/news.php?id=2654104",
+        "id": "62eab7e30f55",
+        "title": "世界：泰国总理阿努廷表示泰国将在2027年加速经济转型",
+        "summary": "肯尼·腾（Kenny Teng）曼谷，1月1日（马新社）——泰国计划在2027年加速经济转型，优先考虑经济结构调整、能源转型以及对未来产业的投资，以增强国家韧性和",
+        "url": "https://www.bernama.com/en/news.php?id=2654105",
         "source": "马新社",
         "category": "财经",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       },
       {
@@ -230,7 +230,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2654008",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 2
       },
       {
@@ -240,7 +240,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653919",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       },
       {
@@ -276,53 +276,53 @@
     ],
     "综合": [
       {
-        "id": "52b7dba9cb24",
-        "title": "世界：ABIM 呼吁 ECOSOC 解释以色列当选联合国儿童基金会执行委员会成员",
-        "summary": "吉隆坡，1月1日（马新社）——马来西亚穆斯林青年运动（ABIM）呼吁联合国经济及社会理事会（ECOSOC）解释以色列严重侵犯儿童的记录是否被考虑在内。",
-        "url": "https://www.bernama.com/en/news.php?id=2654111",
-        "source": "马新社",
-        "category": "综合",
-        "published_at": "2027-01-02 00:59",
-        "cluster_count": 1
-      },
-      {
         "id": "e271a2bb03d5",
-        "title": "世界：PUM 呼吁马来西亚人庆祝世界圣城周",
-        "summary": "吉隆坡，1月1日（马新社）——马来西亚乌里玛协会（PUM）呼吁穆斯林和所有马来西亚人庆祝第七届世界圣城周，该周从今天持续到1月8日，主题是“巴勒斯坦：人道主义回应”",
+        "title": "世界：PUM呼吁马来西亚人庆祝世界圣城周",
+        "summary": "吉隆坡，1月1日（马新社讯）——马来西亚乌里玛协会（PUM）呼吁穆斯林和所有马来西亚人参与第七个世界圣城周活动，该活动从今天开始至1月8日结束，主题为“巴勒斯坦：一项人道主义责任”。",
         "url": "https://www.bernama.com/en/news.php?id=2654109",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
+        "cluster_count": 1
+      },
+      {
+        "id": "3df1119dfe84",
+        "title": "综合新闻：马六甲在为期三年的“游览马六甲”活动中创下 420 亿林吉特的旅游收入",
+        "summary": "马六甲，1月1日（马新社讯）——在2024年至2026年的三年“游览马六甲”活动期间，马六甲的旅游业收入达到420亿林吉特。",
+        "url": "https://www.bernama.com/en/news.php?id=2654104",
+        "source": "马新社",
+        "category": "综合",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       },
       {
         "id": "fcbc4da3b048",
-        "title": "世界：安瓦尔总理对 BJ Habibie 儿子去世表示哀悼",
-        "summary": "吉隆坡，1月1日（马新社）——总理拿督斯里安瓦尔易卜拉欣就已故印度尼西亚前总统B.J.哈比比的儿子塔雷克·凯末尔·哈比比的去世向他的家人表示哀悼。",
+        "title": "国际：安瓦尔总理对BJ·哈比比之子去世表示哀悼",
+        "summary": "吉隆坡，1月1日（马新社）——马来西亚总理安瓦尔·易卜拉欣对印度尼西亚前总统哈比比的家人就其子塔雷克·凯末尔·哈比比的去世表示哀悼。",
         "url": "https://www.bernama.com/en/news.php?id=2654102",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       },
       {
         "id": "7712f8dede81",
-        "title": "一般：吉兰丹州寻求利用东海岸铁路吸引更多游客 - 国务秘书",
-        "summary": "哥打巴鲁，1月1日（马新社）——吉兰丹计划在今年举办49个旅游项目，以增强该州作为度假胜地的吸引力，同时利用已开始运营的东海岸铁路（ECRL）设施。",
+        "title": "综合新闻：吉兰丹州寻求利用东海岸铁路（ECRL）吸引更多游客——州秘书",
+        "summary": "哥打巴鲁，1月1日（马新社讯）——吉兰丹州计划在今年全年举办49项旅游活动，以提升该州作为度假目的地的吸引力，同时充分利用已于去年12月15日投入运营的东海岸铁路（ECRL）设施。",
         "url": "https://www.bernama.com/en/news.php?id=2654092",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       },
       {
         "id": "aaabf723bc84",
-        "title": "世界：巴基斯坦和印度交换核装置和设施清单",
-        "summary": "伊斯坦布尔，1月1日（伯纳马-阿纳多卢通讯社）——阿纳多卢·阿詹西援引巴基斯坦外交部的话说，巴基斯坦和印度周五根据一项双边协议交换了各自核装置和设施的清单。",
+        "title": "世界：巴基斯坦、印度交换核设施清单",
+        "summary": "伊斯坦布尔，1月1日（马新社-Anadolu）——据Anadolu Ajansi援引巴基斯坦外交部的消息报道，巴基斯坦和印度周五根据双边协议交换了两国各自的核设施清单。",
         "url": "https://www.bernama.com/en/news.php?id=2654089",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 00:59",
+        "published_at": "2027-01-02 06:34",
         "cluster_count": 1
       }
     ]
