@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 09:29",
-  "updated_time": "09:29",
+  "updated_at": "2027-01-01 16:46",
+  "updated_time": "16:46",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -8,13 +8,13 @@
       "name": "富时隆综指",
       "short_name": "隆综指",
       "unit": "PTS",
-      "price": 1582.98,
-      "price_display": "1,582.98",
-      "change": 6.49,
-      "change_pct": 0.41,
-      "change_display": "+0.41%",
+      "price": 1601.16,
+      "price_display": "1,601.16",
+      "change": 18.18,
+      "change_pct": 1.15,
+      "change_display": "+1.15%",
       "change_sign": "up",
-      "as_of": "2027-01-01 09:29",
+      "as_of": "2027-01-01 16:46",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.95,
       "change_display": "+1.95%",
       "change_sign": "up",
-      "as_of": "2027-01-01 09:29",
+      "as_of": "2027-01-01 16:46",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.08,
       "change_display": "+1.08%",
       "change_sign": "up",
-      "as_of": "2027-01-01 09:29",
+      "as_of": "2027-01-01 16:46",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 2.05,
       "change_display": "+2.05%",
       "change_sign": "up",
-      "as_of": "2027-01-01 09:29",
+      "as_of": "2027-01-01 16:46",
       "stale": false
     },
     {
@@ -70,82 +70,92 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2027-01-01 09:29",
+      "as_of": "2027-01-01 16:46",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "0bd5501a38fc",
-      "title": "总则：内阁致力于到2027年加强发展、增进人民福祉",
-      "summary": "吉隆坡12月31日（马新社）——内阁希望2027年为马来西亚带来积极发展，并致力于加强发展、人民福祉和国家竞争力。",
-      "url": "https://www.bernama.com/en/news.php?id=2653800",
+      "id": "7ca9b636fe08",
+      "title": "大马迎来独立70周年 · 安华吁各族团结一心",
+      "summary": "大马迎来独立70周年 · 安华吁各族团�",
+      "url": "https://www.bernama.com/man/news.php?id=2653960",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-01 09:29",
-      "cluster_count": 1
+      "published_at": "2027-01-01 16:46",
+      "cluster_count": 2
     },
     {
-      "id": "7f82000a6339",
-      "title": "国行促加强防范网络威胁·勿让AI代理操控银行户头",
-      "summary": "国行促加强防范网络威胁·勿让AI代理�",
-      "url": "https://www.bernama.com/man/news.php?id=2653557",
+      "id": "24ba77894db2",
+      "title": "综合：通讯部和通讯及多媒体委员会今年将加大力度打击网络诈骗 - Teo",
+      "summary": "古来1月1日（马新社）——通讯部将与马来西亚通讯及多媒体委员会（MCMC）合作，继续加大力度应对2027年的网络诈骗威胁。",
+      "url": "https://www.bernama.com/en/news.php?id=2653993",
       "source": "马新社",
-      "category": "财经",
-      "published_at": "2027-01-01 09:29",
-      "cluster_count": 1
-    },
-    {
-      "id": "ca7e1eeb602f",
-      "title": "印尼破涉大马跨境运毒案 起获逾3600万令吉毒品逮捕3人",
-      "summary": "（吉隆坡31日讯）印尼警方在苏门答腊破获一起涉及马来西亚的跨境毒品走私案，并逮捕3人、起获约59公斤冰毒及其他毒品，总值估计达1602亿1400万印尼盾（约3621万令吉）。根据马新社报导，印尼国家警察刑事侦查局毒品罪案调查局局长克里斯蒂安指出，警方与海关人员组成的联合行动小组，在接获情报指有贩毒集团计划从马来西亚经…",
-      "url": "https://www.orientaldaily.com.my/news/society/2026/12/31/874203",
-      "source": "东方日报",
       "category": "社会",
-      "published_at": "2026-12-31 23:23",
+      "published_at": "2027-01-01 16:46",
       "cluster_count": 1
     },
     {
-      "id": "0def09930e3e",
-      "title": "总则：2027 年砂拉越人有更多就业机会 – Abang Johari",
-      "summary": "马新社古晋12月31日电 砂拉越州州长丹斯里阿邦佐哈里敦奥表示，希望该州经济的持续增长将创造更多就业机会，使砂拉越人能够在自己的家乡建立光明的未来",
-      "url": "https://www.bernama.com/en/news.php?id=2653794",
+      "id": "5768a7abbfaf",
+      "title": "开学倒数两天：首相提醒家长检查书包健康卫生",
+      "summary": "开学倒数两天：首相提醒家长检查书�",
+      "url": "https://www.bernama.com/man/news.php?id=2653980",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-01 09:29",
+      "published_at": "2027-01-01 16:46",
       "cluster_count": 1
     },
     {
-      "id": "81c96434c8b6",
-      "title": "明年聚焦改善民生增收入 · 安华：致力完成体制改革",
-      "summary": "明年聚焦改善民生增收入 · 安华：致�",
-      "url": "https://www.bernama.com/man/news.php?id=2653711",
+      "id": "a417ab7c1878",
+      "title": "大马拟推动教育与医疗旅游·增强业界韧性应对全球变局",
+      "summary": "大马拟推动教育与医疗旅游·增强业界",
+      "url": "https://www.bernama.com/man/news.php?id=2653919",
+      "source": "马新社",
+      "category": "社会",
+      "published_at": "2027-01-01 16:46",
+      "cluster_count": 1
+    },
+    {
+      "id": "2b23e3b97fb1",
+      "title": "安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕",
+      "summary": "安华与数十万民众迎接2027 · 马来西亚",
+      "url": "https://www.bernama.com/man/news.php?id=2653849",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-01 09:29",
+      "published_at": "2027-01-01 16:46",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
       {
-        "id": "0bd5501a38fc",
-        "title": "总则：内阁致力于到2027年加强发展、增进人民福祉",
-        "summary": "吉隆坡12月31日（马新社）——内阁希望2027年为马来西亚带来积极发展，并致力于加强发展、人民福祉和国家竞争力。",
-        "url": "https://www.bernama.com/en/news.php?id=2653800",
+        "id": "7ca9b636fe08",
+        "title": "大马迎来独立70周年 · 安华吁各族团结一心",
+        "summary": "大马迎来独立70周年 · 安华吁各族团�",
+        "url": "https://www.bernama.com/man/news.php?id=2653960",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-01 09:29",
+        "published_at": "2027-01-01 16:46",
+        "cluster_count": 2
+      },
+      {
+        "id": "5768a7abbfaf",
+        "title": "开学倒数两天：首相提醒家长检查书包健康卫生",
+        "summary": "开学倒数两天：首相提醒家长检查书�",
+        "url": "https://www.bernama.com/man/news.php?id=2653980",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2027-01-01 16:46",
         "cluster_count": 1
       },
       {
-        "id": "0def09930e3e",
-        "title": "总则：2027 年砂拉越人有更多就业机会 – Abang Johari",
-        "summary": "马新社古晋12月31日电 砂拉越州州长丹斯里阿邦佐哈里敦奥表示，希望该州经济的持续增长将创造更多就业机会，使砂拉越人能够在自己的家乡建立光明的未来",
-        "url": "https://www.bernama.com/en/news.php?id=2653794",
+        "id": "2b23e3b97fb1",
+        "title": "安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕",
+        "summary": "安华与数十万民众迎接2027 · 马来西亚",
+        "url": "https://www.bernama.com/man/news.php?id=2653849",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-01 09:29",
+        "published_at": "2027-01-01 16:46",
         "cluster_count": 1
       },
       {
@@ -155,134 +165,123 @@
         "url": "https://www.bernama.com/man/news.php?id=2653711",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-01 09:29",
+        "published_at": "2027-01-01 16:46",
         "cluster_count": 1
       },
       {
-        "id": "13329dfa936c",
-        "title": "【年终透视・承变启新：政治下篇3/3】安华连任迎终极考验 布城保卫战关卡重重",
-        "summary": "（吉隆坡1日讯）“既然首相的支持率节节攀升，根据他的民调，支持率已从50%升至56%，倒不如立即解散国会，重新寻求人民的委托。”这一段话是巫统主席拿督斯里阿末扎希于2026年12月21日深夜所说。当时他在主持巫统最高理事会会议后，向首相拿督斯里安华下战帖，挑战后者解散国会，以选票印证自己的民望。这番挑战，也触及安华争…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/873890",
+        "id": "f432d3124740",
+        "title": "新学年开课倒数3天 安华吁家长专注孩子办好开学准备",
+        "summary": "（吉隆坡1日讯）首相拿督斯里安华提醒家长和学生，应暂时放下其他干扰，专注于做好迎接下周一（4日）的新学年开学准备。安华今日在第四营普通行动部队（PGA）营地完成周五聚礼后，接受媒体采访时，呼吁家长应在开学前仔细检查孩子的各项事务，确保他们已准备好迎接新学年的到来。“学校周一就要开学了。我们今天能否专注于提醒家长和学生…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874324",
         "source": "东方日报",
         "category": "政治",
-        "published_at": "2027-01-01 09:20",
-        "cluster_count": 1
-      },
-      {
-        "id": "017c214f8ade",
-        "title": "【年终透视・承变启新：政治下篇2/3】慕尤丁、扎希与东马造王者 谁会是安华的大选盟友？",
-        "summary": "（吉隆坡1日讯）政治是一切皆有可能的艺术。在争夺执政权的过程中，盟友与对手、战友与宿敌之间，从来没有泾渭分明的界线。大选渐近，对首相拿督斯里安华而言，如何在希盟之外争取更多政治力量的支持，将是他能否守住布城的关键。2026年即将落幕之际，我国政坛再次见证政治盟友关系的急剧变化。昔日携手组建团结政府的政治盟友，从互信破…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/873889",
-        "source": "东方日报",
-        "category": "政治",
-        "published_at": "2027-01-01 09:10",
+        "published_at": "2027-01-01 16:04",
         "cluster_count": 1
       }
     ],
-    "财经": [
-      {
-        "id": "7f82000a6339",
-        "title": "国行促加强防范网络威胁·勿让AI代理操控银行户头",
-        "summary": "国行促加强防范网络威胁·勿让AI代理�",
-        "url": "https://www.bernama.com/man/news.php?id=2653557",
-        "source": "马新社",
-        "category": "财经",
-        "published_at": "2027-01-01 09:29",
-        "cluster_count": 1
-      },
-      {
-        "id": "86e0450de129",
-        "title": "美国对加拿大汽车及零组件关税将提高至35%",
-        "summary": "（华盛顿1日讯）美国总统特朗普当地时间周四下令，将从加拿大进口的汽车及汽车零部件征收的关税从25%提高至35%，进一步加剧美加两国之间的贸易紧张关系。法新社报导，白宫周四发布的公告显示，特朗普指责加拿大“多年来一直在占美国便宜”。特朗普此前在8月份美加之间的贸易谈判破裂后，就曾首次宣布要提高这些关税。此次加征关税将依…",
-        "url": "https://www.orientaldaily.com.my/news/international/2027/01/01/874217",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2027-01-01 07:40",
-        "cluster_count": 1
-      }
-    ],
+    "财经": [],
     "股票": [],
     "社会": [
       {
-        "id": "ca7e1eeb602f",
-        "title": "印尼破涉大马跨境运毒案 起获逾3600万令吉毒品逮捕3人",
-        "summary": "（吉隆坡31日讯）印尼警方在苏门答腊破获一起涉及马来西亚的跨境毒品走私案，并逮捕3人、起获约59公斤冰毒及其他毒品，总值估计达1602亿1400万印尼盾（约3621万令吉）。根据马新社报导，印尼国家警察刑事侦查局毒品罪案调查局局长克里斯蒂安指出，警方与海关人员组成的联合行动小组，在接获情报指有贩毒集团计划从马来西亚经…",
-        "url": "https://www.orientaldaily.com.my/news/society/2026/12/31/874203",
-        "source": "东方日报",
+        "id": "24ba77894db2",
+        "title": "综合：通讯部和通讯及多媒体委员会今年将加大力度打击网络诈骗 - Teo",
+        "summary": "古来1月1日（马新社）——通讯部将与马来西亚通讯及多媒体委员会（MCMC）合作，继续加大力度应对2027年的网络诈骗威胁。",
+        "url": "https://www.bernama.com/en/news.php?id=2653993",
+        "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-31 23:23",
+        "published_at": "2027-01-01 16:46",
         "cluster_count": 1
       },
       {
-        "id": "ef473d291937",
-        "title": "距离跨年不到1小时 独立广场民众纷引颈期盼",
-        "summary": "（吉隆坡31日讯）距离2027年的到来仅剩不到1小时！截至晚上11时，吉隆坡独立广场已聚集大批等待跨年倒数的民众，现场气氛逐渐升温。尽管夜已深，民众的热情丝毫未减，在一连串歌舞表演的陪伴下，度过2026年的最后一个小时。除了许多本地知名歌手的献唱，活动也将呈献“昌明鼓乐”和“马来西亚之声”等文化表演，为跨年倒数暖场…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/31/874202",
-        "source": "东方日报",
+        "id": "c9e78715a6c0",
+        "title": "世界：以色列元旦袭击加沙的死亡人数上升至 10 人，其中包括 2 名儿童",
+        "summary": "加沙城/伊斯坦布尔，1月1日（伯纳马-阿纳多卢）——周五，以色列的新袭击在加沙地带造成九名巴勒斯坦人死亡，其中包括两名儿童和两名妇女，另一名巴勒斯坦人因几天前受伤而死亡",
+        "url": "https://www.bernama.com/en/news.php?id=2653992",
+        "source": "马新社",
         "category": "社会",
-        "published_at": "2026-12-31 23:15",
+        "published_at": "2027-01-01 16:46",
         "cluster_count": 1
       },
       {
-        "id": "0354ef916501",
-        "title": "接获炸弹威胁 拉曼大学双校区清场警方拆弹组排查",
-        "summary": "（双溪龙31日讯）接获炸弹威胁，拉曼大学（UTAR）双溪龙及金宝两大校区于今日傍晚紧急清场，警方与相关单位随即介入展开调查及排查工作。事发后，校方立即启动安全应对机制，疏散两大校区的师生与教职员，确保校园内所有人员撤离至安全地点。警方与消拯人员及拆弹小组亦赶抵现场，全面展开排查，以防万一。据悉，这起事件源于社交媒体面…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2026/12/31/874183",
+        "id": "a4a894798d5f",
+        "title": "世界：悬挂利比里亚国旗的油轮在霍尔木兹海峡附近遇袭，两名印度海员失踪",
+        "summary": "新德里 1 月 1 日（伯纳马-阿纳多卢）——印度周五早些时候表示，一艘悬挂利比里亚国旗的油轮在前往富查伊拉途经 H 海峡时遭到袭击，三名船员失踪，其中包括两名印度海员",
+        "url": "https://www.bernama.com/en/news.php?id=2653983",
+        "source": "马新社",
+        "category": "社会",
+        "published_at": "2027-01-01 16:46",
+        "cluster_count": 1
+      },
+      {
+        "id": "a417ab7c1878",
+        "title": "大马拟推动教育与医疗旅游·增强业界韧性应对全球变局",
+        "summary": "大马拟推动教育与医疗旅游·增强业界",
+        "url": "https://www.bernama.com/man/news.php?id=2653919",
+        "source": "马新社",
+        "category": "社会",
+        "published_at": "2027-01-01 16:46",
+        "cluster_count": 1
+      },
+      {
+        "id": "e2930e580a4a",
+        "title": "旅巴文冬往亚罗士打途中遇车祸翻覆 死者证实是印尼籍女子",
+        "summary": "（吉隆坡1日讯）旅游巴士翻覆酿一死惨剧！雪州消拯局证实死者是一名印尼籍女子，遗体已被送往新古毛医院进行剖验程序以确认死因。雪州消拯局行动副主任阿斯鲁表示，涉案的旅游巴士当时正准备返回亚罗士打，不料途中在峇冬加里通往云顶高原路段发生翻覆事故，造成一名印尼籍女乘客被抛出车外，当场证实死亡，另有26人涉及这起事故。他说，根…",
+        "url": "https://www.orientaldaily.com.my/news/society/2027/01/01/874331",
         "source": "东方日报",
         "category": "社会",
-        "published_at": "2026-12-31 22:09",
+        "published_at": "2027-01-01 16:40",
         "cluster_count": 1
       }
     ],
     "综合": [
       {
-        "id": "732f29e51144",
-        "title": "世界 : 美国弗吉尼亚州因网络威胁升级而宣布进入紧急状态",
-        "summary": "华盛顿，1月1日（伯纳马-阿纳多卢）——美国东部弗吉尼亚州州长周四宣布进入紧急状态，以应对不断升级的网络威胁和网络攻击目标。",
-        "url": "https://www.bernama.com/en/news.php?id=2653834",
+        "id": "54620c2f069b",
+        "title": "世界：俄罗斯从 1 月 1 日起禁止在 Telegram、Youtube 上投放广告",
+        "summary": "莫斯科，1 月 1 日（伯纳马-塔斯社）——据俄罗斯通讯社 (TASS) 报道，自 2027 年 1 月 1 日起，俄罗斯禁止在 Telegram 和 YouTube 上投放广告。",
+        "url": "https://www.bernama.com/en/news.php?id=2653989",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 09:29",
+        "published_at": "2027-01-01 16:46",
         "cluster_count": 1
       },
       {
-        "id": "e35484ba15b6",
-        "title": "世界：2026 年是整个巴勒斯坦阿克萨清真寺最艰难的一年：清真寺传教士",
-        "summary": "拉马拉/伊斯坦布尔，1 月 1 日（伯纳马-阿纳多卢通讯社）——阿克萨清真寺的传教士兼耶路撒冷伊斯兰高级委员会主席谢赫·埃克里马·萨布里周四表示，2026 年对阿克萨清真寺、耶路撒冷和耶路撒冷来说是最困难的一年。",
-        "url": "https://www.bernama.com/en/news.php?id=2653833",
+        "id": "233cdf36a749",
+        "title": "世界：数万人向伊斯坦布尔加拉塔大桥游行支持巴勒斯坦",
+        "summary": "伊斯坦布尔，1月1日（伯纳马-阿纳多卢通讯社）——周五，数万人在清真寺聚集晨祷后开始向伊斯坦布尔加拉塔大桥游行，参加示威活动，呼吁结束在伊斯坦布尔的屠杀。",
+        "url": "https://www.bernama.com/en/news.php?id=2653987",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 09:29",
+        "published_at": "2027-01-01 16:46",
         "cluster_count": 1
       },
       {
-        "id": "12cb61079d0c",
-        "title": "一般：烟花点亮 2027 年新年庆祝活动",
-        "summary": "吉隆坡，12月31日（马新社）——午夜钟声敲响时，烟花照亮了天空，标志着2027年新年的到来，全国范围内举行了包括精神活动在内的各种活动来庆祝。",
-        "url": "https://www.bernama.com/en/news.php?id=2653808",
+        "id": "a464885b3c63",
+        "title": "世界 : 加沙家庭恳求重新开放过境点，因为 5,200 名患病儿童正在国外等待治疗",
+        "summary": "加沙，1月1日（伯纳马-阿纳多卢通讯社）——新年前夕，巴勒斯坦家庭敦促国际社会开放过境点并拯救他们生病的孩子，因为加沙地带有5,200名儿童正在等待出国接受治疗的许可。",
+        "url": "https://www.bernama.com/en/news.php?id=2653986",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 09:29",
+        "published_at": "2027-01-01 16:46",
         "cluster_count": 1
       },
       {
-        "id": "728b52689366",
-        "title": "一般：Menara Felda 为 2027 年除夕夜烟花表演提供媒体黄金视角",
-        "summary": "吉隆坡，12月31日（马新社）——2027年跨年夜庆祝活动，Menara Felda 大厦 50 楼再次接待媒体从业者，欣赏双峰塔（KLCC）和烟花表演。",
-        "url": "https://www.bernama.com/en/news.php?id=2653807",
+        "id": "e33f50fc32b7",
+        "title": "世界：韩国首尔国立大学学生、教职员工的个人信息在网络攻击中泄露",
+        "summary": "首尔 1 月 1 日（马新社-韩联社）——韩国首尔国立大学 (SNU) 周五表示，使用其电子邮件帐户的学生、教职员工的个人信息因网络攻击而泄露。",
+        "url": "https://www.bernama.com/en/news.php?id=2653984",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 09:29",
+        "published_at": "2027-01-01 16:46",
         "cluster_count": 1
       },
       {
-        "id": "43a44d549370",
-        "title": "将军：安瓦尔与数十万人一起在独立广场迎接 2027 年",
-        "summary": "吉隆坡，12月31日（马新社）——总理拿督斯里安瓦尔易卜拉欣与数十万游客一起来到独立广场迎接2027年，并于晚上10点50分抵达，与人群一起参加新年倒计时。",
-        "url": "https://www.bernama.com/en/news.php?id=2653804",
+        "id": "b1cb6d893595",
+        "title": "世界：阿布扎比酋长国 20 个地点燃放烟花迎接 2027 年",
+        "summary": "阿布扎比，1 月 1 日 (Bernama-WAM) -- 阿布扎比酋长国 20 个地点举行新年夜烟花表演，迎接 2027 年，家人、朋友和游客聚集在阿布扎比市、艾因地区和达夫拉地区，阿联酋新闻",
+        "url": "https://www.bernama.com/en/news.php?id=2653981",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-01 09:29",
+        "published_at": "2027-01-01 16:46",
         "cluster_count": 1
       }
     ]
