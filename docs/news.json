@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02 06:34",
-  "updated_time": "06:34",
+  "updated_at": "2027-01-02 10:59",
+  "updated_time": "10:59",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 1.15,
       "change_display": "+1.15%",
       "change_sign": "up",
-      "as_of": "2027-01-02 06:35",
+      "as_of": "2027-01-02 11:00",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.95,
       "change_display": "+1.95%",
       "change_sign": "up",
-      "as_of": "2027-01-02 06:35",
+      "as_of": "2027-01-02 11:00",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.08,
       "change_display": "+1.08%",
       "change_sign": "up",
-      "as_of": "2027-01-02 06:35",
+      "as_of": "2027-01-02 11:00",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 2.05,
       "change_display": "+2.05%",
       "change_sign": "up",
-      "as_of": "2027-01-02 06:35",
+      "as_of": "2027-01-02 11:00",
       "stale": false
     },
     {
@@ -70,29 +70,49 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2027-01-02 06:35",
+      "as_of": "2027-01-02 11:00",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "4db10879fa52",
-      "title": "综述：马来西亚气象局警告柔佛州、砂拉越州和隆平县将有大雨，直至明天",
-      "summary": "吉隆坡1月1日讯（马新社）——马来西亚气象局（MetMalaysia）发布警告称，预计持续强降雨将影响彭亨州云冰县以及柔佛州和砂拉越州的多个地区，直至明日。",
-      "url": "https://www.bernama.com/en/news.php?id=2654087",
+      "id": "5768a7abbfaf",
+      "title": "开学倒数两天：首相提醒家长检查书包健康卫生【视频】",
+      "summary": "开学倒数两天：首相提醒家长检查书�",
+      "url": "https://www.bernama.com/man/news.php?id=2653980",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-02 06:34",
+      "published_at": "2027-01-02 10:59",
       "cluster_count": 1
     },
     {
-      "id": "51f873e6ae28",
-      "title": "林福山吁各方以国家利益为重 政局稳定方能促进经济发展",
-      "summary": "（甲洞1日讯）马来西亚福建社团联合会（福联会）总会长丹斯里林福山指出，尽管国内政局出现起伏与变化，政治合作也可能有所调整，但国家利益不能改变，我国需要一个稳定及负责任的政府，以完善政策、改善营商环境及提升人民的生活水平。林福山表示，在民主社会中，政党之间有不同的立场及考量实属正常，但无论政局如何变化，各方都应循制度及…",
-      "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874365",
-      "source": "东方日报",
+      "id": "e6e475d80581",
+      "title": "中东冲突：因可能对伊朗发动袭击的报道，预计 1 月第一周油价将飙升",
+      "summary": "点击下方「查看原文」阅读完整报道。",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLXgwQXhWZWJVOGxQWVNCcTdNTFpydG9GdnA1MHBkcjdvcVhVOUVMb3pLQ3V4cjVDM18tTi1JNm96dUtCc21xdmpXUnk4dzcyakdtNF9rM1hiLXNleTVrYlZiNlpHUkwwdEFPMy1wRk5nNUkyZkVjdjdoZTE4dkEyZThUb1pOcGFEWkgyems3TDB3UzFBT3dzOWtsZXBBb3hMcEY5M2ZLLXYxMHNWRUZ5OWJXdUFqVERQNFpyMkdkNjhfWVpXOE9lTGJPdldSckZEeFkzMHRzRUpPWXZrdGNNVXJuNExhdWprVDdnYm02Y1o0aUpsODJoYy1haEsyUQ?oc=5",
+      "source": "The Star",
       "category": "财经",
-      "published_at": "2027-01-01 19:31",
+      "published_at": "2027-01-01 20:45",
+      "cluster_count": 1
+    },
+    {
+      "id": "f464c0bb0bc3",
+      "title": "一般信息：马兰 17 名洪水灾民仍在 PPS 中",
+      "summary": "关丹，1月2日（马新社）——马兰救援中心（PPS）共有来自四个家庭的17名洪水受害者，而昨天晚上有来自五个家庭的18人。",
+      "url": "https://www.bernama.com/en/news.php?id=2654152",
+      "source": "马新社",
+      "category": "社会",
+      "published_at": "2027-01-02 10:59",
+      "cluster_count": 1
+    },
+    {
+      "id": "ab151f6cbad9",
+      "title": "综合：主要公路交通畅通，预计明天回升",
+      "summary": "吉隆坡，1月2日（马新社）——据报道，截至今天上午8点30分，全国所有主要高速公路的交通都很顺利，但预计明天学校假期结束后交通将会增加。",
+      "url": "https://www.bernama.com/en/news.php?id=2654145",
+      "source": "马新社",
+      "category": "社会",
+      "published_at": "2027-01-02 10:59",
       "cluster_count": 1
     },
     {
@@ -102,50 +122,20 @@
       "url": "https://www.bernama.com/man/news.php?id=2654008",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2027-01-02 06:34",
-      "cluster_count": 2
-    },
-    {
-      "id": "5768a7abbfaf",
-      "title": "开学倒数两天：首相提醒家长检查书包健康卫生",
-      "summary": "开学倒数两天：首相提醒家长检查书�",
-      "url": "https://www.bernama.com/man/news.php?id=2653980",
-      "source": "马新社",
-      "category": "政治",
-      "published_at": "2027-01-02 06:34",
-      "cluster_count": 1
-    },
-    {
-      "id": "7ca9b636fe08",
-      "title": "大马迎来独立70周年 · 安华吁各族团结一心",
-      "summary": "大马迎来独立70周年 · 安华吁各族团�",
-      "url": "https://www.bernama.com/man/news.php?id=2653960",
-      "source": "马新社",
-      "category": "政治",
-      "published_at": "2027-01-02 06:34",
+      "published_at": "2027-01-02 10:59",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
       {
-        "id": "4db10879fa52",
-        "title": "综述：马来西亚气象局警告柔佛州、砂拉越州和隆平县将有大雨，直至明天",
-        "summary": "吉隆坡1月1日讯（马新社）——马来西亚气象局（MetMalaysia）发布警告称，预计持续强降雨将影响彭亨州云冰县以及柔佛州和砂拉越州的多个地区，直至明日。",
-        "url": "https://www.bernama.com/en/news.php?id=2654087",
-        "source": "马新社",
-        "category": "政治",
-        "published_at": "2027-01-02 06:34",
-        "cluster_count": 1
-      },
-      {
         "id": "5768a7abbfaf",
-        "title": "开学倒数两天：首相提醒家长检查书包健康卫生",
+        "title": "开学倒数两天：首相提醒家长检查书包健康卫生【视频】",
         "summary": "开学倒数两天：首相提醒家长检查书�",
         "url": "https://www.bernama.com/man/news.php?id=2653980",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-02 06:34",
+        "published_at": "2027-01-02 10:59",
         "cluster_count": 1
       },
       {
@@ -155,7 +145,7 @@
         "url": "https://www.bernama.com/man/news.php?id=2653960",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-02 06:34",
+        "published_at": "2027-01-02 10:59",
         "cluster_count": 1
       },
       {
@@ -165,39 +155,39 @@
         "url": "https://www.bernama.com/man/news.php?id=2653849",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-02 06:34",
+        "published_at": "2027-01-02 10:59",
         "cluster_count": 1
       },
       {
-        "id": "134760202e27",
-        "title": "气象局发降雨警报 柔佛砂拉越云冰料雨势持续至明日",
-        "summary": "（吉隆坡1日讯）大马气象局发布持续降雨警报，预计柔佛、砂拉越多个地区及彭亨云冰的雨势将持续至明日（2日）。大马气象局总监莫哈末希山今日发文告指出，根据最新天气预报，西马南部及砂拉越预计将持续出现气流交汇的现象，直至明日。他说，气象局已向砂拉越4个地区，即三马拉汉、西连、斯里阿曼（板督）及古晋，发布严重级别降雨警报。至…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874382",
+        "id": "3aa862a6dfdb",
+        "title": "隆利：安华没把伊党当敌人 惟加入团结政府须先展现诚意",
+        "summary": "（吉隆坡2日讯）公正党主席办公室秘书处高级政治秘书拿督隆利依沙表示，首相拿到斯里安华仍欢迎伊党加入团结政府，惟对方需要展现诚意及真正的合作意愿。隆利接受《马来西亚前锋报》采访时表示，安华对这个伊斯兰政党的接触仍持开放态度，且未将伊党视为敌人。他表示，安华有信心能够说服伊党领袖坐在谈判桌，商讨加入政府事宜。他提到，安华…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/02/874415",
         "source": "东方日报",
         "category": "政治",
-        "published_at": "2027-01-01 22:33",
+        "published_at": "2027-01-02 10:32",
+        "cluster_count": 1
+      },
+      {
+        "id": "751a291d4d88",
+        "title": "尼泊尔洪灾失联消拯员Loe DNA确认罹难",
+        "summary": "（吉隆坡2日讯）去年8月在尼泊尔洪灾及土崩事故中失联的大马高级消防员二级官员莫哈末法克鲁，外号“Loe”，经脱氧核糖核酸（DNA）比对后，已确认身分及证实罹难，其妻子哈妮奥斯曼也证实这项消息。“大马团结:家属怀抱希望”（MASFIH）组织发言人拉玛尼瓦南雷蒂南博士指出，该组织获悉，外交部已于1月1日上午联络两名罹难者…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/02/874408",
+        "source": "东方日报",
+        "category": "政治",
+        "published_at": "2027-01-02 10:01",
         "cluster_count": 1
       }
     ],
     "财经": [
       {
-        "id": "52b7dba9cb24",
-        "title": "世界：阿拉伯和伊斯兰国家联盟呼吁经济及社会理事会解释以色列当选联合国儿童基金会执行局成员一事",
-        "summary": "吉隆坡，1月1日（马新社讯）——马来西亚穆斯林青年运动（ABIM）呼吁联合国经济及社会理事会（经社理事会）说明是否已将以色列严重侵犯儿童权利的行为记录纳入考量。",
-        "url": "https://www.bernama.com/en/news.php?id=2654111",
-        "source": "马新社",
+        "id": "e6e475d80581",
+        "title": "中东冲突：因可能对伊朗发动袭击的报道，预计 1 月第一周油价将飙升",
+        "summary": "点击下方「查看原文」阅读完整报道。",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLXgwQXhWZWJVOGxQWVNCcTdNTFpydG9GdnA1MHBkcjdvcVhVOUVMb3pLQ3V4cjVDM18tTi1JNm96dUtCc21xdmpXUnk4dzcyakdtNF9rM1hiLXNleTVrYlZiNlpHUkwwdEFPMy1wRk5nNUkyZkVjdjdoZTE4dkEyZThUb1pOcGFEWkgyems3TDB3UzFBT3dzOWtsZXBBb3hMcEY5M2ZLLXYxMHNWRUZ5OWJXdUFqVERQNFpyMkdkNjhfWVpXOE9lTGJPdldSckZEeFkzMHRzRUpPWXZrdGNNVXJuNExhdWprVDdnYm02Y1o0aUpsODJoYy1haEsyUQ?oc=5",
+        "source": "The Star",
         "category": "财经",
-        "published_at": "2027-01-02 06:34",
-        "cluster_count": 1
-      },
-      {
-        "id": "62eab7e30f55",
-        "title": "世界：泰国总理阿努廷表示泰国将在2027年加速经济转型",
-        "summary": "肯尼·腾（Kenny Teng）曼谷，1月1日（马新社）——泰国计划在2027年加速经济转型，优先考虑经济结构调整、能源转型以及对未来产业的投资，以增强国家韧性和",
-        "url": "https://www.bernama.com/en/news.php?id=2654105",
-        "source": "马新社",
-        "category": "财经",
-        "published_at": "2027-01-02 06:34",
+        "published_at": "2027-01-01 20:45",
         "cluster_count": 1
       },
       {
@@ -209,20 +199,40 @@
         "category": "财经",
         "published_at": "2027-01-01 19:31",
         "cluster_count": 1
-      },
-      {
-        "id": "8def3ea8267f",
-        "title": "资不抵债 恒大地产遭广州中院裁定破产",
-        "summary": "（广州1日讯）中国广州市中级人民法院公告，恒大地产集团有限公司（恒大地产）未能清偿到期债务，资产也不足以清偿全部债务，无人提出重整或和解申请，宣告恒大地产破产。据台湾中央社与《北京日报》新媒体“长安街知事”等媒体报导，广州市中级人民法院在周四公告，法院在2026年8月21日受理恒大地产破产清算案，指定清算组担任管理人…",
-        "url": "https://www.orientaldaily.com.my/news/business/2027/01/01/874361",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2027-01-01 19:11",
-        "cluster_count": 1
       }
     ],
     "股票": [],
     "社会": [
+      {
+        "id": "f464c0bb0bc3",
+        "title": "一般信息：马兰 17 名洪水灾民仍在 PPS 中",
+        "summary": "关丹，1月2日（马新社）——马兰救援中心（PPS）共有来自四个家庭的17名洪水受害者，而昨天晚上有来自五个家庭的18人。",
+        "url": "https://www.bernama.com/en/news.php?id=2654152",
+        "source": "马新社",
+        "category": "社会",
+        "published_at": "2027-01-02 10:59",
+        "cluster_count": 1
+      },
+      {
+        "id": "54433ffe01ea",
+        "title": "世界：被轰炸的造船厂、倒塌的屋顶和被压碎的电器散布在哈瓦那社区",
+        "summary": "哈瓦那（古巴）1 月 2 日（美联社）——据美联社报道，在哈瓦那一个街区的四个被毁仓库的地面上散落着大块砖石和部分屋顶。",
+        "url": "https://www.bernama.com/en/news.php?id=2654146",
+        "source": "马新社",
+        "category": "社会",
+        "published_at": "2027-01-02 10:59",
+        "cluster_count": 1
+      },
+      {
+        "id": "ab151f6cbad9",
+        "title": "综合：主要公路交通畅通，预计明天回升",
+        "summary": "吉隆坡，1月2日（马新社）——据报道，截至今天上午8点30分，全国所有主要高速公路的交通都很顺利，但预计明天学校假期结束后交通将会增加。",
+        "url": "https://www.bernama.com/en/news.php?id=2654145",
+        "source": "马新社",
+        "category": "社会",
+        "published_at": "2027-01-02 10:59",
+        "cluster_count": 1
+      },
       {
         "id": "8703f0954721",
         "title": "AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击",
@@ -230,8 +240,8 @@
         "url": "https://www.bernama.com/man/news.php?id=2654008",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-02 06:34",
-        "cluster_count": 2
+        "published_at": "2027-01-02 10:59",
+        "cluster_count": 1
       },
       {
         "id": "a417ab7c1878",
@@ -240,89 +250,59 @@
         "url": "https://www.bernama.com/man/news.php?id=2653919",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-02 06:34",
-        "cluster_count": 1
-      },
-      {
-        "id": "6b8035903059",
-        "title": "【旅巴车祸翻覆酿一死】警调查显示刹车失灵酿祸",
-        "summary": "（乌鲁雪兰莪1日讯）峇冬加里路段旅游巴士翻覆事故再有进展！警方调查显示是刹车系统故障，导致司巴士冲出路面侧翻，造成一名乘客当场丧命，另有19人受伤送院治疗。乌雪警区主任玛尼马兰警监发文告指出，警方于今日上午11时20分左右接获这起致命车祸投报。初步调查显示，事故于今日上午约11时发生，当时一辆由一名40馀岁男子驾驶的…",
-        "url": "https://www.orientaldaily.com.my/news/society/2027/01/01/874377",
-        "source": "东方日报",
-        "category": "社会",
-        "published_at": "2027-01-01 21:59",
-        "cluster_count": 1
-      },
-      {
-        "id": "9ac686bca2b2",
-        "title": "旅巴车祸翻覆酿一死惨剧 3人送院抢救7人重伤",
-        "summary": "（吉隆坡1日讯）峇冬加里路段旅游巴士翻覆事故再有进展！其中3人仍在加护病房抢救、7人受重伤。雪州消拯局行动副主任阿斯鲁表示，根据下午3时公布的最新医疗报告，3人列为紧急抢救级别，其中2人送往士拉央医院，另1人送往双溪毛糯医院。他说，7人列为黄色标签，其中3人送往乌鲁雪兰莪医院、2人送往双溪毛糯医院，另2人送往士拉央医…",
-        "url": "https://www.orientaldaily.com.my/news/society/2027/01/01/874370",
-        "source": "东方日报",
-        "category": "社会",
-        "published_at": "2027-01-01 20:18",
-        "cluster_count": 1
-      },
-      {
-        "id": "0f8baed66200",
-        "title": "2男子跳河失踪 1人遗体寻获",
-        "summary": "（怡保1日讯）2名印裔男子昨日凌晨跳入河中后失踪，消拯局今日接获投报展开搜救行动，其中一名34岁男子的遗体于下午在另一地点被发现，另一名32岁男子则仍下落不明。霹雳州消拯局助理局长沙巴罗兹发表文告指出，消拯局于今日上午10时11分接获投报，指怡保甘榜斗华靠近华人义山及高速公路旁的蓄水坝发生溺水事故，涉及两名分别32岁…",
-        "url": "https://www.orientaldaily.com.my/news/society/2027/01/01/874363",
-        "source": "东方日报",
-        "category": "社会",
-        "published_at": "2027-01-01 19:22",
+        "published_at": "2027-01-02 10:59",
         "cluster_count": 1
       }
     ],
     "综合": [
       {
-        "id": "e271a2bb03d5",
-        "title": "世界：PUM呼吁马来西亚人庆祝世界圣城周",
-        "summary": "吉隆坡，1月1日（马新社讯）——马来西亚乌里玛协会（PUM）呼吁穆斯林和所有马来西亚人参与第七个世界圣城周活动，该活动从今天开始至1月8日结束，主题为“巴勒斯坦：一项人道主义责任”。",
-        "url": "https://www.bernama.com/en/news.php?id=2654109",
+        "id": "a19aecc41933",
+        "title": "世界：沙特阿拉伯严重关注当前美伊局势升级",
+        "summary": "利雅得，1月2日（马新社-SPA）——据沙特通讯社（SPA）报道，沙特阿拉伯王国一直对当前美利坚合众国和伊朗伊斯兰共和国之间的紧张局势升级表示严重关切。",
+        "url": "https://www.bernama.com/en/news.php?id=2654154",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 06:34",
+        "published_at": "2027-01-02 10:59",
         "cluster_count": 1
       },
       {
-        "id": "3df1119dfe84",
-        "title": "综合新闻：马六甲在为期三年的“游览马六甲”活动中创下 420 亿林吉特的旅游收入",
-        "summary": "马六甲，1月1日（马新社讯）——在2024年至2026年的三年“游览马六甲”活动期间，马六甲的旅游业收入达到420亿林吉特。",
-        "url": "https://www.bernama.com/en/news.php?id=2654104",
+        "id": "a29f62e9dcd0",
+        "title": "世界：伊朗开始对美以侵略进行报复",
+        "summary": "德黑兰，1月2日（马新社）——伊朗中央总部发言人表示，伊朗武装部队已开始对美国和以色列对伊朗领土的袭击做出果断反应。",
+        "url": "https://www.bernama.com/en/news.php?id=2654151",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 06:34",
+        "published_at": "2027-01-02 10:59",
         "cluster_count": 1
       },
       {
-        "id": "fcbc4da3b048",
-        "title": "国际：安瓦尔总理对BJ·哈比比之子去世表示哀悼",
-        "summary": "吉隆坡，1月1日（马新社）——马来西亚总理安瓦尔·易卜拉欣对印度尼西亚前总统哈比比的家人就其子塔雷克·凯末尔·哈比比的去世表示哀悼。",
-        "url": "https://www.bernama.com/en/news.php?id=2654102",
+        "id": "8a684598d236",
+        "title": "世界：风暴埃里克袭击法国，导致 40 万户家庭停电",
+        "summary": "布鲁塞尔，1 月 2 日（伯纳马-阿纳多卢）——据阿纳多卢阿詹西 (AA) 报道，风暴埃里克周五席卷法国，导致约 40 万户家庭断电，并扰乱了航空和铁路服务，因为恶劣天气警报仍然有效。",
+        "url": "https://www.bernama.com/en/news.php?id=2654149",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 06:34",
+        "published_at": "2027-01-02 10:59",
         "cluster_count": 1
       },
       {
-        "id": "7712f8dede81",
-        "title": "综合新闻：吉兰丹州寻求利用东海岸铁路（ECRL）吸引更多游客——州秘书",
-        "summary": "哥打巴鲁，1月1日（马新社讯）——吉兰丹州计划在今年全年举办49项旅游活动，以提升该州作为度假目的地的吸引力，同时充分利用已于去年12月15日投入运营的东海岸铁路（ECRL）设施。",
-        "url": "https://www.bernama.com/en/news.php?id=2654092",
+        "id": "684946cf2efc",
+        "title": "世界：报告称，美国部署军事装备以应对可能进一步袭击古巴的情况",
+        "summary": "汉密尔顿，1月2日（伯纳马-阿纳多卢）——《华尔街日报》周五援引美国的报道称，美国正在部署进攻性军事装备，以便在唐纳德·特朗普总统下令后可能对古巴进行后续打击",
+        "url": "https://www.bernama.com/en/news.php?id=2654144",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 06:34",
+        "published_at": "2027-01-02 10:59",
         "cluster_count": 1
       },
       {
-        "id": "aaabf723bc84",
-        "title": "世界：巴基斯坦、印度交换核设施清单",
-        "summary": "伊斯坦布尔，1月1日（马新社-Anadolu）——据Anadolu Ajansi援引巴基斯坦外交部的消息报道，巴基斯坦和印度周五根据双边协议交换了两国各自的核设施清单。",
-        "url": "https://www.bernama.com/en/news.php?id=2654089",
+        "id": "5b13085f82e9",
+        "title": "世界：柬埔寨、印度尼西亚、菲律宾、新加坡和越南的头条新闻：2027 年 1 月 2 日",
+        "summary": "点击下方「查看原文」阅读完整报道。",
+        "url": "https://www.bernama.com/en/news.php?id=2654150",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 06:34",
+        "published_at": "2027-01-02 10:59",
         "cluster_count": 1
       }
     ]
