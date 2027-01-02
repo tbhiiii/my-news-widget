@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02 10:59",
-  "updated_time": "10:59",
+  "updated_at": "2027-01-02 17:57",
+  "updated_time": "17:57",
   "timezone": "Asia/Kuala_Lumpur (UTC+8)",
   "stocks": [
     {
@@ -14,7 +14,7 @@
       "change_pct": 1.15,
       "change_display": "+1.15%",
       "change_sign": "up",
-      "as_of": "2027-01-02 11:00",
+      "as_of": "2027-01-02 17:58",
       "stale": false
     },
     {
@@ -28,7 +28,7 @@
       "change_pct": 1.95,
       "change_display": "+1.95%",
       "change_sign": "up",
-      "as_of": "2027-01-02 11:00",
+      "as_of": "2027-01-02 17:58",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "change_pct": 1.08,
       "change_display": "+1.08%",
       "change_sign": "up",
-      "as_of": "2027-01-02 11:00",
+      "as_of": "2027-01-02 17:58",
       "stale": false
     },
     {
@@ -56,7 +56,7 @@
       "change_pct": 2.05,
       "change_display": "+2.05%",
       "change_sign": "up",
-      "as_of": "2027-01-02 11:00",
+      "as_of": "2027-01-02 17:58",
       "stale": false
     },
     {
@@ -70,239 +70,218 @@
       "change_pct": 0.65,
       "change_display": "+0.65%",
       "change_sign": "up",
-      "as_of": "2027-01-02 11:00",
+      "as_of": "2027-01-02 17:58",
       "stale": false
     }
   ],
   "top_headlines": [
     {
-      "id": "5768a7abbfaf",
-      "title": "开学倒数两天：首相提醒家长检查书包健康卫生【视频】",
-      "summary": "开学倒数两天：首相提醒家长检查书�",
-      "url": "https://www.bernama.com/man/news.php?id=2653980",
+      "id": "d6aaa10b813b",
+      "title": "世界 : 出于安全考虑，新加坡建议公民推迟前往西亚的所有旅行",
+      "summary": "新加坡，1月2日（马新社）——新加坡外交部表示，由于该地区安全局势不稳定且航班可能受到干扰，新加坡政府建议其公民推迟前往西亚的所有旅行",
+      "url": "https://www.bernama.com/en/news.php?id=2654307",
       "source": "马新社",
       "category": "政治",
-      "published_at": "2027-01-02 10:59",
+      "published_at": "2027-01-02 17:57",
       "cluster_count": 1
     },
     {
-      "id": "e6e475d80581",
-      "title": "中东冲突：因可能对伊朗发动袭击的报道，预计 1 月第一周油价将飙升",
-      "summary": "点击下方「查看原文」阅读完整报道。",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLXgwQXhWZWJVOGxQWVNCcTdNTFpydG9GdnA1MHBkcjdvcVhVOUVMb3pLQ3V4cjVDM18tTi1JNm96dUtCc21xdmpXUnk4dzcyakdtNF9rM1hiLXNleTVrYlZiNlpHUkwwdEFPMy1wRk5nNUkyZkVjdjdoZTE4dkEyZThUb1pOcGFEWkgyems3TDB3UzFBT3dzOWtsZXBBb3hMcEY5M2ZLLXYxMHNWRUZ5OWJXdUFqVERQNFpyMkdkNjhfWVpXOE9lTGJPdldSckZEeFkzMHRzRUpPWXZrdGNNVXJuNExhdWprVDdnYm02Y1o0aUpsODJoYy1haEsyUQ?oc=5",
-      "source": "The Star",
-      "category": "财经",
-      "published_at": "2027-01-01 20:45",
-      "cluster_count": 1
-    },
-    {
-      "id": "f464c0bb0bc3",
-      "title": "一般信息：马兰 17 名洪水灾民仍在 PPS 中",
-      "summary": "关丹，1月2日（马新社）——马兰救援中心（PPS）共有来自四个家庭的17名洪水受害者，而昨天晚上有来自五个家庭的18人。",
-      "url": "https://www.bernama.com/en/news.php?id=2654152",
+      "id": "c0ff3f9048e8",
+      "title": "一般：警方否认病毒视频显示警官被人群包围",
+      "summary": "北海1月2日（马新社）—警方否认了有关一名警察在路边被人群包围的指控，因为自昨天以来社交媒体上就流传着这一说法。",
+      "url": "https://www.bernama.com/en/news.php?id=2654309",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2027-01-02 10:59",
+      "published_at": "2027-01-02 17:57",
       "cluster_count": 1
     },
     {
-      "id": "ab151f6cbad9",
-      "title": "综合：主要公路交通畅通，预计明天回升",
-      "summary": "吉隆坡，1月2日（马新社）——据报道，截至今天上午8点30分，全国所有主要高速公路的交通都很顺利，但预计明天学校假期结束后交通将会增加。",
-      "url": "https://www.bernama.com/en/news.php?id=2654145",
+      "id": "81177aa891e0",
+      "title": "一般：500 名学生在加央领取学校用品券",
+      "summary": "加央，1月2日（马新社）——根据2027年加央议会选区的Jom Ke Sekolah计划，五百名学生和小学生获得了学校供应券，该计划旨在缓解学生的经济压力",
+      "url": "https://www.bernama.com/en/news.php?id=2654308",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2027-01-02 10:59",
+      "published_at": "2027-01-02 17:57",
       "cluster_count": 1
     },
     {
-      "id": "8703f0954721",
-      "title": "AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击",
-      "summary": "AI发展加剧网络诈骗威胁 · 张念群：�",
-      "url": "https://www.bernama.com/man/news.php?id=2654008",
+      "id": "a7499187ad44",
+      "title": "卫生部：全国724元旦宝宝迎2027",
+      "summary": "卫生部：全国724元旦宝宝迎2027",
+      "url": "https://www.bernama.com/man/news.php?id=2654258",
       "source": "马新社",
       "category": "社会",
-      "published_at": "2027-01-02 10:59",
+      "published_at": "2027-01-02 17:57",
+      "cluster_count": 1
+    },
+    {
+      "id": "0ed81f8b6159",
+      "title": "乡区部重新检视政策与计划·赛夫丁：PuTERA35续推待定",
+      "summary": "乡区部重新检视政策与计划·赛夫丁：",
+      "url": "https://www.bernama.com/man/news.php?id=2654256",
+      "source": "马新社",
+      "category": "政治",
+      "published_at": "2027-01-02 17:57",
       "cluster_count": 1
     }
   ],
   "categories": {
     "政治": [
       {
-        "id": "5768a7abbfaf",
-        "title": "开学倒数两天：首相提醒家长检查书包健康卫生【视频】",
-        "summary": "开学倒数两天：首相提醒家长检查书�",
-        "url": "https://www.bernama.com/man/news.php?id=2653980",
+        "id": "d6aaa10b813b",
+        "title": "世界 : 出于安全考虑，新加坡建议公民推迟前往西亚的所有旅行",
+        "summary": "新加坡，1月2日（马新社）——新加坡外交部表示，由于该地区安全局势不稳定且航班可能受到干扰，新加坡政府建议其公民推迟前往西亚的所有旅行",
+        "url": "https://www.bernama.com/en/news.php?id=2654307",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "7ca9b636fe08",
-        "title": "大马迎来独立70周年 · 安华吁各族团结一心",
-        "summary": "大马迎来独立70周年 · 安华吁各族团�",
-        "url": "https://www.bernama.com/man/news.php?id=2653960",
+        "id": "0ed81f8b6159",
+        "title": "乡区部重新检视政策与计划·赛夫丁：PuTERA35续推待定",
+        "summary": "乡区部重新检视政策与计划·赛夫丁：",
+        "url": "https://www.bernama.com/man/news.php?id=2654256",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "2b23e3b97fb1",
-        "title": "安华与数十万民众迎接2027 · 马来西亚旅游年同步揭幕",
-        "summary": "安华与数十万民众迎接2027 · 马来西亚",
-        "url": "https://www.bernama.com/man/news.php?id=2653849",
+        "id": "92b204ba0970",
+        "title": "安华谴责美以再次袭击伊朗·促重返谈判桌避免局势升级",
+        "summary": "安华谴责美以再次袭击伊朗·促重返谈",
+        "url": "https://www.bernama.com/man/news.php?id=2654212",
         "source": "马新社",
         "category": "政治",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "3aa862a6dfdb",
-        "title": "隆利：安华没把伊党当敌人 惟加入团结政府须先展现诚意",
-        "summary": "（吉隆坡2日讯）公正党主席办公室秘书处高级政治秘书拿督隆利依沙表示，首相拿到斯里安华仍欢迎伊党加入团结政府，惟对方需要展现诚意及真正的合作意愿。隆利接受《马来西亚前锋报》采访时表示，安华对这个伊斯兰政党的接触仍持开放态度，且未将伊党视为敌人。他表示，安华有信心能够说服伊党领袖坐在谈判桌，商讨加入政府事宜。他提到，安华…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/02/874415",
+        "id": "adf6f6606867",
+        "title": "西亚局势紧张暂无大马人受影响·外交部促国人远离军事活动区域",
+        "summary": "西亚局势紧张暂无大马人受影响·外交",
+        "url": "https://www.bernama.com/man/news.php?id=2654211",
+        "source": "马新社",
+        "category": "政治",
+        "published_at": "2027-01-02 17:57",
+        "cluster_count": 1
+      },
+      {
+        "id": "6b82f10ec6a8",
+        "title": "【尼泊尔山洪】2大马公民确认罹难 外交部：大使馆协助处理后续事宜",
+        "summary": "（吉隆坡2日讯）尼泊尔与中国西藏边境爆发山洪至今已有129天，大马外交部证实，早前通报失踪的2名大马公民，经脱氧核糖核酸（DNA）比对后，确认罹难。外交部今日发文告指出，尼泊尔当局完成DNA比对后，已通过尼泊尔外交部正式致函马来西亚驻加德满都大使馆，通报上述消息。外交部表示，当局已通知2名罹难者的直系亲属，并正与家属…",
+        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/02/874520",
         "source": "东方日报",
         "category": "政治",
-        "published_at": "2027-01-02 10:32",
-        "cluster_count": 1
-      },
-      {
-        "id": "751a291d4d88",
-        "title": "尼泊尔洪灾失联消拯员Loe DNA确认罹难",
-        "summary": "（吉隆坡2日讯）去年8月在尼泊尔洪灾及土崩事故中失联的大马高级消防员二级官员莫哈末法克鲁，外号“Loe”，经脱氧核糖核酸（DNA）比对后，已确认身分及证实罹难，其妻子哈妮奥斯曼也证实这项消息。“大马团结:家属怀抱希望”（MASFIH）组织发言人拉玛尼瓦南雷蒂南博士指出，该组织获悉，外交部已于1月1日上午联络两名罹难者…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/02/874408",
-        "source": "东方日报",
-        "category": "政治",
-        "published_at": "2027-01-02 10:01",
+        "published_at": "2027-01-02 16:55",
         "cluster_count": 1
       }
     ],
-    "财经": [
-      {
-        "id": "e6e475d80581",
-        "title": "中东冲突：因可能对伊朗发动袭击的报道，预计 1 月第一周油价将飙升",
-        "summary": "点击下方「查看原文」阅读完整报道。",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLXgwQXhWZWJVOGxQWVNCcTdNTFpydG9GdnA1MHBkcjdvcVhVOUVMb3pLQ3V4cjVDM18tTi1JNm96dUtCc21xdmpXUnk4dzcyakdtNF9rM1hiLXNleTVrYlZiNlpHUkwwdEFPMy1wRk5nNUkyZkVjdjdoZTE4dkEyZThUb1pOcGFEWkgyems3TDB3UzFBT3dzOWtsZXBBb3hMcEY5M2ZLLXYxMHNWRUZ5OWJXdUFqVERQNFpyMkdkNjhfWVpXOE9lTGJPdldSckZEeFkzMHRzRUpPWXZrdGNNVXJuNExhdWprVDdnYm02Y1o0aUpsODJoYy1haEsyUQ?oc=5",
-        "source": "The Star",
-        "category": "财经",
-        "published_at": "2027-01-01 20:45",
-        "cluster_count": 1
-      },
-      {
-        "id": "51f873e6ae28",
-        "title": "林福山吁各方以国家利益为重 政局稳定方能促进经济发展",
-        "summary": "（甲洞1日讯）马来西亚福建社团联合会（福联会）总会长丹斯里林福山指出，尽管国内政局出现起伏与变化，政治合作也可能有所调整，但国家利益不能改变，我国需要一个稳定及负责任的政府，以完善政策、改善营商环境及提升人民的生活水平。林福山表示，在民主社会中，政党之间有不同的立场及考量实属正常，但无论政局如何变化，各方都应循制度及…",
-        "url": "https://www.orientaldaily.com.my/news/nation/2027/01/01/874365",
-        "source": "东方日报",
-        "category": "财经",
-        "published_at": "2027-01-01 19:31",
-        "cluster_count": 1
-      }
-    ],
+    "财经": [],
     "股票": [],
     "社会": [
       {
-        "id": "f464c0bb0bc3",
-        "title": "一般信息：马兰 17 名洪水灾民仍在 PPS 中",
-        "summary": "关丹，1月2日（马新社）——马兰救援中心（PPS）共有来自四个家庭的17名洪水受害者，而昨天晚上有来自五个家庭的18人。",
-        "url": "https://www.bernama.com/en/news.php?id=2654152",
+        "id": "848315626fa9",
+        "title": "世界：尼泊尔洪水：两名马来西亚人确认死亡 - Wisma Putra�",
+        "summary": "吉隆坡，1月2日（马新社）——外交部确认了两名马来西亚人在尼泊尔和中国的洪水和山体滑坡后死亡，此前报道称这两名马来西亚人无法联系。",
+        "url": "https://www.bernama.com/en/news.php?id=2654315",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "54433ffe01ea",
-        "title": "世界：被轰炸的造船厂、倒塌的屋顶和被压碎的电器散布在哈瓦那社区",
-        "summary": "哈瓦那（古巴）1 月 2 日（美联社）——据美联社报道，在哈瓦那一个街区的四个被毁仓库的地面上散落着大块砖石和部分屋顶。",
-        "url": "https://www.bernama.com/en/news.php?id=2654146",
+        "id": "c0ff3f9048e8",
+        "title": "一般：警方否认病毒视频显示警官被人群包围",
+        "summary": "北海1月2日（马新社）—警方否认了有关一名警察在路边被人群包围的指控，因为自昨天以来社交媒体上就流传着这一说法。",
+        "url": "https://www.bernama.com/en/news.php?id=2654309",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "ab151f6cbad9",
-        "title": "综合：主要公路交通畅通，预计明天回升",
-        "summary": "吉隆坡，1月2日（马新社）——据报道，截至今天上午8点30分，全国所有主要高速公路的交通都很顺利，但预计明天学校假期结束后交通将会增加。",
-        "url": "https://www.bernama.com/en/news.php?id=2654145",
+        "id": "81177aa891e0",
+        "title": "一般：500 名学生在加央领取学校用品券",
+        "summary": "加央，1月2日（马新社）——根据2027年加央议会选区的Jom Ke Sekolah计划，五百名学生和小学生获得了学校供应券，该计划旨在缓解学生的经济压力",
+        "url": "https://www.bernama.com/en/news.php?id=2654308",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "8703f0954721",
-        "title": "AI发展加剧网络诈骗威胁 · 张念群：跨部门加强打击",
-        "summary": "AI发展加剧网络诈骗威胁 · 张念群：�",
-        "url": "https://www.bernama.com/man/news.php?id=2654008",
+        "id": "a7499187ad44",
+        "title": "卫生部：全国724元旦宝宝迎2027",
+        "summary": "卫生部：全国724元旦宝宝迎2027",
+        "url": "https://www.bernama.com/man/news.php?id=2654258",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "a417ab7c1878",
-        "title": "大马拟推动教育与医疗旅游·增强业界韧性应对全球变局",
-        "summary": "大马拟推动教育与医疗旅游·增强业界",
-        "url": "https://www.bernama.com/man/news.php?id=2653919",
+        "id": "c67b3e04f800",
+        "title": "教育部加强监督上课时间表·不应迟至傍晚6时50分放学",
+        "summary": "教育部加强监督上课时间表·不应迟至",
+        "url": "https://www.bernama.com/man/news.php?id=2654197",
         "source": "马新社",
         "category": "社会",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       }
     ],
     "综合": [
       {
-        "id": "a19aecc41933",
-        "title": "世界：沙特阿拉伯严重关注当前美伊局势升级",
-        "summary": "利雅得，1月2日（马新社-SPA）——据沙特通讯社（SPA）报道，沙特阿拉伯王国一直对当前美利坚合众国和伊朗伊斯兰共和国之间的紧张局势升级表示严重关切。",
-        "url": "https://www.bernama.com/en/news.php?id=2654154",
+        "id": "47ed69409b2e",
+        "title": "世界：阿联酋敦促马来西亚人监控安全发展，听取官方建议",
+        "summary": "吉隆坡，1月2日（马新社）——在持续的地区安全局势中，敦促居住、访问或前往阿拉伯联合酋长国（阿联酋）的马来西亚人保持警惕。",
+        "url": "https://www.bernama.com/en/news.php?id=2654320",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "a29f62e9dcd0",
-        "title": "世界：伊朗开始对美以侵略进行报复",
-        "summary": "德黑兰，1月2日（马新社）——伊朗中央总部发言人表示，伊朗武装部队已开始对美国和以色列对伊朗领土的袭击做出果断反应。",
-        "url": "https://www.bernama.com/en/news.php?id=2654151",
+        "id": "ab8107a59d40",
+        "title": "一般：槟城4巴勒斯坦敦促美国和以色列停止对伊朗的军事攻势",
+        "summary": "乔治城，1月2日（马新社）——槟城4巴勒斯坦（P4P）呼吁美国和以色列立即停止针对伊朗的军事敌对行动，并警告称，这一攻势威胁到国家主权和国际和平。",
+        "url": "https://www.bernama.com/en/news.php?id=2654314",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "8a684598d236",
-        "title": "世界：风暴埃里克袭击法国，导致 40 万户家庭停电",
-        "summary": "布鲁塞尔，1 月 2 日（伯纳马-阿纳多卢）——据阿纳多卢阿詹西 (AA) 报道，风暴埃里克周五席卷法国，导致约 40 万户家庭断电，并扰乱了航空和铁路服务，因为恶劣天气警报仍然有效。",
-        "url": "https://www.bernama.com/en/news.php?id=2654149",
+        "id": "1f94f9bc5054",
+        "title": "世界：伊朗总统：伊朗对美以袭击的反应将是“毁灭性的”",
+        "summary": "安卡拉，1月2日（伯纳马-阿纳多卢通讯社）——据阿纳多卢·阿詹西报道，伊朗总统周六誓言将对美国和以色列的袭击做出“毁灭性”回应，并表示国家服务将继续不间断。",
+        "url": "https://www.bernama.com/en/news.php?id=2654306",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "684946cf2efc",
-        "title": "世界：报告称，美国部署军事装备以应对可能进一步袭击古巴的情况",
-        "summary": "汉密尔顿，1月2日（伯纳马-阿纳多卢）——《华尔街日报》周五援引美国的报道称，美国正在部署进攻性军事装备，以便在唐纳德·特朗普总统下令后可能对古巴进行后续打击",
-        "url": "https://www.bernama.com/en/news.php?id=2654144",
+        "id": "ffaaabaf98db",
+        "title": "世界：美国和以色列袭击后，伊朗禁止油轮在波斯湾和阿曼海停靠",
+        "summary": "德黑兰1月2日电 据伊斯兰共和国通讯社（IRNA）报道，伊斯兰革命卫队（IRGC）已禁止油轮在波斯湾和阿曼海的油码头停靠，该禁令于周六生效。",
+        "url": "https://www.bernama.com/en/news.php?id=2654298",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       },
       {
-        "id": "5b13085f82e9",
-        "title": "世界：柬埔寨、印度尼西亚、菲律宾、新加坡和越南的头条新闻：2027 年 1 月 2 日",
-        "summary": "点击下方「查看原文」阅读完整报道。",
-        "url": "https://www.bernama.com/en/news.php?id=2654150",
+        "id": "af9cfb7fa35f",
+        "title": "巴生港口去年吞吐量创新高 ·交长：破1600万标准箱大关",
+        "summary": "巴生港口去年吞吐量创新高 ·交长：�",
+        "url": "https://www.bernama.com/man/news.php?id=2654275",
         "source": "马新社",
         "category": "综合",
-        "published_at": "2027-01-02 10:59",
+        "published_at": "2027-01-02 17:57",
         "cluster_count": 1
       }
     ]
